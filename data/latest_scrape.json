@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T05:55:54.808674+00:00",
+  "timestamp": "2026-11-30T18:20:26.887878+00:00",
   "sources": {
     "youtube": {
       "count": 0,
@@ -14,7 +14,7 @@
       "status": "ok"
     },
     "hackernews": {
-      "count": 88,
+      "count": 89,
       "status": "ok"
     },
     "twitter": {
@@ -24,39 +24,255 @@
   },
   "all_items": [
     {
+      "id": "ad4a785824b9",
+      "source": "hackernews",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "score": 9.1,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:46.798874+00:00",
+      "extra": {
+        "hn_id": 50698903,
+        "points": 502,
+        "comments": 272,
+        "by": "rreyes1979",
+        "time": 1796041487,
+        "hn_url": "https://news.ycombinator.com/item?id=50698903"
+      }
+    },
+    {
+      "id": "46f25aa7653f",
+      "source": "hackernews",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "url": "https://weights-as-code.pages.dev/",
+      "score": 5.64,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:46.879443+00:00",
+      "extra": {
+        "hn_id": 50699217,
+        "points": 377,
+        "comments": 125,
+        "by": "umjunsik132",
+        "time": 1796043619,
+        "hn_url": "https://news.ycombinator.com/item?id=50699217"
+      }
+    },
+    {
+      "id": "2707f03fc3cb",
+      "source": "hackernews",
+      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "score": 1.17,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:46.963903+00:00",
+      "extra": {
+        "hn_id": 50701430,
+        "points": 64,
+        "comments": 35,
+        "by": "lumpa",
+        "time": 1796053925,
+        "hn_url": "https://news.ycombinator.com/item?id=50701430"
+      }
+    },
+    {
+      "id": "b1bf868c6af4",
+      "source": "hackernews",
+      "title": "Compare AI models side by side in a spreadsheet format",
+      "url": "https://gentable.ai/",
+      "score": 0.19,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:47.421415+00:00",
+      "extra": {
+        "hn_id": 50703208,
+        "points": 16,
+        "comments": 2,
+        "by": "tmslnz",
+        "time": 1796060834,
+        "hn_url": "https://news.ycombinator.com/item?id=50703208"
+      }
+    },
+    {
+      "id": "648d4a884d4f",
+      "source": "hackernews",
+      "title": "Roc version 0.1.0, eight years in the making",
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "score": 4.27,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:47.651212+00:00",
+      "extra": {
+        "hn_id": 50698834,
+        "points": 334,
+        "comments": 62,
+        "by": "DrDeadCrash",
+        "time": 1796040941,
+        "hn_url": "https://news.ycombinator.com/item?id=50698834"
+      }
+    },
+    {
+      "id": "9d8550c332f4",
+      "source": "hackernews",
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "score": 1.97,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:48.028427+00:00",
+      "extra": {
+        "hn_id": 50699391,
+        "points": 174,
+        "comments": 15,
+        "by": "josefinaspidlen",
+        "time": 1796044532,
+        "hn_url": "https://news.ycombinator.com/item?id=50699391"
+      }
+    },
+    {
+      "id": "fdf262a9d94f",
+      "source": "hackernews",
+      "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
+      "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+      "score": 1.77,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:48.121489+00:00",
+      "extra": {
+        "hn_id": 50699057,
+        "points": 144,
+        "comments": 22,
+        "by": "Eamarvac",
+        "time": 1796042517,
+        "hn_url": "https://news.ycombinator.com/item?id=50699057"
+      }
+    },
+    {
+      "id": "730ee76b5c87",
+      "source": "hackernews",
+      "title": "Artex, go hack yourself: How we got RCE in ARTEX",
+      "url": "https://baldur.dk/blog/artex-go-hack-yourself/",
+      "score": 0.21,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:48.177253+00:00",
+      "extra": {
+        "hn_id": 50702913,
+        "points": 17,
+        "comments": 3,
+        "by": "security_aaudit",
+        "time": 1796059806,
+        "hn_url": "https://news.ycombinator.com/item?id=50702913"
+      }
+    },
+    {
+      "id": "b9de2747dc04",
+      "source": "hackernews",
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "score": 12.9,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:48.250367+00:00",
+      "extra": {
+        "hn_id": 50698797,
+        "points": 875,
+        "comments": 277,
+        "by": "nvmdbljstm",
+        "time": 1796040568,
+        "hn_url": "https://news.ycombinator.com/item?id=50698797"
+      }
+    },
+    {
+      "id": "8a20f705da4a",
+      "source": "hackernews",
+      "title": "The TV Mahjong Game: Straight and to the Point",
+      "url": "https://nicole.express/2026/girlfriend-mode-activated.html",
+      "score": 0.38,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:48.576552+00:00",
+      "extra": {
+        "hn_id": 50700773,
+        "points": 36,
+        "comments": 1,
+        "by": "nicole_express",
+        "time": 1796051199,
+        "hn_url": "https://news.ycombinator.com/item?id=50700773"
+      }
+    },
+    {
+      "id": "99ef5f195eee",
+      "source": "hackernews",
+      "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+      "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
+      "score": 2.12,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:48.734350+00:00",
+      "extra": {
+        "hn_id": 50701050,
+        "points": 124,
+        "comments": 59,
+        "by": "CGMthrowaway",
+        "time": 1796052616,
+        "hn_url": "https://news.ycombinator.com/item?id=50701050"
+      }
+    },
+    {
       "id": "53a45bc33dbe",
       "source": "hackernews",
       "title": "Sudoku's Hidden Rule",
       "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-      "score": 1.26,
+      "score": 6.87,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:12.220775+00:00",
+      "timestamp": "2026-11-30T18:21:48.912011+00:00",
       "extra": {
         "hn_id": 50695539,
-        "points": 77,
-        "comments": 33,
+        "points": 409,
+        "comments": 185,
         "by": "multifasciatus",
         "time": 1796010588,
         "hn_url": "https://news.ycombinator.com/item?id=50695539"
       }
     },
     {
-      "id": "5e287c067e8a",
+      "id": "4a1457a02748",
       "source": "hackernews",
-      "title": "Claude and I found a dwarf planet candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "score": 4.13,
+      "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+      "url": "https://github.com/0xSufi/fieldforge",
+      "score": 0.73,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:12.271937+00:00",
+      "timestamp": "2026-11-30T18:21:49.002985+00:00",
       "extra": {
-        "hn_id": 50693649,
-        "points": 251,
-        "comments": 108,
-        "by": "nhatcher",
-        "time": 1795995577,
-        "hn_url": "https://news.ycombinator.com/item?id=50693649"
+        "hn_id": 50698780,
+        "points": 61,
+        "comments": 8,
+        "by": "binyu",
+        "time": 1796040344,
+        "hn_url": "https://news.ycombinator.com/item?id=50698780"
+      }
+    },
+    {
+      "id": "a771033cc6bb",
+      "source": "hackernews",
+      "title": "Zen of Palm (2003) [pdf]",
+      "url": "https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf",
+      "score": 1.06,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:49.123555+00:00",
+      "extra": {
+        "hn_id": 50681949,
+        "points": 78,
+        "comments": 19,
+        "by": "firloop",
+        "time": 1795899423,
+        "hn_url": "https://news.ycombinator.com/item?id=50681949"
       }
     },
     {
@@ -64,305 +280,35 @@
       "source": "hackernews",
       "title": "Post-quantum encryption adoption",
       "url": "https://radar.cloudflare.com/post-quantum",
-      "score": 3.02,
+      "score": 7.16,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:12.321585+00:00",
+      "timestamp": "2026-11-30T18:21:49.188523+00:00",
       "extra": {
         "hn_id": 50693569,
-        "points": 181,
-        "comments": 81,
+        "points": 401,
+        "comments": 210,
         "by": "mfiguiere",
         "time": 1795995108,
         "hn_url": "https://news.ycombinator.com/item?id=50693569"
       }
     },
     {
-      "id": "338df28dd282",
+      "id": "5e287c067e8a",
       "source": "hackernews",
-      "title": "If you want failover to work well, use it often",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "score": 4.87,
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "score": 7.66,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:12.371943+00:00",
+      "timestamp": "2026-11-30T18:21:49.234282+00:00",
       "extra": {
-        "hn_id": 50689816,
-        "points": 358,
-        "comments": 86,
-        "by": "madflojo",
-        "time": 1795971774,
-        "hn_url": "https://news.ycombinator.com/item?id=50689816"
-      }
-    },
-    {
-      "id": "a70bcf9562e0",
-      "source": "hackernews",
-      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
-      "url": "https://health.clevelandclinic.org/ozempic-babies",
-      "score": 1.54,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:12.423314+00:00",
-      "extra": {
-        "hn_id": 50693701,
-        "points": 90,
-        "comments": 43,
-        "by": "illidan1000",
-        "time": 1795995762,
-        "hn_url": "https://news.ycombinator.com/item?id=50693701"
-      }
-    },
-    {
-      "id": "3e407fb09b65",
-      "source": "hackernews",
-      "title": "Self-hosted software development factory",
-      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-      "score": 1.64,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:12.474790+00:00",
-      "extra": {
-        "hn_id": 50693617,
-        "points": 101,
-        "comments": 42,
-        "by": "ingve",
-        "time": 1795995379,
-        "hn_url": "https://news.ycombinator.com/item?id=50693617"
-      }
-    },
-    {
-      "id": "f6db96d10088",
-      "source": "hackernews",
-      "title": "Cyanobacterium can adapt to simulated Martian conditions",
-      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-      "score": 0.98,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:12.525241+00:00",
-      "extra": {
-        "hn_id": 50693623,
-        "points": 70,
-        "comments": 19,
-        "by": "hackthemack",
-        "time": 1795995414,
-        "hn_url": "https://news.ycombinator.com/item?id=50693623"
-      }
-    },
-    {
-      "id": "79c572886b2a",
-      "source": "hackernews",
-      "title": "Historic Great Lakes Bulker Departs for Boneyard",
-      "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
-      "score": 0.12,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:12.576253+00:00",
-      "extra": {
-        "hn_id": 50673375,
-        "points": 10,
-        "comments": 1,
-        "by": "hermitdev",
-        "time": 1795828110,
-        "hn_url": "https://news.ycombinator.com/item?id=50673375"
-      }
-    },
-    {
-      "id": "1538888e636d",
-      "source": "hackernews",
-      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
-      "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
-      "score": 0.61,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:12.626298+00:00",
-      "extra": {
-        "hn_id": 50694650,
-        "points": 49,
-        "comments": 8,
-        "by": "umerf",
-        "time": 1796002811,
-        "hn_url": "https://news.ycombinator.com/item?id=50694650"
-      }
-    },
-    {
-      "id": "4e4fa341e6b1",
-      "source": "hackernews",
-      "title": "How to Brew Solar Powered Coffee",
-      "url": "https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/",
-      "score": 0.79,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:12.676780+00:00",
-      "extra": {
-        "hn_id": 50669096,
-        "points": 44,
-        "comments": 23,
-        "by": "Sir_Twist",
-        "time": 1795799251,
-        "hn_url": "https://news.ycombinator.com/item?id=50669096"
-      }
-    },
-    {
-      "id": "12a47cf411c4",
-      "source": "hackernews",
-      "title": "New York Ban AI Chatbot Toys for 5 Years",
-      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
-      "score": 1.26,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:12.727585+00:00",
-      "extra": {
-        "hn_id": 50635246,
-        "points": 81,
-        "comments": 30,
-        "by": "DeepLogin",
-        "time": 1795556990,
-        "hn_url": "https://news.ycombinator.com/item?id=50635246"
-      }
-    },
-    {
-      "id": "7902a9971db1",
-      "source": "hackernews",
-      "title": "Nearly 2B credentials exposed in a publicly accessible database",
-      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-      "score": 3.85,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:12.778043+00:00",
-      "extra": {
-        "hn_id": 50690043,
-        "points": 224,
-        "comments": 107,
-        "by": "basilgohar",
-        "time": 1795973169,
-        "hn_url": "https://news.ycombinator.com/item?id=50690043"
-      }
-    },
-    {
-      "id": "d57d8c5421ab",
-      "source": "hackernews",
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "url": "https://arxiv.org/abs/2611.27425",
-      "score": 3.18,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:12.829113+00:00",
-      "extra": {
-        "hn_id": 50689903,
-        "points": 213,
-        "comments": 70,
-        "by": "hvp1621",
-        "time": 1795972322,
-        "hn_url": "https://news.ycombinator.com/item?id=50689903"
-      }
-    },
-    {
-      "id": "da872210d968",
-      "source": "hackernews",
-      "title": "Banned from Google?",
-      "url": "https://bannedfromgoogle.com/",
-      "score": 7.22,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:12.879099+00:00",
-      "extra": {
-        "hn_id": 50693315,
-        "points": 425,
-        "comments": 198,
-        "by": "ondas",
-        "time": 1795993347,
-        "hn_url": "https://news.ycombinator.com/item?id=50693315"
-      }
-    },
-    {
-      "id": "24ea33f5fa2d",
-      "source": "hackernews",
-      "title": "So, I rewrote my game in C3",
-      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
-      "score": 1.15,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:12.929031+00:00",
-      "extra": {
-        "hn_id": 50671342,
-        "points": 92,
-        "comments": 15,
-        "by": "lerno",
-        "time": 1795811370,
-        "hn_url": "https://news.ycombinator.com/item?id=50671342"
-      }
-    },
-    {
-      "id": "c4ee4ddb2989",
-      "source": "hackernews",
-      "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
-      "url": "https://hyperties.org/machine/games/zork/",
-      "score": 0.28,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:12.978678+00:00",
-      "extra": {
-        "hn_id": 50673082,
-        "points": 25,
-        "comments": 2,
-        "by": "DonHopkins",
-        "time": 1795825506,
-        "hn_url": "https://news.ycombinator.com/item?id=50673082"
-      }
-    },
-    {
-      "id": "a06959d9dee7",
-      "source": "hackernews",
-      "title": "Mass Destruction of Weapons",
-      "url": "https://computer.rip/2026-11-22-mass-destruction-of-weapons.html",
-      "score": 0.9,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:13.028213+00:00",
-      "extra": {
-        "hn_id": 50617489,
-        "points": 55,
-        "comments": 23,
-        "by": "Sniffnoy",
-        "time": 1795461424,
-        "hn_url": "https://news.ycombinator.com/item?id=50617489"
-      }
-    },
-    {
-      "id": "3c7456e31de3",
-      "source": "hackernews",
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "score": 8.29,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:13.080737+00:00",
-      "extra": {
-        "hn_id": 50691466,
-        "points": 363,
-        "comments": 311,
-        "by": "bifftastic",
-        "time": 1795982042,
-        "hn_url": "https://news.ycombinator.com/item?id=50691466"
-      }
-    },
-    {
-      "id": "8b4a84a1ea3b",
-      "source": "hackernews",
-      "title": "Why I can't sell you a €1 email inbox",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-      "score": 12.45,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:13.129858+00:00",
-      "extra": {
-        "hn_id": 50690685,
-        "points": 744,
-        "comments": 334,
-        "by": "amaccuish",
-        "time": 1795977302,
-        "hn_url": "https://news.ycombinator.com/item?id=50690685"
+        "hn_id": 50693649,
+        "points": 491,
+        "comments": 183,
+        "by": "nhatcher",
+        "time": 1795995577,
+        "hn_url": "https://news.ycombinator.com/item?id=50693649"
       }
     },
     {
@@ -370,107 +316,107 @@
       "source": "hackernews",
       "title": "The state of Rust allocators in 2026: stabilised",
       "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
-      "score": 0.04,
+      "score": 2.99,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:13.179522+00:00",
+      "timestamp": "2026-11-30T18:21:49.327950+00:00",
       "extra": {
         "hn_id": 50676130,
-        "points": 4,
-        "comments": 0,
+        "points": 185,
+        "comments": 76,
         "by": "fanf2",
         "time": 1795858929,
         "hn_url": "https://news.ycombinator.com/item?id=50676130"
       }
     },
     {
-      "id": "dd31b5061cdf",
+      "id": "03b525bdf0c0",
       "source": "hackernews",
-      "title": "Microplastics in household dust",
-      "url": "https://idw-online.de/en/news881452",
-      "score": 4.36,
+      "title": "JetBrains Subscription Prices Will Increase on February 1, 2027",
+      "url": "https://blog.jetbrains.com/blog/2026/11/30/jetbrains-subscription-prices-will-increase-on-february-1-2027/",
+      "score": 0.85,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:13.228986+00:00",
+      "timestamp": "2026-11-30T18:21:49.421847+00:00",
       "extra": {
-        "hn_id": 50690267,
-        "points": 170,
-        "comments": 177,
-        "by": "randycupertino",
-        "time": 1795974522,
-        "hn_url": "https://news.ycombinator.com/item?id=50690267"
+        "hn_id": 50702120,
+        "points": 34,
+        "comments": 34,
+        "by": "andyexeter",
+        "time": 1796056880,
+        "hn_url": "https://news.ycombinator.com/item?id=50702120"
       }
     },
     {
-      "id": "40489cbed602",
+      "id": "338df28dd282",
       "source": "hackernews",
-      "title": "Underrated reasons to be thankful VI",
-      "url": "https://dynomight.net/thanks-6/",
-      "score": 2.42,
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "score": 7.19,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:13.278271+00:00",
+      "timestamp": "2026-11-30T18:21:49.539285+00:00",
       "extra": {
-        "hn_id": 50690404,
-        "points": 166,
-        "comments": 51,
-        "by": "Curiositry",
-        "time": 1795975427,
-        "hn_url": "https://news.ycombinator.com/item?id=50690404"
+        "hn_id": 50689816,
+        "points": 515,
+        "comments": 136,
+        "by": "madflojo",
+        "time": 1795971774,
+        "hn_url": "https://news.ycombinator.com/item?id=50689816"
       }
     },
     {
-      "id": "ff651851fe74",
+      "id": "baf1fc58f7e4",
       "source": "hackernews",
-      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-      "score": 2.21,
+      "title": "Show HN: Dictate, an iPhone dictation keyboard that cleans up text on-device",
+      "url": "https://github.com/satviksinha/dictate",
+      "score": 0.07,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:13.330215+00:00",
+      "timestamp": "2026-11-30T18:21:49.587029+00:00",
       "extra": {
-        "hn_id": 50694304,
-        "points": 125,
-        "comments": 64,
-        "by": "extasetoi12",
-        "time": 1796000007,
-        "hn_url": "https://news.ycombinator.com/item?id=50694304"
+        "hn_id": 50701582,
+        "points": 6,
+        "comments": 1,
+        "by": "satviksinha2002",
+        "time": 1796054670,
+        "hn_url": "https://news.ycombinator.com/item?id=50701582"
       }
     },
     {
-      "id": "1e920941c923",
+      "id": "b5cf2013cb44",
       "source": "hackernews",
-      "title": "Looped Models are Fast Multi-Token Predictors",
-      "url": "https://arxiv.org/abs/2611.33896",
-      "score": 0.97,
+      "title": "Cloth Simulation with XBPD",
+      "url": "https://ricar.do/2026/11/26/cloth-sim.html",
+      "score": 0.78,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:13.380204+00:00",
+      "timestamp": "2026-11-30T18:21:49.645219+00:00",
       "extra": {
-        "hn_id": 50694426,
-        "points": 78,
-        "comments": 13,
-        "by": "ComputedCamp995",
-        "time": 1796000927,
-        "hn_url": "https://news.ycombinator.com/item?id=50694426"
+        "hn_id": 50670668,
+        "points": 51,
+        "comments": 18,
+        "by": "ricardobeat",
+        "time": 1795807314,
+        "hn_url": "https://news.ycombinator.com/item?id=50670668"
       }
     },
     {
-      "id": "ace365604708",
+      "id": "801b3ceeb522",
       "source": "hackernews",
-      "title": "\"This message has been on the screen for almost two hours now.\"",
-      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
-      "score": 4.88,
+      "title": "Universal 3D nanoscale assembly with DNA polycubes",
+      "url": "https://www.science.org/doi/10.1126/scirobotics.aeh7974",
+      "score": 0.71,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:13.430274+00:00",
+      "timestamp": "2026-11-30T18:21:49.731315+00:00",
       "extra": {
-        "hn_id": 50680841,
-        "points": 254,
-        "comments": 156,
-        "by": "firloop",
-        "time": 1795892267,
-        "hn_url": "https://news.ycombinator.com/item?id=50680841"
+        "hn_id": 50673685,
+        "points": 59,
+        "comments": 8,
+        "by": "OneManHorde",
+        "time": 1795831358,
+        "hn_url": "https://news.ycombinator.com/item?id=50673685"
       }
     },
     {
@@ -478,125 +424,431 @@
       "source": "hackernews",
       "title": "Emulator for Symbolics XL-1200 Lisp machine",
       "url": "https://unya.github.io/xl1200-emu/",
-      "score": 0.09,
+      "score": 1.2,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:13.480004+00:00",
+      "timestamp": "2026-11-30T18:21:49.810636+00:00",
       "extra": {
         "hn_id": 50695689,
-        "points": 7,
-        "comments": 1,
+        "points": 97,
+        "comments": 15,
         "by": "p_l",
         "time": 1796012235,
         "hn_url": "https://news.ycombinator.com/item?id=50695689"
       }
     },
     {
-      "id": "4d08c8773d81",
+      "id": "f6db96d10088",
       "source": "hackernews",
-      "title": "Borland's DOS compilers, rebuilt from their own binaries",
-      "url": "https://github.com/abedegno/borland-reborn",
-      "score": 3.4,
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "score": 2.23,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:13.531696+00:00",
+      "timestamp": "2026-11-30T18:21:49.860436+00:00",
       "extra": {
-        "hn_id": 50687448,
-        "points": 219,
-        "comments": 81,
-        "by": "frostbyte7",
-        "time": 1795956699,
-        "hn_url": "https://news.ycombinator.com/item?id=50687448"
-      }
-    },
-    {
-      "id": "e55ac0886e38",
-      "source": "hackernews",
-      "title": "Porting Old Llamasoft Games to iOS",
-      "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
-      "score": 0.38,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:13.582889+00:00",
-      "extra": {
-        "hn_id": 50693631,
-        "points": 27,
-        "comments": 7,
-        "by": "ingve",
-        "time": 1795995469,
-        "hn_url": "https://news.ycombinator.com/item?id=50693631"
-      }
-    },
-    {
-      "id": "c3e7a4ffe9a7",
-      "source": "hackernews",
-      "title": "The Math Behind Counter-Strike Surfing",
-      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
-      "score": 4.21,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:13.633929+00:00",
-      "extra": {
-        "hn_id": 50665337,
-        "points": 339,
+        "hn_id": 50693623,
+        "points": 141,
         "comments": 55,
-        "by": "v3gas",
-        "time": 1795776440,
-        "hn_url": "https://news.ycombinator.com/item?id=50665337"
+        "by": "hackthemack",
+        "time": 1795995414,
+        "hn_url": "https://news.ycombinator.com/item?id=50693623"
       }
     },
     {
-      "id": "ede6004e0dfc",
+      "id": "3e407fb09b65",
       "source": "hackernews",
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "score": 4.55,
+      "title": "Self-hosted software development factory",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "score": 5.38,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:13.685211+00:00",
+      "timestamp": "2026-11-30T18:21:49.906466+00:00",
       "extra": {
-        "hn_id": 50690625,
-        "points": 280,
-        "comments": 117,
-        "by": "ryanedennis",
-        "time": 1795976891,
-        "hn_url": "https://news.ycombinator.com/item?id=50690625"
+        "hn_id": 50693617,
+        "points": 302,
+        "comments": 157,
+        "by": "ingve",
+        "time": 1795995379,
+        "hn_url": "https://news.ycombinator.com/item?id=50693617"
       }
     },
     {
-      "id": "2d5ae9c9f051",
+      "id": "7902a9971db1",
       "source": "hackernews",
-      "title": "The End of Robot Learning and the Last Research Agenda",
-      "url": "https://vedder.io/misc/end_of_robot_learning.html",
-      "score": 1.08,
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "score": 5.44,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:13.739680+00:00",
+      "timestamp": "2026-11-30T18:21:49.972704+00:00",
       "extra": {
-        "hn_id": 50692592,
-        "points": 62,
-        "comments": 31,
-        "by": "gmays",
-        "time": 1795988890,
-        "hn_url": "https://news.ycombinator.com/item?id=50692592"
+        "hn_id": 50690043,
+        "points": 301,
+        "comments": 162,
+        "by": "basilgohar",
+        "time": 1795973169,
+        "hn_url": "https://news.ycombinator.com/item?id=50690043"
       }
     },
     {
-      "id": "583896a2355d",
+      "id": "b9afd43094e6",
       "source": "hackernews",
-      "title": "An exhaustive review of design tool hover areas",
-      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-      "score": 2.38,
+      "title": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
+      "url": "https://symphony.stavros.io",
+      "score": 0.43,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:13.795822+00:00",
+      "timestamp": "2026-11-30T18:21:50.071358+00:00",
       "extra": {
-        "hn_id": 50678242,
-        "points": 200,
-        "comments": 25,
-        "by": "bpierre",
-        "time": 1795877340,
-        "hn_url": "https://news.ycombinator.com/item?id=50678242"
+        "hn_id": 50699367,
+        "points": 31,
+        "comments": 8,
+        "by": "stavros",
+        "time": 1796044379,
+        "hn_url": "https://news.ycombinator.com/item?id=50699367"
+      }
+    },
+    {
+      "id": "da872210d968",
+      "source": "hackernews",
+      "title": "Banned from Google?",
+      "url": "https://bannedfromgoogle.com/",
+      "score": 14.73,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:50.115969+00:00",
+      "extra": {
+        "hn_id": 50693315,
+        "points": 890,
+        "comments": 389,
+        "by": "ondas",
+        "time": 1795993347,
+        "hn_url": "https://news.ycombinator.com/item?id=50693315"
+      }
+    },
+    {
+      "id": "d57d8c5421ab",
+      "source": "hackernews",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "score": 3.68,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:50.161115+00:00",
+      "extra": {
+        "hn_id": 50689903,
+        "points": 251,
+        "comments": 78,
+        "by": "hvp1621",
+        "time": 1795972322,
+        "hn_url": "https://news.ycombinator.com/item?id=50689903"
+      }
+    },
+    {
+      "id": "b26c2ca070de",
+      "source": "hackernews",
+      "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
+      "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+      "score": 0.04,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:50.207421+00:00",
+      "extra": {
+        "hn_id": 50703573,
+        "points": 4,
+        "comments": 0,
+        "by": "haunter",
+        "time": 1796062382,
+        "hn_url": "https://news.ycombinator.com/item?id=50703573"
+      }
+    },
+    {
+      "id": "3c7456e31de3",
+      "source": "hackernews",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "score": 14.15,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:50.368048+00:00",
+      "extra": {
+        "hn_id": 50691466,
+        "points": 614,
+        "comments": 534,
+        "by": "bifftastic",
+        "time": 1795982042,
+        "hn_url": "https://news.ycombinator.com/item?id=50691466"
+      }
+    },
+    {
+      "id": "79c572886b2a",
+      "source": "hackernews",
+      "title": "Historic Great Lakes Bulker Departs for Boneyard",
+      "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
+      "score": 1.09,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:50.440121+00:00",
+      "extra": {
+        "hn_id": 50673375,
+        "points": 64,
+        "comments": 30,
+        "by": "hermitdev",
+        "time": 1795828110,
+        "hn_url": "https://news.ycombinator.com/item?id=50673375"
+      }
+    },
+    {
+      "id": "d03e57972701",
+      "source": "hackernews",
+      "title": "So, how fast is numerical computation in Lean?",
+      "url": "https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/",
+      "score": 0.66,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:50.581699+00:00",
+      "extra": {
+        "hn_id": 50675526,
+        "points": 61,
+        "comments": 3,
+        "by": "matt_d",
+        "time": 1795850916,
+        "hn_url": "https://news.ycombinator.com/item?id=50675526"
+      }
+    },
+    {
+      "id": "a70bcf9562e0",
+      "source": "hackernews",
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "score": 9.02,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:50.637436+00:00",
+      "extra": {
+        "hn_id": 50693701,
+        "points": 381,
+        "comments": 347,
+        "by": "illidan1000",
+        "time": 1795995762,
+        "hn_url": "https://news.ycombinator.com/item?id=50693701"
+      }
+    },
+    {
+      "id": "8b4a84a1ea3b",
+      "source": "hackernews",
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "score": 16.32,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:50.795837+00:00",
+      "extra": {
+        "hn_id": 50690685,
+        "points": 944,
+        "comments": 459,
+        "by": "amaccuish",
+        "time": 1795977302,
+        "hn_url": "https://news.ycombinator.com/item?id=50690685"
+      }
+    },
+    {
+      "id": "8b30ff8e7da6",
+      "source": "hackernews",
+      "title": "Cook County [IL] courts shift to paper-only operations due to cyber incident",
+      "url": "https://wgntv.com/news/chicago-news/cook-county-courts-shift-to-paper-only-operations-monday-due-to-cybersecurity-incident/",
+      "score": 0.14,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:50.854099+00:00",
+      "extra": {
+        "hn_id": 50701477,
+        "points": 11,
+        "comments": 2,
+        "by": "toomuchtodo",
+        "time": 1796054142,
+        "hn_url": "https://news.ycombinator.com/item?id=50701477"
+      }
+    },
+    {
+      "id": "40489cbed602",
+      "source": "hackernews",
+      "title": "Underrated reasons to be thankful VI",
+      "url": "https://dynomight.net/thanks-6/",
+      "score": 3.44,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:50.905673+00:00",
+      "extra": {
+        "hn_id": 50690404,
+        "points": 224,
+        "comments": 80,
+        "by": "Curiositry",
+        "time": 1795975427,
+        "hn_url": "https://news.ycombinator.com/item?id=50690404"
+      }
+    },
+    {
+      "id": "24ea33f5fa2d",
+      "source": "hackernews",
+      "title": "So, I rewrote my game in C3",
+      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+      "score": 2.12,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:51.011234+00:00",
+      "extra": {
+        "hn_id": 50671342,
+        "points": 147,
+        "comments": 43,
+        "by": "lerno",
+        "time": 1795811370,
+        "hn_url": "https://news.ycombinator.com/item?id=50671342"
+      }
+    },
+    {
+      "id": "52b24489088c",
+      "source": "hackernews",
+      "title": "Topography of Tharsis Region on Mars",
+      "url": "https://www.esa.int/da/media/topography-of-tharsis-region-on-mars",
+      "score": 0.05,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:51.113255+00:00",
+      "extra": {
+        "hn_id": 50700451,
+        "points": 5,
+        "comments": 0,
+        "by": "bryanrasmussen",
+        "time": 1796049683,
+        "hn_url": "https://news.ycombinator.com/item?id=50700451"
+      }
+    },
+    {
+      "id": "1538888e636d",
+      "source": "hackernews",
+      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+      "score": 1.86,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:51.169054+00:00",
+      "extra": {
+        "hn_id": 50694650,
+        "points": 114,
+        "comments": 48,
+        "by": "umerf",
+        "time": 1796002811,
+        "hn_url": "https://news.ycombinator.com/item?id=50694650"
+      }
+    },
+    {
+      "id": "a06959d9dee7",
+      "source": "hackernews",
+      "title": "Mass Destruction of Weapons",
+      "url": "https://computer.rip/2026-11-22-mass-destruction-of-weapons.html",
+      "score": 1.87,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:51.254503+00:00",
+      "extra": {
+        "hn_id": 50617489,
+        "points": 118,
+        "comments": 46,
+        "by": "Sniffnoy",
+        "time": 1795461424,
+        "hn_url": "https://news.ycombinator.com/item?id=50617489"
+      }
+    },
+    {
+      "id": "03b525bdf0c0",
+      "source": "hackernews",
+      "title": "JetBrains raises IDE prices starting February 2027",
+      "url": "https://blog.jetbrains.com/blog/2026/11/30/jetbrains-subscription-prices-will-increase-on-february-1-2027/",
+      "score": 0.4,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:51.319054+00:00",
+      "extra": {
+        "hn_id": 50702138,
+        "points": 11,
+        "comments": 19,
+        "by": "burgerboii",
+        "time": 1796056970,
+        "hn_url": "https://news.ycombinator.com/item?id=50702138"
+      }
+    },
+    {
+      "id": "c4ee4ddb2989",
+      "source": "hackernews",
+      "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
+      "url": "https://hyperties.org/machine/games/zork/",
+      "score": 0.84,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:51.389355+00:00",
+      "extra": {
+        "hn_id": 50673082,
+        "points": 69,
+        "comments": 10,
+        "by": "DonHopkins",
+        "time": 1795825506,
+        "hn_url": "https://news.ycombinator.com/item?id=50673082"
+      }
+    },
+    {
+      "id": "36c4a2c5e330",
+      "source": "hackernews",
+      "title": "Show HN: Factorio but with Unreliable Components",
+      "url": "https://think-twice.me/public/rely/",
+      "score": 0.06,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:51.447087+00:00",
+      "extra": {
+        "hn_id": 50700168,
+        "points": 4,
+        "comments": 1,
+        "by": "zug_zug",
+        "time": 1796048200,
+        "hn_url": "https://news.ycombinator.com/item?id=50700168"
+      }
+    },
+    {
+      "id": "15556b036383",
+      "source": "hackernews",
+      "title": "Raspberry Pi OS goes to daily images, drops bundled browsers over AI-found bugs",
+      "url": "https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/",
+      "score": 0.04,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:51.498876+00:00",
+      "extra": {
+        "hn_id": 50702944,
+        "points": 4,
+        "comments": 0,
+        "by": "acossta",
+        "time": 1796059908,
+        "hn_url": "https://news.ycombinator.com/item?id=50702944"
+      }
+    },
+    {
+      "id": "dd31b5061cdf",
+      "source": "hackernews",
+      "title": "Microplastics in household dust",
+      "url": "https://idw-online.de/en/news881452",
+      "score": 5.54,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:51.545790+00:00",
+      "extra": {
+        "hn_id": 50690267,
+        "points": 207,
+        "comments": 231,
+        "by": "randycupertino",
+        "time": 1795974522,
+        "hn_url": "https://news.ycombinator.com/item?id=50690267"
       }
     },
     {
@@ -604,17 +856,125 @@
       "source": "hackernews",
       "title": "Marmot, an Alternative Go Compiler",
       "url": "https://marmot.gaurav.zip/",
-      "score": 1.48,
+      "score": 1.88,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:13.854675+00:00",
+      "timestamp": "2026-11-30T18:21:51.592396+00:00",
       "extra": {
         "hn_id": 50666051,
-        "points": 107,
-        "comments": 27,
+        "points": 129,
+        "comments": 39,
         "by": "andreynering",
         "time": 1795781884,
         "hn_url": "https://news.ycombinator.com/item?id=50666051"
+      }
+    },
+    {
+      "id": "70cb233b4731",
+      "source": "hackernews",
+      "title": "DC hospitality businesses use Kalshi to hedge/bet on government shutdown",
+      "url": "https://www.axios.com/local/washington-dc/2026/11/30/dc-businesses-kalshi-bet-government-shutdown",
+      "score": 0.07,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:51.642432+00:00",
+      "extra": {
+        "hn_id": 50702130,
+        "points": 6,
+        "comments": 1,
+        "by": "ryan_j_naughton",
+        "time": 1796056941,
+        "hn_url": "https://news.ycombinator.com/item?id=50702130"
+      }
+    },
+    {
+      "id": "29aaeb0dce47",
+      "source": "hackernews",
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "score": 3.74,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:51.688133+00:00",
+      "extra": {
+        "hn_id": 50686078,
+        "points": 221,
+        "comments": 102,
+        "by": "romania1",
+        "time": 1795941469,
+        "hn_url": "https://news.ycombinator.com/item?id=50686078"
+      }
+    },
+    {
+      "id": "99cdc9a883e4",
+      "source": "hackernews",
+      "title": "Letter to a Junior Technical Writer",
+      "url": "https://passo.uno/letter-to-a-junior-tech-writer/",
+      "score": 1.48,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:51.734136+00:00",
+      "extra": {
+        "hn_id": 50699102,
+        "points": 64,
+        "comments": 56,
+        "by": "eigenBasis",
+        "time": 1796042902,
+        "hn_url": "https://news.ycombinator.com/item?id=50699102"
+      }
+    },
+    {
+      "id": "34405308b874",
+      "source": "hackernews",
+      "title": "Self-improving software is inevitable",
+      "url": "https://boristane.com/blog/self-improving-software-is-inevitable/",
+      "score": 1.58,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:51.781065+00:00",
+      "extra": {
+        "hn_id": 50701110,
+        "points": 65,
+        "comments": 62,
+        "by": "tmach32",
+        "time": 1796052821,
+        "hn_url": "https://news.ycombinator.com/item?id=50701110"
+      }
+    },
+    {
+      "id": "38fc0ad460a8",
+      "source": "hackernews",
+      "title": "GoDaddy Faces Two Extortion Claims",
+      "url": "https://webhosting.today/2026/11/27/godaddy-faces-two-extortion-claims-one-with-a-37-5-gb-leak/",
+      "score": 0.07,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:51.827663+00:00",
+      "extra": {
+        "hn_id": 50701607,
+        "points": 6,
+        "comments": 1,
+        "by": "speckx",
+        "time": 1796054807,
+        "hn_url": "https://news.ycombinator.com/item?id=50701607"
+      }
+    },
+    {
+      "id": "5f09f2517781",
+      "source": "hackernews",
+      "title": "Goldman Sachs values Stack Overflow, which Prosus acquired for $1.8B, at $50M",
+      "url": "https://twitter.com/refsrc/status/2127426272737612080",
+      "score": 2.42,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:51.872154+00:00",
+      "extra": {
+        "hn_id": 50701168,
+        "points": 90,
+        "comments": 101,
+        "by": "jmsflknr",
+        "time": 1796053013,
+        "hn_url": "https://news.ycombinator.com/item?id=50701168"
       }
     },
     {
@@ -622,14 +982,14 @@
       "source": "hackernews",
       "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
       "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "score": 10.77,
+      "score": 11.24,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:13.927490+00:00",
+      "timestamp": "2026-11-30T18:21:51.918342+00:00",
       "extra": {
         "hn_id": 50686688,
-        "points": 622,
-        "comments": 303,
+        "points": 650,
+        "comments": 316,
         "by": "bloopernova",
         "time": 1795949191,
         "hn_url": "https://news.ycombinator.com/item?id=50686688"
@@ -640,71 +1000,17 @@
       "source": "hackernews",
       "title": "Your family should have a shared two-factor authentication code",
       "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-      "score": 5.61,
+      "score": 6.09,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:13.988555+00:00",
+      "timestamp": "2026-11-30T18:21:51.962368+00:00",
       "extra": {
         "hn_id": 50687538,
-        "points": 367,
-        "comments": 129,
+        "points": 402,
+        "comments": 138,
         "by": "robin_reala",
         "time": 1795957320,
         "hn_url": "https://news.ycombinator.com/item?id=50687538"
-      }
-    },
-    {
-      "id": "29aaeb0dce47",
-      "source": "hackernews",
-      "title": "Get a Cable Modem Go to Jail (1999)",
-      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-      "score": 3.43,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:14.040009+00:00",
-      "extra": {
-        "hn_id": 50686078,
-        "points": 205,
-        "comments": 92,
-        "by": "romania1",
-        "time": 1795941469,
-        "hn_url": "https://news.ycombinator.com/item?id=50686078"
-      }
-    },
-    {
-      "id": "d0e634e215e5",
-      "source": "hackernews",
-      "title": "Study explains why radiation-triggered failures occur in electronics",
-      "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
-      "score": 0.68,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:14.097002+00:00",
-      "extra": {
-        "hn_id": 50651729,
-        "points": 59,
-        "comments": 6,
-        "by": "giuliomagnifico",
-        "time": 1795670049,
-        "hn_url": "https://news.ycombinator.com/item?id=50651729"
-      }
-    },
-    {
-      "id": "c5102ba2eb06",
-      "source": "hackernews",
-      "title": "A Completely Useless Instruction?",
-      "url": "https://www.os2museum.com/wp/a-completely-useless-instruction/",
-      "score": 0.59,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:14.159577+00:00",
-      "extra": {
-        "hn_id": 50670180,
-        "points": 56,
-        "comments": 2,
-        "by": "ingve",
-        "time": 1795804561,
-        "hn_url": "https://news.ycombinator.com/item?id=50670180"
       }
     },
     {
@@ -712,899 +1018,611 @@
       "source": "hackernews",
       "title": "So you want to build a mainstream formally verifiable language",
       "url": "https://danilafe.com/blog/verifiable_language/",
-      "score": 2.13,
+      "score": 2.37,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:14.225817+00:00",
+      "timestamp": "2026-11-30T18:21:52.015120+00:00",
       "extra": {
         "hn_id": 50687017,
-        "points": 105,
-        "comments": 72,
+        "points": 117,
+        "comments": 80,
         "by": "mpweiher",
         "time": 1795952244,
         "hn_url": "https://news.ycombinator.com/item?id=50687017"
       }
     },
     {
-      "id": "23919371b21e",
+      "id": "1e920941c923",
       "source": "hackernews",
-      "title": "Update on Google Account Suspensions",
-      "url": "https://twitter.com/NewsFromGoogle/status/2127222026578563134",
-      "score": 0.2,
+      "title": "Looped Models are Fast Multi-Token Predictors",
+      "url": "https://arxiv.org/abs/2611.33896",
+      "score": 1.5,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:14.282223+00:00",
+      "timestamp": "2026-11-30T18:21:52.063524+00:00",
       "extra": {
-        "hn_id": 50695375,
-        "points": 16,
-        "comments": 3,
-        "by": "aragonite",
-        "time": 1796008891,
-        "hn_url": "https://news.ycombinator.com/item?id=50695375"
+        "hn_id": 50694426,
+        "points": 123,
+        "comments": 18,
+        "by": "ComputedCamp995",
+        "time": 1796000927,
+        "hn_url": "https://news.ycombinator.com/item?id=50694426"
       }
     },
     {
-      "id": "ba1874cf7e8d",
+      "id": "ede6004e0dfc",
       "source": "hackernews",
-      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-      "score": 4.57,
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "score": 5.43,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:14.341057+00:00",
+      "timestamp": "2026-11-30T18:21:52.108195+00:00",
       "extra": {
-        "hn_id": 50689389,
-        "points": 326,
-        "comments": 87,
-        "by": "DeepLogin",
-        "time": 1795969467,
-        "hn_url": "https://news.ycombinator.com/item?id=50689389"
+        "hn_id": 50690625,
+        "points": 314,
+        "comments": 153,
+        "by": "ryanedennis",
+        "time": 1795976891,
+        "hn_url": "https://news.ycombinator.com/item?id=50690625"
       }
     },
     {
-      "id": "604b216753b4",
+      "id": "cbf9e1a00f4a",
       "source": "hackernews",
-      "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
-      "url": "https://akkartik.name/post/straumli",
-      "score": 2.81,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:14.390257+00:00",
-      "extra": {
-        "hn_id": 50652028,
-        "points": 139,
-        "comments": 95,
-        "by": "akkartik",
-        "time": 1795673298,
-        "hn_url": "https://news.ycombinator.com/item?id=50652028"
-      }
-    },
-    {
-      "id": "9dab4b4c19cb",
-      "source": "hackernews",
-      "title": "Increased Capacity Amplifies Direction",
-      "url": "https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html",
-      "score": 0.42,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:14.441616+00:00",
-      "extra": {
-        "hn_id": 50693574,
-        "points": 23,
-        "comments": 13,
-        "by": "OakNinja",
-        "time": 1795995127,
-        "hn_url": "https://news.ycombinator.com/item?id=50693574"
-      }
-    },
-    {
-      "id": "5bf2eca343f9",
-      "source": "hackernews",
-      "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
-      "url": "https://github.com/oxydizer/rediwm",
-      "score": 1.08,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:14.492330+00:00",
-      "extra": {
-        "hn_id": 50693390,
-        "points": 65,
-        "comments": 29,
-        "by": "oxydizer",
-        "time": 1795993936,
-        "hn_url": "https://news.ycombinator.com/item?id=50693390"
-      }
-    },
-    {
-      "id": "c481f757c8bb",
-      "source": "hackernews",
-      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
-      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
-      "score": 3.69,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:14.543648+00:00",
-      "extra": {
-        "hn_id": 50629853,
-        "points": 189,
-        "comments": 120,
-        "by": "speckx",
-        "time": 1795535032,
-        "hn_url": "https://news.ycombinator.com/item?id=50629853"
-      }
-    },
-    {
-      "id": "f22514159148",
-      "source": "hackernews",
-      "title": "If It Floats",
-      "url": "https://blog.coredump.cx/p/if-it-floats",
-      "score": 0.09,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:14.593924+00:00",
-      "extra": {
-        "hn_id": 50693725,
-        "points": 9,
-        "comments": 0,
-        "by": "surprisetalk",
-        "time": 1795995909,
-        "hn_url": "https://news.ycombinator.com/item?id=50693725"
-      }
-    },
-    {
-      "id": "9b2d8c142ec2",
-      "source": "hackernews",
-      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
-      "score": 0.09,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:14.646201+00:00",
-      "extra": {
-        "hn_id": 50695740,
-        "points": 7,
-        "comments": 1,
-        "by": "dabinat",
-        "time": 1796012725,
-        "hn_url": "https://news.ycombinator.com/item?id=50695740"
-      }
-    },
-    {
-      "id": "680d7e3474f4",
-      "source": "hackernews",
-      "title": "FAFO: Don't Get Got",
-      "url": "https://neonronin.sh/blog/stop-putting-model-keys-in-the-sandbox/",
+      "title": "Study reveals that new US data centers would emit as much CO2 as Spain",
+      "url": "https://www.kadoa.com/datacenter/insights/data-center-signed-load-emissions",
       "score": 0.05,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:14.697156+00:00",
+      "timestamp": "2026-11-30T18:21:52.152656+00:00",
       "extra": {
-        "hn_id": 50694921,
+        "hn_id": 50701237,
         "points": 5,
         "comments": 0,
-        "by": "pandemicsyn",
-        "time": 1796004952,
-        "hn_url": "https://news.ycombinator.com/item?id=50694921"
+        "by": "hubraumhugo",
+        "time": 1796053233,
+        "hn_url": "https://news.ycombinator.com/item?id=50701237"
       }
     },
     {
-      "id": "9d21cacdb003",
+      "id": "08e03689b531",
       "source": "hackernews",
-      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
-      "url": "https://bbenchoff.com/pages/Salesforce.html",
-      "score": 1.12,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:14.747561+00:00",
-      "extra": {
-        "hn_id": 50689469,
-        "points": 70,
-        "comments": 28,
-        "by": "wanderingjew",
-        "time": 1795969972,
-        "hn_url": "https://news.ycombinator.com/item?id=50689469"
-      }
-    },
-    {
-      "id": "e6cdfb28ddc5",
-      "source": "hackernews",
-      "title": "Are atmospheric CO2 levels lowering our intelligence and making us anxious?",
-      "url": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious",
-      "score": 2.39,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:14.798040+00:00",
-      "extra": {
-        "hn_id": 50693326,
-        "points": 119,
-        "comments": 80,
-        "by": "simonebrunozzi",
-        "time": 1795993390,
-        "hn_url": "https://news.ycombinator.com/item?id=50693326"
-      }
-    },
-    {
-      "id": "5c72b65b108e",
-      "source": "hackernews",
-      "title": "Google CEO promises to review Gemini-related Google account bans",
-      "url": "https://twitter.com/sundarpichai/status/2127253022636130380",
-      "score": 0.1,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:14.848438+00:00",
-      "extra": {
-        "hn_id": 50695970,
-        "points": 8,
-        "comments": 1,
-        "by": "cft",
-        "time": 1796015535,
-        "hn_url": "https://news.ycombinator.com/item?id=50695970"
-      }
-    },
-    {
-      "id": "b3a139339101",
-      "source": "hackernews",
-      "title": "Audible removes download option for purchased audiobooks",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "score": 23.14,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:14.900270+00:00",
-      "extra": {
-        "hn_id": 50676723,
-        "points": 1480,
-        "comments": 556,
-        "by": "DeepLogin",
-        "time": 1795866687,
-        "hn_url": "https://news.ycombinator.com/item?id=50676723"
-      }
-    },
-    {
-      "id": "284a9da9f496",
-      "source": "hackernews",
-      "title": "A portable SCTP userland stack",
-      "url": "https://github.com/sctplab/usrsctp",
-      "score": 0.92,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:14.950262+00:00",
-      "extra": {
-        "hn_id": 50689083,
-        "points": 38,
-        "comments": 36,
-        "by": "mococa",
-        "time": 1795967501,
-        "hn_url": "https://news.ycombinator.com/item?id=50689083"
-      }
-    },
-    {
-      "id": "40d1cd424a0e",
-      "source": "hackernews",
-      "title": "Ask HN: What software and hardware are you sing for self hosted LLM rigs?",
-      "url": "https://news.ycombinator.com/item?id=50695664",
-      "score": 0.09,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:14.999595+00:00",
-      "extra": {
-        "hn_id": 50695664,
-        "points": 7,
-        "comments": 1,
-        "by": "NegativeLatency",
-        "time": 1796011977,
-        "hn_url": "https://news.ycombinator.com/item?id=50695664"
-      }
-    },
-    {
-      "id": "3ec260ae205c",
-      "source": "hackernews",
-      "title": "Drones 'Swarmed' US Army Base at RAF Lakenheath in Suffolk in November",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/28/drones-us-army-base-raf-lakenheath-suffolk-november",
-      "score": 0.04,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:15.051626+00:00",
-      "extra": {
-        "hn_id": 50695917,
-        "points": 4,
-        "comments": 0,
-        "by": "cisc",
-        "time": 1796014948,
-        "hn_url": "https://news.ycombinator.com/item?id=50695917"
-      }
-    },
-    {
-      "id": "800ad999ee20",
-      "source": "hackernews",
-      "title": "People who refuse to let their gadgets die",
-      "url": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/",
-      "score": 3.27,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:15.102924+00:00",
-      "extra": {
-        "hn_id": 50656350,
-        "points": 125,
-        "comments": 135,
-        "by": "FinnLobsien",
-        "time": 1795707246,
-        "hn_url": "https://news.ycombinator.com/item?id=50656350"
-      }
-    },
-    {
-      "id": "9800d37e522c",
-      "source": "hackernews",
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "url": "https://tinysfo.com/",
-      "score": 8.61,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:15.153971+00:00",
-      "extra": {
-        "hn_id": 50681616,
-        "points": 594,
-        "comments": 178,
-        "by": "eiiot",
-        "time": 1795897177,
-        "hn_url": "https://news.ycombinator.com/item?id=50681616"
-      }
-    },
-    {
-      "id": "3f617822145c",
-      "source": "hackernews",
-      "title": "Have You Tried Using Your Agent?",
-      "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
-      "score": 0.86,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:15.204488+00:00",
-      "extra": {
-        "hn_id": 50690417,
-        "points": 38,
-        "comments": 32,
-        "by": "Curiositry",
-        "time": 1795975490,
-        "hn_url": "https://news.ycombinator.com/item?id=50690417"
-      }
-    },
-    {
-      "id": "97237421d803",
-      "source": "hackernews",
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "url": "https://www.attentionshoppers.net/",
-      "score": 7.46,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:15.264999+00:00",
-      "extra": {
-        "hn_id": 50684400,
-        "points": 513,
-        "comments": 155,
-        "by": "ChrisArchitect",
-        "time": 1795919063,
-        "hn_url": "https://news.ycombinator.com/item?id=50684400"
-      }
-    },
-    {
-      "id": "f666df25418d",
-      "source": "hackernews",
-      "title": "The Shortest IPv6 Addresses",
-      "url": "https://ache.one/notes/vanity-ipv6",
+      "title": "Show HN: 15,000 HN-recommended books, 100 AI insights per book",
+      "url": "https://books.opendb.app/",
       "score": 0.07,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:15.418727+00:00",
+      "timestamp": "2026-11-30T18:21:52.199429+00:00",
       "extra": {
-        "hn_id": 50693825,
-        "points": 7,
-        "comments": 0,
-        "by": "zdw",
-        "time": 1795996552,
-        "hn_url": "https://news.ycombinator.com/item?id=50693825"
-      }
-    },
-    {
-      "id": "bc96be90bc7f",
-      "source": "hackernews",
-      "title": "Show HN: Moon Quest – pixel space platformer in one HTML file",
-      "url": "https://cyberhx-spacectf.vercel.app",
-      "score": 0.01,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:15.851770+00:00",
-      "extra": {
-        "hn_id": 50696234,
-        "points": 1,
-        "comments": 0,
-        "by": "cyberhx",
-        "time": 1796018214,
-        "hn_url": "https://news.ycombinator.com/item?id=50696234"
-      }
-    },
-    {
-      "id": "7147284a10fd",
-      "source": "hackernews",
-      "title": "Show HN: MinGent – A supply-chain-resistant AI agent for Windows",
-      "url": "https://mingent.org/",
-      "score": 0.01,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:15.960100+00:00",
-      "extra": {
-        "hn_id": 50696223,
-        "points": 1,
-        "comments": 0,
-        "by": "zenpositive",
-        "time": 1796018121,
-        "hn_url": "https://news.ycombinator.com/item?id=50696223"
-      }
-    },
-    {
-      "id": "ee32cef3c8ce",
-      "source": "hackernews",
-      "title": "GlycoPezil – Daily Wellness and Blood Sugar Support",
-      "url": "https://open.spotify.com/episode/4rIzBEWJPkLysPuY0E3vD7",
-      "score": 0.03,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:16.031749+00:00",
-      "extra": {
-        "hn_id": 50696208,
-        "points": 1,
-        "comments": 1,
-        "by": "johnncrosby",
-        "time": 1796018016,
-        "hn_url": "https://news.ycombinator.com/item?id=50696208"
-      }
-    },
-    {
-      "id": "63c584aa037d",
-      "source": "hackernews",
-      "title": "Show HN: Back in Time 1.7.0",
-      "url": "https://github.com/bit-team/backintime/releases/tag/v1.7.0",
-      "score": 0.02,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:16.154044+00:00",
-      "extra": {
-        "hn_id": 50696183,
-        "points": 2,
-        "comments": 0,
-        "by": "buhtz",
-        "time": 1796017839,
-        "hn_url": "https://news.ycombinator.com/item?id=50696183"
-      }
-    },
-    {
-      "id": "3d46e7984416",
-      "source": "hackernews",
-      "title": "Show HN: Just going back to 2000s era build a have a look to space game",
-      "url": "https://github.com/Tekush1/cyberhx_spacectf",
-      "score": 0.01,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:16.240210+00:00",
-      "extra": {
-        "hn_id": 50696178,
-        "points": 1,
-        "comments": 0,
-        "by": "cyberhx",
-        "time": 1796017817,
-        "hn_url": "https://news.ycombinator.com/item?id=50696178"
-      }
-    },
-    {
-      "id": "bf2df4e90790",
-      "source": "hackernews",
-      "title": "Acorn – earn money running AI jobs on your Mac",
-      "url": "https://acorncompute.com/",
-      "score": 0.01,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:16.290755+00:00",
-      "extra": {
-        "hn_id": 50696159,
-        "points": 1,
-        "comments": 0,
-        "by": "Austin_Conlon",
-        "time": 1796017680,
-        "hn_url": "https://news.ycombinator.com/item?id=50696159"
-      }
-    },
-    {
-      "id": "ffb29fd837c5",
-      "source": "hackernews",
-      "title": "AT&T L-carrier cable network (1960s/1970s era pre-fiber coaxial longhaul)",
-      "url": "https://www.coldwarcomms.org/l5/",
-      "score": 0.01,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:16.339788+00:00",
-      "extra": {
-        "hn_id": 50696155,
-        "points": 1,
-        "comments": 0,
-        "by": "walrus01",
-        "time": 1796017639,
-        "hn_url": "https://news.ycombinator.com/item?id=50696155"
-      }
-    },
-    {
-      "id": "15b0cf4e450c",
-      "source": "hackernews",
-      "title": "Winning Comma AI's PCB Golf Contest",
-      "url": "https://anasmalas.com/7999/",
-      "score": 0.01,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:16.389167+00:00",
-      "extra": {
-        "hn_id": 50696150,
-        "points": 1,
-        "comments": 0,
-        "by": "bschne",
-        "time": 1796017598,
-        "hn_url": "https://news.ycombinator.com/item?id=50696150"
-      }
-    },
-    {
-      "id": "eabf7999dd3f",
-      "source": "hackernews",
-      "title": "KarenBench: How Much of a Karen Is Any Given Superintelligence?",
-      "url": "https://porkicoder.com/research/karenbench.html",
-      "score": 0.01,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:16.439038+00:00",
-      "extra": {
-        "hn_id": 50696129,
-        "points": 1,
-        "comments": 0,
-        "by": "atomicnature",
-        "time": 1796017305,
-        "hn_url": "https://news.ycombinator.com/item?id=50696129"
-      }
-    },
-    {
-      "id": "7d7011439719",
-      "source": "hackernews",
-      "title": "How to make Agent tool chains work inside AppContainer",
-      "url": "https://finshield.finogeeks.club/en/blog/appcontainer-child-processes.html",
-      "score": 0.01,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:16.520115+00:00",
-      "extra": {
-        "hn_id": 50696108,
-        "points": 1,
-        "comments": 0,
-        "by": "tgbaggio",
-        "time": 1796017078,
-        "hn_url": "https://news.ycombinator.com/item?id=50696108"
-      }
-    },
-    {
-      "id": "3f35fdf4384d",
-      "source": "hackernews",
-      "title": "Melting 3,041 Nespresso capsules to make a moka pot [video]",
-      "url": "https://www.youtube.com/watch?v=sD7EUUR06VI",
-      "score": 0.01,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:16.569333+00:00",
-      "extra": {
-        "hn_id": 50696106,
-        "points": 1,
-        "comments": 0,
-        "by": "isnotchicago",
-        "time": 1796017021,
-        "hn_url": "https://news.ycombinator.com/item?id=50696106"
-      }
-    },
-    {
-      "id": "eaa1f0681b81",
-      "source": "hackernews",
-      "title": "Tsunami warning issued after 7.5 earthquake in the Aleutian Islands",
-      "url": "https://cedarnews.net/newstasks/1214329/tsunami-warning-alaska/",
-      "score": 0.01,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:16.619291+00:00",
-      "extra": {
-        "hn_id": 50696098,
-        "points": 1,
-        "comments": 0,
-        "by": "extasetoi12",
-        "time": 1796016949,
-        "hn_url": "https://news.ycombinator.com/item?id=50696098"
-      }
-    },
-    {
-      "id": "6d5436578416",
-      "source": "hackernews",
-      "title": "My Father, John le Carré, Knew Whom to Trust",
-      "url": "https://www.nytimes.com/2026/11/29/opinion/john-le-carre-spies-morals.html",
-      "score": 0.02,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:16.668302+00:00",
-      "extra": {
-        "hn_id": 50696061,
-        "points": 2,
-        "comments": 0,
-        "by": "saikatsg",
-        "time": 1796016562,
-        "hn_url": "https://news.ycombinator.com/item?id=50696061"
-      }
-    },
-    {
-      "id": "b79694731bce",
-      "source": "hackernews",
-      "title": "Bob – describe a mechanical part, get an editable solid in the browser",
-      "url": "https://patriotxy.com/bob",
-      "score": 0.02,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:16.720961+00:00",
-      "extra": {
-        "hn_id": 50696050,
-        "points": 2,
-        "comments": 0,
-        "by": "feynmansletters",
-        "time": 1796016466,
-        "hn_url": "https://news.ycombinator.com/item?id=50696050"
-      }
-    },
-    {
-      "id": "4202980ea972",
-      "source": "hackernews",
-      "title": "Show HN: OpenCode Subagent Router",
-      "url": "https://github.com/JacobNWolf/opencode-subagent-router",
-      "score": 0.02,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:16.773177+00:00",
-      "extra": {
-        "hn_id": 50696037,
-        "points": 2,
-        "comments": 0,
-        "by": "JacobWolf",
-        "time": 1796016343,
-        "hn_url": "https://news.ycombinator.com/item?id=50696037"
-      }
-    },
-    {
-      "id": "fae22dc9e150",
-      "source": "hackernews",
-      "title": "TrenTorch: Learn machine learning by building it",
-      "url": "https://trentorch.com/",
-      "score": 0.02,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:16.826141+00:00",
-      "extra": {
-        "hn_id": 50696035,
-        "points": 2,
-        "comments": 0,
-        "by": "auraham",
-        "time": 1796016311,
-        "hn_url": "https://news.ycombinator.com/item?id=50696035"
-      }
-    },
-    {
-      "id": "3075e91c250e",
-      "source": "hackernews",
-      "title": "Show HN: Keen, the Key Evidence Engine (Open Source ISMS/GRC Tool)",
-      "url": "https://keen.cloud",
-      "score": 0.02,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:16.880867+00:00",
-      "extra": {
-        "hn_id": 50695999,
-        "points": 2,
-        "comments": 0,
-        "by": "_mig5",
-        "time": 1796015864,
-        "hn_url": "https://news.ycombinator.com/item?id=50695999"
-      }
-    },
-    {
-      "id": "c132a67b1b0d",
-      "source": "hackernews",
-      "title": "Full water bottles may soon pass US airport security",
-      "url": "https://www.executivetraveller.com/tsa-precheck-full-water-bottles",
-      "score": 0.02,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:16.930897+00:00",
-      "extra": {
-        "hn_id": 50695987,
-        "points": 2,
-        "comments": 0,
-        "by": "motionlessveloc",
-        "time": 1796015715,
-        "hn_url": "https://news.ycombinator.com/item?id=50695987"
-      }
-    },
-    {
-      "id": "9acd05fc797c",
-      "source": "hackernews",
-      "title": "Ask HN: What would you do at your company if RSA rumor comes out true?",
-      "url": "https://news.ycombinator.com/item?id=50695969",
-      "score": 0.04,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:17.034513+00:00",
-      "extra": {
-        "hn_id": 50695969,
+        "hn_id": 50699148,
         "points": 4,
-        "comments": 0,
-        "by": "gouterz",
-        "time": 1796015535,
-        "hn_url": "https://news.ycombinator.com/item?id=50695969"
+        "comments": 2,
+        "by": "xh2012",
+        "time": 1796043192,
+        "hn_url": "https://news.ycombinator.com/item?id=50699148"
       }
     },
     {
-      "id": "bb3f6bf880cd",
+      "id": "ad807eb03256",
       "source": "hackernews",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "title": "Generating one image on my laptop took 52 minutes",
+      "url": "https://bharatgoel.com/writing/one-image-took-52-minutes",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:52.330136+00:00",
+      "extra": {
+        "hn_id": 50703694,
+        "points": 1,
+        "comments": 0,
+        "by": "goelbharat",
+        "time": 1796062872,
+        "hn_url": "https://news.ycombinator.com/item?id=50703694"
+      }
+    },
+    {
+      "id": "d008458da800",
+      "source": "hackernews",
+      "title": "Unmistakable – Offline SARIF scanner and skill to stop \"AI slop\" UIs",
+      "url": "https://github.com/AntonioCardenas/unmistakable",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:52.378715+00:00",
+      "extra": {
+        "hn_id": 50703688,
+        "points": 1,
+        "comments": 0,
+        "by": "AntonioCardenas",
+        "time": 1796062857,
+        "hn_url": "https://news.ycombinator.com/item?id=50703688"
+      }
+    },
+    {
+      "id": "66019b99c0c0",
+      "source": "hackernews",
+      "title": "Nvidia brings 200k GPUs to Israel in $20B AI infrastructure push",
+      "url": "https://www.calcalistech.com/ctechnews/article/dxjgchqry",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:52.441649+00:00",
+      "extra": {
+        "hn_id": 50703686,
+        "points": 1,
+        "comments": 0,
+        "by": "danielklnstein",
+        "time": 1796062852,
+        "hn_url": "https://news.ycombinator.com/item?id=50703686"
+      }
+    },
+    {
+      "id": "8e45cf9e9b55",
+      "source": "hackernews",
+      "title": "Experiments extend qubit lifetime without repeated error syndrome measurements",
+      "url": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:52.490615+00:00",
+      "extra": {
+        "hn_id": 50703651,
+        "points": 1,
+        "comments": 0,
+        "by": "gmays",
+        "time": 1796062674,
+        "hn_url": "https://news.ycombinator.com/item?id=50703651"
+      }
+    },
+    {
+      "id": "45f4372b11ca",
+      "source": "hackernews",
+      "title": "Florida Doctor, Medical Employees Convicted of Falsifying Clinical Trial Data",
+      "url": "https://www.justice.gov/opa/pr/florida-doctor-and-medical-research-employees-convicted-falsifying-data-clinical-trials-new",
       "score": 0.04,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:17.087443+00:00",
+      "timestamp": "2026-11-30T18:21:52.538589+00:00",
       "extra": {
-        "hn_id": 50695939,
-        "points": 3,
+        "hn_id": 50703614,
+        "points": 2,
         "comments": 1,
-        "by": "nlpnerd",
-        "time": 1796015256,
-        "hn_url": "https://news.ycombinator.com/item?id=50695939"
+        "by": "randycupertino",
+        "time": 1796062527,
+        "hn_url": "https://news.ycombinator.com/item?id=50703614"
       }
     },
     {
-      "id": "a1ca147ddc3d",
+      "id": "1315dd476d93",
       "source": "hackernews",
-      "title": "Refurb weekend: Silicon Graphics Fuel times two",
-      "url": "http://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html",
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/2026",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:52.589160+00:00",
+      "extra": {
+        "hn_id": 50703599,
+        "points": 1,
+        "comments": 0,
+        "by": "qsort",
+        "time": 1796062475,
+        "hn_url": "https://news.ycombinator.com/item?id=50703599"
+      }
+    },
+    {
+      "id": "b50c8a138eeb",
+      "source": "hackernews",
+      "title": "Decido is #2 on the leaderboard for catching AI hallucinations, ahead of GPT,Jev",
+      "url": "https://getdecido.ai/",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:52.643790+00:00",
+      "extra": {
+        "hn_id": 50703592,
+        "points": 1,
+        "comments": 0,
+        "by": "gauravapiscean",
+        "time": 1796062457,
+        "hn_url": "https://news.ycombinator.com/item?id=50703592"
+      }
+    },
+    {
+      "id": "431088743fbc",
+      "source": "hackernews",
+      "title": "Salesforce and AWS Bring Trusted Business Context to AI",
+      "url": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/?bc=HL",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:52.708133+00:00",
+      "extra": {
+        "hn_id": 50703590,
+        "points": 1,
+        "comments": 0,
+        "by": "qainsights",
+        "time": 1796062452,
+        "hn_url": "https://news.ycombinator.com/item?id=50703590"
+      }
+    },
+    {
+      "id": "b360285989e1",
+      "source": "hackernews",
+      "title": "DovleEntry – double-entry personal finance in a file you own",
+      "url": "https://www.dovleentry.com/en/",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:52.754639+00:00",
+      "extra": {
+        "hn_id": 50703588,
+        "points": 1,
+        "comments": 0,
+        "by": "vgimenog",
+        "time": 1796062431,
+        "hn_url": "https://news.ycombinator.com/item?id=50703588"
+      }
+    },
+    {
+      "id": "eb773e0f4a4f",
+      "source": "hackernews",
+      "title": "I made a game about quantum immortality",
+      "url": "https://ninefold.club",
       "score": 0.03,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:17.140834+00:00",
+      "timestamp": "2026-11-30T18:21:52.801144+00:00",
       "extra": {
-        "hn_id": 50695937,
-        "points": 3,
-        "comments": 0,
-        "by": "todsacerdoti",
-        "time": 1796015223,
-        "hn_url": "https://news.ycombinator.com/item?id=50695937"
+        "hn_id": 50703577,
+        "points": 1,
+        "comments": 1,
+        "by": "flymetothestar",
+        "time": 1796062402,
+        "hn_url": "https://news.ycombinator.com/item?id=50703577"
       }
     },
     {
-      "id": "c92ae3edb3e0",
+      "id": "cba12d654780",
       "source": "hackernews",
-      "title": "Re-Skilling rather than De-Skilling [video]",
-      "url": "https://www.youtube.com/watch?v=MuJ4iDO9v7w",
+      "title": "Does Behavior Emerge from Beyond the Physical World?",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:52.894761+00:00",
+      "extra": {
+        "hn_id": 50703569,
+        "points": 1,
+        "comments": 0,
+        "by": "dverlaeckt80",
+        "time": 1796062359,
+        "hn_url": "https://news.ycombinator.com/item?id=50703569"
+      }
+    },
+    {
+      "id": "c666254811e8",
+      "source": "hackernews",
+      "title": "Bitemporal Modeling in TypeDB",
+      "url": "https://typedb.com/blog/bitemporal-modeling-in-typedb",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:52.939710+00:00",
+      "extra": {
+        "hn_id": 50703567,
+        "points": 1,
+        "comments": 0,
+        "by": "flyingsilverfin",
+        "time": 1796062338,
+        "hn_url": "https://news.ycombinator.com/item?id=50703567"
+      }
+    },
+    {
+      "id": "b50f8eeee1f2",
+      "source": "hackernews",
+      "title": "MyMuse: A Personal Museum for Post-Visit Inquiry and Reflection (Cool HCI Paper)",
+      "url": "https://arxiv.org/abs/2611.32169",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:52.985456+00:00",
+      "extra": {
+        "hn_id": 50703566,
+        "points": 1,
+        "comments": 0,
+        "by": "mrpandatush",
+        "time": 1796062331,
+        "hn_url": "https://news.ycombinator.com/item?id=50703566"
+      }
+    },
+    {
+      "id": "d5341fd55101",
+      "source": "hackernews",
+      "title": "DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
       "score": 0.02,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:17.191402+00:00",
+      "timestamp": "2026-11-30T18:21:53.032860+00:00",
       "extra": {
-        "hn_id": 50695936,
+        "hn_id": 50703563,
         "points": 2,
         "comments": 0,
-        "by": "todsacerdoti",
-        "time": 1796015215,
-        "hn_url": "https://news.ycombinator.com/item?id=50695936"
+        "by": "ersinesen",
+        "time": 1796062305,
+        "hn_url": "https://news.ycombinator.com/item?id=50703563"
       }
     },
     {
-      "id": "dfad4a515e3a",
+      "id": "c7b21673cf79",
       "source": "hackernews",
-      "title": "I built a open source firewall for AI agents because prompts aren't security",
-      "url": "https://quaspar.com/technologies/charavyuha",
+      "title": "Interior-Exterior Fusion Can Improve ADAS Safety",
+      "url": "https://www.aptiv.com/en/insights/article/how-interior-exterior-fusion-can-improve-adas-safety",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:53.078621+00:00",
+      "extra": {
+        "hn_id": 50703553,
+        "points": 1,
+        "comments": 0,
+        "by": "ohjeez",
+        "time": 1796062288,
+        "hn_url": "https://news.ycombinator.com/item?id=50703553"
+      }
+    },
+    {
+      "id": "1b5ca4747bc5",
+      "source": "hackernews",
+      "title": "Jensen Huang's Jackets",
+      "url": "https://en.wikipedia.org/wiki/Jensen_Huang%27s_jackets",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:53.123098+00:00",
+      "extra": {
+        "hn_id": 50703547,
+        "points": 1,
+        "comments": 0,
+        "by": "gjvc",
+        "time": 1796062262,
+        "hn_url": "https://news.ycombinator.com/item?id=50703547"
+      }
+    },
+    {
+      "id": "da0683b8f5bf",
+      "source": "hackernews",
+      "title": "Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:53.167576+00:00",
+      "extra": {
+        "hn_id": 50703544,
+        "points": 1,
+        "comments": 0,
+        "by": "ersinesen",
+        "time": 1796062252,
+        "hn_url": "https://news.ycombinator.com/item?id=50703544"
+      }
+    },
+    {
+      "id": "0dede862df2b",
+      "source": "hackernews",
+      "title": "Show HN: Leaderboard of the most popular open-source developers and projects",
+      "url": "https://git-star-ranking.com/",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:53.213919+00:00",
+      "extra": {
+        "hn_id": 50703539,
+        "points": 1,
+        "comments": 0,
+        "by": "pengly",
+        "time": 1796062236,
+        "hn_url": "https://news.ycombinator.com/item?id=50703539"
+      }
+    },
+    {
+      "id": "f4b590359003",
+      "source": "hackernews",
+      "title": "Linus Torvalds loses it over a 41,000-line Linux kernel 'fix'",
+      "url": "https://www.zdnet.com/innovation/linus-torvalds-ai-code-rant-linux-kernel/",
       "score": 0.03,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:17.242992+00:00",
+      "timestamp": "2026-11-30T18:21:53.260886+00:00",
       "extra": {
-        "hn_id": 50695919,
-        "points": 3,
-        "comments": 0,
-        "by": "Banchala",
-        "time": 1796014998,
-        "hn_url": "https://news.ycombinator.com/item?id=50695919"
+        "hn_id": 50703538,
+        "points": 1,
+        "comments": 1,
+        "by": "CrankyBear",
+        "time": 1796062227,
+        "hn_url": "https://news.ycombinator.com/item?id=50703538"
       }
     },
     {
-      "id": "210bca796f6b",
+      "id": "07f24bdef912",
       "source": "hackernews",
-      "title": "TypeFlow – Your AI-Powered Keyboard and Writing Assistant",
-      "url": "https://apps.apple.com/in/app/typeflow-ai-keyboard-writer/id6478379763",
+      "title": "Show HN: Bafle – A music player built with Effect UI",
+      "url": "https://bafle.app/",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:53.305319+00:00",
+      "extra": {
+        "hn_id": 50703536,
+        "points": 1,
+        "comments": 0,
+        "by": "5h1rU",
+        "time": 1796062222,
+        "hn_url": "https://news.ycombinator.com/item?id=50703536"
+      }
+    },
+    {
+      "id": "620be8a601f3",
+      "source": "hackernews",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:53.350657+00:00",
+      "extra": {
+        "hn_id": 50703533,
+        "points": 1,
+        "comments": 0,
+        "by": "ersinesen",
+        "time": 1796062201,
+        "hn_url": "https://news.ycombinator.com/item?id=50703533"
+      }
+    },
+    {
+      "id": "ba53e244a7f5",
+      "source": "hackernews",
+      "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
+      "url": "https://github.com/maam00/fujikit",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:53.394875+00:00",
+      "extra": {
+        "hn_id": 50703504,
+        "points": 1,
+        "comments": 0,
+        "by": "maam00",
+        "time": 1796062085,
+        "hn_url": "https://news.ycombinator.com/item?id=50703504"
+      }
+    },
+    {
+      "id": "eaa126e7f2c1",
+      "source": "hackernews",
+      "title": "The Autoresearcher",
+      "url": "https://www.theautoresearcher.com",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:53.440171+00:00",
+      "extra": {
+        "hn_id": 50703503,
+        "points": 1,
+        "comments": 0,
+        "by": "cichlify",
+        "time": 1796062079,
+        "hn_url": "https://news.ycombinator.com/item?id=50703503"
+      }
+    },
+    {
+      "id": "8247460465b8",
+      "source": "hackernews",
+      "title": "Mainframe Garage – Where big computers live",
+      "url": "https://mainframe-garage.com/en.html#",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:53.485363+00:00",
+      "extra": {
+        "hn_id": 50703485,
+        "points": 1,
+        "comments": 0,
+        "by": "rbanffy",
+        "time": 1796062042,
+        "hn_url": "https://news.ycombinator.com/item?id=50703485"
+      }
+    },
+    {
+      "id": "34b0449d8eb4",
+      "source": "hackernews",
+      "title": "Elon Musk Just Built What ASML Feared Most [video]",
+      "url": "https://www.youtube.com/watch?v=gCjUKGTWgNs",
+      "score": 0.03,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:53.530500+00:00",
+      "extra": {
+        "hn_id": 50703479,
+        "points": 3,
+        "comments": 0,
+        "by": "Bender",
+        "time": 1796062032,
+        "hn_url": "https://news.ycombinator.com/item?id=50703479"
+      }
+    },
+    {
+      "id": "99b87c181d39",
+      "source": "hackernews",
+      "title": "Making the Most of Small Context Windows in Local LLMs",
+      "url": "https://alex.kirk.at/2026/11/30/making-the-most-of-small-context-windows-in-local-llms/",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-11-30T18:21:53.602588+00:00",
+      "extra": {
+        "hn_id": 50703466,
+        "points": 1,
+        "comments": 0,
+        "by": "akirk",
+        "time": 1796061993,
+        "hn_url": "https://news.ycombinator.com/item?id=50703466"
+      }
+    },
+    {
+      "id": "d5539395effb",
+      "source": "hackernews",
+      "title": "Amodei Calls for 'Speed Limits' on Self-Improving AI",
+      "url": "https://www.wsj.com/tech/ai/amodei-calls-for-speed-limits-on-self-improving-ai-ae1e7d6a",
       "score": 0.04,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:17.343422+00:00",
+      "timestamp": "2026-11-30T18:21:53.723678+00:00",
       "extra": {
-        "hn_id": 50695902,
-        "points": 3,
-        "comments": 1,
-        "by": "cheatcodeforgta",
-        "time": 1796014783,
-        "hn_url": "https://news.ycombinator.com/item?id=50695902"
-      }
-    },
-    {
-      "id": "0ffee2293c86",
-      "source": "hackernews",
-      "title": "OpenAI's named replacements for GPT-5 and a function tool on Chat Completions",
-      "url": "https://vessels.newrealitylabs.com/retirements/gpt-5",
-      "score": 0.04,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:17.395521+00:00",
-      "extra": {
-        "hn_id": 50695895,
+        "hn_id": 50703462,
         "points": 2,
         "comments": 1,
-        "by": "sftueni",
-        "time": 1796014708,
-        "hn_url": "https://news.ycombinator.com/item?id=50695895"
+        "by": "bookofjoe",
+        "time": 1796061983,
+        "hn_url": "https://news.ycombinator.com/item?id=50703462"
       }
     },
     {
-      "id": "09cb6ab55794",
+      "id": "6e463075c28e",
       "source": "hackernews",
-      "title": "Thank Goodness for Libertarian Law Firms",
-      "url": "https://www.nationalreview.com/articles/thank-goodness-for-libertarian-law-firms",
-      "score": 0.04,
+      "title": "First four chapters of WD Rowan debut novel available free",
+      "url": "https://wdrowan.com/#newsletter",
+      "score": 0.01,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:17.448247+00:00",
+      "timestamp": "2026-11-30T18:21:53.787396+00:00",
       "extra": {
-        "hn_id": 50695871,
-        "points": 3,
-        "comments": 1,
-        "by": "ArizonaGal",
-        "time": 1796014338,
-        "hn_url": "https://news.ycombinator.com/item?id=50695871"
-      }
-    },
-    {
-      "id": "6c37d5c4066e",
-      "source": "hackernews",
-      "title": "What Is Ultra-Low Latency Streaming? Use Cases and Real-Time Delivery",
-      "url": "https://www.red5.net/blog/what-is-ultra-low-latency-why-does-it-matter/",
-      "score": 0.02,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-11-30T05:57:17.499675+00:00",
-      "extra": {
-        "hn_id": 50695862,
-        "points": 2,
+        "hn_id": 50703456,
+        "points": 1,
         "comments": 0,
-        "by": "mondainx",
-        "time": 1796014251,
-        "hn_url": "https://news.ycombinator.com/item?id=50695862"
+        "by": "jackgruber",
+        "time": 1796061956,
+        "hn_url": "https://news.ycombinator.com/item?id=50703456"
       }
     },
     {
-      "id": "2bdba2b1b66e",
+      "id": "80cdc4954eb5",
       "source": "hackernews",
-      "title": "Show HN: Zephy – Find end-of-life software in your repos, images and SBOMs",
-      "url": "https://github.com/0xbadshah/zephy",
-      "score": 0.02,
+      "title": "The Shipbreakers (2000)",
+      "url": "https://web.archive.org/web/20120102105223/https://www.wesjones.com/shipbreakers.htm",
+      "score": 0.01,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-11-30T05:57:17.551538+00:00",
+      "timestamp": "2026-11-30T18:21:53.898088+00:00",
       "extra": {
-        "hn_id": 50695846,
-        "points": 2,
+        "hn_id": 50703453,
+        "points": 1,
         "comments": 0,
-        "by": "bnchandrapal",
-        "time": 1796014039,
-        "hn_url": "https://news.ycombinator.com/item?id=50695846"
+        "by": "libraryofbabel",
+        "time": 1796061941,
+        "hn_url": "https://news.ycombinator.com/item?id=50703453"
       }
     }
   ]
