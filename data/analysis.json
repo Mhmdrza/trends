@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-04T12:47:43.229786+00:00",
-  "scrape_timestamp": "2026-12-04T12:46:09.492165+00:00",
-  "total_items_analyzed": 89,
+  "timestamp": "2026-12-05T00:36:15.763736+00:00",
+  "scrape_timestamp": "2026-12-05T00:34:39.088567+00:00",
+  "total_items_analyzed": 88,
   "sources_summary": {
     "youtube": {
       "count": 0,
@@ -16,7 +16,7 @@
       "status": "ok"
     },
     "hackernews": {
-      "count": 89,
+      "count": 88,
       "status": "ok"
     },
     "twitter": {
@@ -27,516 +27,559 @@
   "cross_platform_gaps": [],
   "velocity_leaders": [
     {
-      "title": "NixOS 26.11",
-      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "title": "The Animated Elliptic Curve",
+      "url": "https://curves.xargs.org",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 7.92,
-      "velocity": 37.0,
+      "base_score": 0.04,
+      "velocity": 30.667,
       "velocity_label": "exploding",
-      "combined_score": 732.6
+      "combined_score": 3.07
     },
     {
-      "title": "Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "title": "Where does the Fourier transform come from?",
+      "url": "https://fasterik.net/blog/where-does-the-fourier-transform-come-from/",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 10.53,
-      "velocity": 26.0,
-      "velocity_label": "exploding",
-      "combined_score": 684.45
-    },
-    {
-      "title": "Laravel for COBOL",
-      "url": "https://github.com/pihedy/laravel-cobol",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 6.88,
+      "base_score": 1.03,
       "velocity": 18.0,
       "velocity_label": "exploding",
-      "combined_score": 309.6
+      "combined_score": 46.35
     },
     {
-      "title": "Launching S3 Wormhole",
-      "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+      "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 3.15,
-      "velocity": 18.0,
+      "base_score": 2.4,
+      "velocity": 16.667,
       "velocity_label": "exploding",
-      "combined_score": 141.75
+      "combined_score": 100.0
     },
     {
-      "title": "Mistral Crash Dynamics, aka Crashtral",
-      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "title": "Am I a developer or just a good Googler? (2013)",
+      "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 1.88,
-      "velocity": 18.0,
+      "base_score": 3.09,
+      "velocity": 14.438,
       "velocity_label": "exploding",
-      "combined_score": 84.6
-    },
-    {
-      "title": "Chrome will soon block certificate chains that include P-256 CA keys",
-      "url": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.02,
-      "velocity": 14.892,
-      "velocity_label": "exploding",
-      "combined_score": 0.74
-    },
-    {
-      "title": "What Could Object Pascal Look Like in 2030?",
-      "url": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 1.56,
-      "velocity": 14.833,
-      "velocity_label": "exploding",
-      "combined_score": 57.85
-    },
-    {
-      "title": "Plain Text Accounting",
-      "url": "https://plaintextaccounting.org/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.58,
-      "velocity": 13.571,
-      "velocity_label": "exploding",
-      "combined_score": 19.68
-    },
-    {
-      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-      "url": "https://www.grilled.media/feed-a-bee/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 8.05,
-      "velocity": 13.514,
-      "velocity_label": "exploding",
-      "combined_score": 271.97
-    },
-    {
-      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 4.18,
-      "velocity": 13.25,
-      "velocity_label": "exploding",
-      "combined_score": 138.46
-    },
-    {
-      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
-      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 4.08,
-      "velocity": 12.997,
-      "velocity_label": "exploding",
-      "combined_score": 132.57
-    },
-    {
-      "title": "HTML esoterica – en-GB vs. en_GB",
-      "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 2.03,
-      "velocity": 12.933,
-      "velocity_label": "exploding",
-      "combined_score": 65.64
-    },
-    {
-      "title": "New Qwen4-35B-A3B model knew it didn't know the book. Then it made up three more",
-      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/discussions/10",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.01,
-      "velocity": 12.746,
-      "velocity_label": "exploding",
-      "combined_score": 0.32
-    },
-    {
-      "title": "All software sucks (2007)",
-      "url": "https://harmful.cat-v.org/software/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 5.84,
-      "velocity": 12.458,
-      "velocity_label": "exploding",
-      "combined_score": 181.89
-    },
-    {
-      "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
-      "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 2.96,
-      "velocity": 12.379,
-      "velocity_label": "exploding",
-      "combined_score": 91.61
-    },
-    {
-      "title": "Transferring Human Thoughts into Qwen",
-      "url": "https://ruxytrace.com/research/thought-transfer/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 4.2,
-      "velocity": 12.063,
-      "velocity_label": "exploding",
-      "combined_score": 126.66
-    },
-    {
-      "title": "Please help me test this",
-      "url": "https://vesper.im-a-bird.com/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.01,
-      "velocity": 10.611,
-      "velocity_label": "exploding",
-      "combined_score": 0.27
-    },
-    {
-      "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
-      "url": "https://playground.archlang.uk/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 3.47,
-      "velocity": 10.36,
-      "velocity_label": "exploding",
-      "combined_score": 89.87
-    },
-    {
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 13.36,
-      "velocity": 9.94,
-      "velocity_label": "exploding",
-      "combined_score": 331.99
-    },
-    {
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.06,
-      "velocity": 9.841,
-      "velocity_label": "exploding",
-      "combined_score": 1.48
-    },
-    {
-      "title": "This Lady Is Hitting Every Shop in NYC (2024)",
-      "url": "https://annekadet.substack.com/p/locavore",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 2.06,
-      "velocity": 9.648,
-      "velocity_label": "exploding",
-      "combined_score": 49.69
-    },
-    {
-      "title": "The E-ink Computing Challenge",
-      "url": "https://riddle.press/the-e-ink-computing-challenge/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 5.35,
-      "velocity": 9.556,
-      "velocity_label": "exploding",
-      "combined_score": 127.81
-    },
-    {
-      "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
-      "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 6.7,
-      "velocity": 9.351,
-      "velocity_label": "exploding",
-      "combined_score": 156.63
-    },
-    {
-      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
-      "url": "https://github.com/giovantenne/nixorium",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 2.22,
-      "velocity": 9.124,
-      "velocity_label": "exploding",
-      "combined_score": 50.64
-    },
-    {
-      "title": "I wish we’d stop talking about how we’re going to cure cancer",
-      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 24.96,
-      "velocity": 8.72,
-      "velocity_label": "exploding",
-      "combined_score": 544.12
-    },
-    {
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 5.14,
-      "velocity": 8.444,
-      "velocity_label": "exploding",
-      "combined_score": 108.51
-    },
-    {
-      "title": "A Physical Modeled Synthesizer",
-      "url": "https://vsti.im-a-bird.com/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.01,
-      "velocity": 8.444,
-      "velocity_label": "exploding",
-      "combined_score": 0.21
-    },
-    {
-      "title": "The Atari Falcon: the computer that arrived too late",
-      "url": "https://www.spritefountain.com/atari-falcon-computer-arrived-too-late/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.01,
-      "velocity": 8.18,
-      "velocity_label": "exploding",
-      "combined_score": 0.2
-    },
-    {
-      "title": "Agent harnesses need their eBPF",
-      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 4.25,
-      "velocity": 7.987,
-      "velocity_label": "exploding",
-      "combined_score": 84.87
+      "combined_score": 111.53
     },
     {
       "title": "Phone Can Spot Undercover Cop Cars for You Using WiFi and Bluetooth",
       "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 0.07,
-      "velocity": 7.957,
-      "velocity_label": "exploding",
-      "combined_score": 1.39
-    },
-    {
-      "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
-      "url": "https://github.com/parterburn/even-more-gestures",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.3,
-      "velocity": 7.887,
-      "velocity_label": "exploding",
-      "combined_score": 5.92
-    },
-    {
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 5.78,
-      "velocity": 7.881,
-      "velocity_label": "exploding",
-      "combined_score": 113.89
-    },
-    {
-      "title": "AI Is Turning Sex Dolls into Romantic Companions",
-      "url": "https://www.bloomberg.com/features/2026-ai-companionship-robot-girlfriends/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.02,
-      "velocity": 7.8,
-      "velocity_label": "exploding",
-      "combined_score": 0.39
-    },
-    {
-      "title": "Is my website post-quantum?",
-      "url": "https://ismywebsitepostquantum.vercel.app/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.34,
-      "velocity": 7.685,
-      "velocity_label": "exploding",
-      "combined_score": 6.53
-    },
-    {
-      "title": "Phone Is a Kubernetes Node",
-      "url": "https://fzakaria.com/2026/11/27/your-phone-is-a-kubernetes-node",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.02,
-      "velocity": 7.6,
-      "velocity_label": "exploding",
-      "combined_score": 0.38
-    },
-    {
-      "title": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
-      "url": "https://github.com/someben/dungeon-bang",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 1.92,
-      "velocity": 7.579,
-      "velocity_label": "exploding",
-      "combined_score": 36.38
-    },
-    {
-      "title": "NSA advises immediate transition to post-quantum cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 46.74,
-      "velocity": 7.517,
-      "velocity_label": "exploding",
-      "combined_score": 878.42
-    },
-    {
-      "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
-      "url": "https://ctlogs.dev/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.41,
-      "velocity": 7.408,
-      "velocity_label": "exploding",
-      "combined_score": 7.59
-    },
-    {
-      "title": "Anatomy of a Counterfeit: Adventures in Fake MicroSD Cards",
-      "url": "https://crowsolutions.io/articles/post.html?p=2026-12-02-anatomy-of-a-counterfeit",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.03,
-      "velocity": 7.333,
-      "velocity_label": "exploding",
-      "combined_score": 0.55
-    },
-    {
-      "title": "Abundance and equality without teaching AI human values. 12 pages",
-      "url": "https://github.com/WhitePhoenixDev/Least-Wrong-AI",
-      "source": "hackernews",
-      "category": "tech",
       "base_score": 0.01,
-      "velocity": 6.927,
+      "velocity": 14.183,
       "velocity_label": "exploding",
-      "combined_score": 0.17
-    },
-    {
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 15.18,
-      "velocity": 6.85,
-      "velocity_label": "exploding",
-      "combined_score": 259.96
-    },
-    {
-      "title": "Personal Finance in Claude",
-      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 4.49,
-      "velocity": 6.811,
-      "velocity_label": "exploding",
-      "combined_score": 76.45
-    },
-    {
-      "title": "Decoding, Prompting, and Agents",
-      "url": "https://stochastic.blog/decoding-prompting-and-agents/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.01,
-      "velocity": 6.729,
-      "velocity_label": "exploding",
-      "combined_score": 0.17
-    },
-    {
-      "title": "Prelude 9B open European model",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 12.71,
-      "velocity": 6.601,
-      "velocity_label": "exploding",
-      "combined_score": 209.76
+      "combined_score": 0.35
     },
     {
       "title": "Keeping HTTPS Connections Safe in Chrome",
       "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 5.76,
-      "velocity": 6.5,
+      "base_score": 9.18,
+      "velocity": 12.617,
       "velocity_label": "exploding",
-      "combined_score": 93.6
+      "combined_score": 289.55
     },
     {
-      "title": "Show HN: System design you can run: 25 concepts in plain Python, checked by CI",
-      "url": "https://github.com/mannietech15/system-design-mastery",
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 4.99,
+      "velocity": 12.605,
+      "velocity_label": "exploding",
+      "combined_score": 157.25
+    },
+    {
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 5.53,
+      "velocity": 12.458,
+      "velocity_label": "exploding",
+      "combined_score": 172.24
+    },
+    {
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 10.25,
+      "velocity": 12.278,
+      "velocity_label": "exploding",
+      "combined_score": 314.63
+    },
+    {
+      "title": "Avoiding embarrassment is getting expensive",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 8.11,
+      "velocity": 11.403,
+      "velocity_label": "exploding",
+      "combined_score": 231.19
+    },
+    {
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "url": "https://github.com/needlestack/lest-c64",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 1.4,
+      "velocity": 10.822,
+      "velocity_label": "exploding",
+      "combined_score": 37.88
+    },
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 14.99,
+      "velocity": 10.376,
+      "velocity_label": "exploding",
+      "combined_score": 388.85
+    },
+    {
+      "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 1.58,
+      "velocity": 10.368,
+      "velocity_label": "exploding",
+      "combined_score": 40.95
+    },
+    {
+      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+      "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.03,
+      "velocity": 10.243,
+      "velocity_label": "exploding",
+      "combined_score": 0.77
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 9.71,
+      "velocity": 10.083,
+      "velocity_label": "exploding",
+      "combined_score": 244.77
+    },
+    {
+      "title": "Where else does P-256 live?",
+      "url": "https://unmitigatedrisk.com/2026/12/where-else-does-p-256-live/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.02,
+      "velocity": 9.987,
+      "velocity_label": "exploding",
+      "combined_score": 0.5
+    },
+    {
+      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+      "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
       "source": "hackernews",
       "category": "tech",
       "base_score": 0.01,
-      "velocity": 6.325,
+      "velocity": 9.946,
       "velocity_label": "exploding",
-      "combined_score": 0.16
+      "combined_score": 0.25
     },
     {
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "title": "Jensen Huang Testimony to Congress [pdf]",
+      "url": "https://assets.bwbx.io/documents/users/iqjWHBFdfxIU/rmj85rb7Yf2w/v0",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 6.12,
-      "velocity": 6.296,
+      "base_score": 0.03,
+      "velocity": 9.722,
       "velocity_label": "exploding",
-      "combined_score": 96.33
+      "combined_score": 0.73
     },
     {
-      "title": "Show HN: Venture News – HN for funding rounds",
-      "url": "https://news.ycombinator.com/item?id=50760036",
+      "title": "Launching S3 Wormhole",
+      "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 3.54,
+      "velocity": 8.5,
+      "velocity_label": "exploding",
+      "combined_score": 75.22
+    },
+    {
+      "title": "Minimax M4 Benchmarks on Artificial Analysis",
+      "url": "https://artificialanalysis.ai/models/minimax-m4",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.47,
+      "velocity": 8.458,
+      "velocity_label": "exploding",
+      "combined_score": 9.94
+    },
+    {
+      "title": "Plain Text Accounting",
+      "url": "https://plaintextaccounting.org/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 2.67,
+      "velocity": 8.236,
+      "velocity_label": "exploding",
+      "combined_score": 54.98
+    },
+    {
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "url": "https://cleanyour.tv",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 6.01,
+      "velocity": 8.149,
+      "velocity_label": "exploding",
+      "combined_score": 122.43
+    },
+    {
+      "title": "AI-written GPU kernels: 14 of 31 that pass their tests race under the PTX model",
+      "url": "https://github.com/ShreshthRajan/syncsan/blob/main/docs/findings/ai-kernels.md",
       "source": "hackernews",
       "category": "tech",
       "base_score": 0.01,
-      "velocity": 6.151,
+      "velocity": 7.958,
       "velocity_label": "exploding",
-      "combined_score": 0.15
+      "combined_score": 0.2
     },
     {
-      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
-      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
+      "url": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 2.79,
-      "velocity": 6.085,
+      "base_score": 1.21,
+      "velocity": 7.288,
       "velocity_label": "exploding",
-      "combined_score": 42.44
+      "combined_score": 22.05
     },
     {
-      "title": "Five killed in incident at secretive Russian nuclear research facility",
-      "url": "https://www.cnn.com/2026/12/04/europe/fatalities-research-institute-russian-nuclear-center-intl",
+      "title": "Nvidia finds 'material weakness' in controls over financial reporting",
+      "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.17,
+      "velocity": 7.108,
+      "velocity_label": "exploding",
+      "combined_score": 3.02
+    },
+    {
+      "title": "Show HN: My little VHS digitization project that turned into a family archive",
+      "url": "https://tapesplit.org",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.26,
+      "velocity": 7.07,
+      "velocity_label": "exploding",
+      "combined_score": 4.6
+    },
+    {
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 1.1,
+      "velocity": 6.9,
+      "velocity_label": "exploding",
+      "combined_score": 18.98
+    },
+    {
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 1.07,
+      "velocity": 6.886,
+      "velocity_label": "exploding",
+      "combined_score": 18.42
+    },
+    {
+      "title": "3D Printing Project",
+      "url": "https://strata-support-studio.pages.dev/#printers",
       "source": "hackernews",
       "category": "tech",
       "base_score": 0.01,
-      "velocity": 5.966,
+      "velocity": 6.833,
       "velocity_label": "exploding",
-      "combined_score": 0.15
+      "combined_score": 0.17
+    },
+    {
+      "title": "Rust (game) is being rewritten in C#",
+      "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 1.85,
+      "velocity": 6.613,
+      "velocity_label": "exploding",
+      "combined_score": 30.58
+    },
+    {
+      "title": "When your business needs a chatbot, what can go wrong?",
+      "url": "https://zerowithdot.com/blog/chatbot-security-for-business/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.04,
+      "velocity": 6.54,
+      "velocity_label": "exploding",
+      "combined_score": 0.65
+    },
+    {
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 13.23,
+      "velocity": 6.389,
+      "velocity_label": "exploding",
+      "combined_score": 211.31
+    },
+    {
+      "title": "AI may not be a bubble. But the way we're financing it might be",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.26,
+      "velocity": 6.333,
+      "velocity_label": "exploding",
+      "combined_score": 4.12
+    },
+    {
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 2.86,
+      "velocity": 6.318,
+      "velocity_label": "exploding",
+      "combined_score": 45.18
+    },
+    {
+      "title": "The spectrum between coding and vibe coding",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 2.63,
+      "velocity": 6.178,
+      "velocity_label": "exploding",
+      "combined_score": 40.62
+    },
+    {
+      "title": "China proposes rules to stop people falling in love with humanoid robots",
+      "url": "https://www.independent.co.uk/asia/china/china-rules-people-love-humanoid-robots-b3096103.html",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.02,
+      "velocity": 6.035,
+      "velocity_label": "exploding",
+      "combined_score": 0.3
+    },
+    {
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 3.74,
+      "velocity": 5.942,
+      "velocity_label": "exploding",
+      "combined_score": 55.56
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 15.12,
+      "velocity": 5.808,
+      "velocity_label": "exploding",
+      "combined_score": 219.56
+    },
+    {
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 3.0,
+      "velocity": 5.686,
+      "velocity_label": "exploding",
+      "combined_score": 42.64
+    },
+    {
+      "title": "Xolotl's Fast Mode: DeepSeek-v4.1 at 41 tok/s on a Gaming PC",
+      "url": "https://indrasmirror.au/blog-xolotl-deepseek-v41-fast-mode-41-tps",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.01,
+      "velocity": 5.655,
+      "velocity_label": "exploding",
+      "combined_score": 0.14
+    },
+    {
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 4.46,
+      "velocity": 5.481,
+      "velocity_label": "exploding",
+      "combined_score": 61.11
+    },
+    {
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 10.4,
+      "velocity": 5.263,
+      "velocity_label": "exploding",
+      "combined_score": 136.84
+    },
+    {
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "url": "https://offlaneai.com/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.36,
+      "velocity": 5.162,
+      "velocity_label": "exploding",
+      "combined_score": 4.65
+    },
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.02,
+      "velocity": 5.021,
+      "velocity_label": "exploding",
+      "combined_score": 0.25
+    },
+    {
+      "title": "Bitcoin faces a race against time to prepare for quantum threat",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.02,
+      "velocity": 4.889,
+      "velocity_label": "exploding",
+      "combined_score": 0.24
+    },
+    {
+      "title": "Nvidia delays 10-Q report",
+      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.03,
+      "velocity": 4.729,
+      "velocity_label": "exploding",
+      "combined_score": 0.35
+    },
+    {
+      "title": "Intelligence Is Compression for Humans",
+      "url": "https://jw.hn/intelligence-is-compression",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.02,
+      "velocity": 4.542,
+      "velocity_label": "exploding",
+      "combined_score": 0.23
+    },
+    {
+      "title": "BTC crashes under $42k as $1.9B is liquidated from the market in 30 mins",
+      "url": "https://twitter.com/WatcherGuru/status/2128990513831494106",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.28,
+      "velocity": 4.519,
+      "velocity_label": "exploding",
+      "combined_score": 3.16
+    },
+    {
+      "title": "Transferring human thoughts into Qwen",
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 4.32,
+      "velocity": 4.502,
+      "velocity_label": "exploding",
+      "combined_score": 48.62
+    },
+    {
+      "title": "Show HN: Pi-tva-toolbox Session-tree tools for the Pi coding agent",
+      "url": "https://github.com/asakin/pi-tva-toolbox",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.01,
+      "velocity": 4.425,
+      "velocity_label": "exploding",
+      "combined_score": 0.11
     }
   ],
   "niche_opportunities": [],
   "bridge_topics": [],
-  "linguistic_voids": [],
+  "linguistic_voids": [
+    {
+      "concept_cluster": [
+        "huang",
+        "jensen",
+        "nvidia",
+        "testimony"
+      ],
+      "concept_hint": "huang + jensen + nvidia + testimony",
+      "cluster_size": 4,
+      "discussion_count": 3,
+      "void_score": 18.0,
+      "examples": [
+        {
+          "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+          "source": "hackernews",
+          "matching_keywords": [
+            "huang",
+            "jensen",
+            "nvidia",
+            "testimony"
+          ]
+        },
+        {
+          "title": "Two Days of Secret Testimony Blew Up Trump, Huang and Nvidia",
+          "source": "hackernews",
+          "matching_keywords": [
+            "huang",
+            "nvidia",
+            "testimony"
+          ]
+        },
+        {
+          "title": "Jensen Huang Testimony to Congress [pdf]",
+          "source": "hackernews",
+          "matching_keywords": [
+            "huang",
+            "jensen",
+            "testimony"
+          ]
+        }
+      ]
+    }
+  ],
   "personal_relevance": [
     {
-      "title": "Future of Software Is Open Source",
-      "url": "https://bexx.io/post/future-of-software-is-open-source/",
+      "title": "Open Source Volumetric Capture",
+      "url": "https://ritmps.github.io/chumps/",
       "source": "hackernews",
       "category": "tech",
-      "score": 2.67,
+      "score": 1.1,
       "relevance": 0.111,
       "matching_tags": [
         "open",
@@ -548,7 +591,7 @@
       "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
       "source": "hackernews",
       "category": "tech",
-      "score": 15.45,
+      "score": 17.38,
       "relevance": 0.056,
       "matching_tags": [
         "open"
@@ -559,48 +602,48 @@
       "url": "https://openeurollm.eu/blog/prelude-announcement",
       "source": "hackernews",
       "category": "tech",
-      "score": 12.71,
+      "score": 13.62,
       "relevance": 0.056,
       "matching_tags": [
         "open"
       ]
     },
     {
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
       "source": "hackernews",
       "category": "tech",
-      "score": 7.82,
+      "score": 3.74,
       "relevance": 0.056,
       "matching_tags": [
-        "open"
+        "source"
       ]
     },
     {
-      "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
-      "url": "https://playground.archlang.uk/",
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "url": "https://offlaneai.com/",
       "source": "hackernews",
       "category": "tech",
-      "score": 3.47,
+      "score": 0.36,
       "relevance": 0.056,
       "matching_tags": [
-        "code"
+        "tools"
       ]
     },
     {
-      "title": "Honeypots that hack the hacking agent back",
-      "url": "https://github.com/NebuSec/ArtexPot",
+      "title": "New York Times to shut down APIs to protect content from unauthorized use",
+      "url": "https://www.reuters.com/business/media-telecom/new-york-times-shut-down-apis-protect-content-unauthorized-use-2026-12-04/",
       "source": "hackernews",
       "category": "tech",
-      "score": 1.58,
+      "score": 0.07,
       "relevance": 0.056,
       "matching_tags": [
-        "hacking"
+        "content"
       ]
     },
     {
-      "title": "Show HN: Asoapi – App Store intelligence API, remote MCP, and free ASO tools",
-      "url": "https://asoapi.dev/",
+      "title": "Show HN: Pi-tva-toolbox Session-tree tools for the Pi coding agent",
+      "url": "https://github.com/asakin/pi-tva-toolbox",
       "source": "hackernews",
       "category": "tech",
       "score": 0.01,
