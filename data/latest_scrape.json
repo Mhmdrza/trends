@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T20:44:06.981332+00:00",
+  "timestamp": "2026-12-17T04:30:25.360737+00:00",
   "sources": {
     "youtube": {
       "count": 0,
@@ -14,7 +14,7 @@
       "status": "ok"
     },
     "hackernews": {
-      "count": 88,
+      "count": 89,
       "status": "ok"
     },
     "twitter": {
@@ -24,21 +24,93 @@
   },
   "all_items": [
     {
-      "id": "0febebae3de1",
+      "id": "4d70daf5190c",
       "source": "hackernews",
-      "title": "The End of Anna's Archive",
-      "url": "https://annas-archive.gl/",
-      "score": 12.34,
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "score": 11.95,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:24.697771+00:00",
+      "timestamp": "2026-12-17T04:32:17.557043+00:00",
+      "extra": {
+        "hn_id": 50927980,
+        "points": 742,
+        "comments": 302,
+        "by": "slopinthebag",
+        "time": 1797464686,
+        "hn_url": "https://news.ycombinator.com/item?id=50927980"
+      }
+    },
+    {
+      "id": "0febebae3de1",
+      "source": "hackernews",
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "score": 35.77,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:17.585000+00:00",
       "extra": {
         "hn_id": 50924202,
-        "points": 913,
-        "comments": 214,
+        "points": 2618,
+        "comments": 639,
         "by": "jarboot",
         "time": 1797447520,
         "hn_url": "https://news.ycombinator.com/item?id=50924202"
+      }
+    },
+    {
+      "id": "4f2f8dbafbc5",
+      "source": "hackernews",
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "score": 12.1,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:17.612561+00:00",
+      "extra": {
+        "hn_id": 50925154,
+        "points": 835,
+        "comments": 250,
+        "by": "todsacerdoti",
+        "time": 1797451105,
+        "hn_url": "https://news.ycombinator.com/item?id=50925154"
+      }
+    },
+    {
+      "id": "d960d3167d60",
+      "source": "hackernews",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "score": 3.08,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:17.805693+00:00",
+      "extra": {
+        "hn_id": 50928210,
+        "points": 205,
+        "comments": 69,
+        "by": "MarcScott",
+        "time": 1797465872,
+        "hn_url": "https://news.ycombinator.com/item?id=50928210"
+      }
+    },
+    {
+      "id": "80892548ba58",
+      "source": "hackernews",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "score": 0.97,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:17.940806+00:00",
+      "extra": {
+        "hn_id": 50928992,
+        "points": 82,
+        "comments": 10,
+        "by": "wondersky",
+        "time": 1797469928,
+        "hn_url": "https://news.ycombinator.com/item?id=50928992"
       }
     },
     {
@@ -46,17 +118,35 @@
       "source": "hackernews",
       "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
       "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "score": 1.3,
+      "score": 5.39,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:24.731247+00:00",
+      "timestamp": "2026-12-17T04:32:18.226831+00:00",
       "extra": {
         "hn_id": 50924548,
-        "points": 105,
-        "comments": 17,
+        "points": 383,
+        "comments": 104,
         "by": "MrFinch",
         "time": 1797448780,
         "hn_url": "https://news.ycombinator.com/item?id=50924548"
+      }
+    },
+    {
+      "id": "ff082f934159",
+      "source": "hackernews",
+      "title": "Pixel Art for an Incompetent Artist",
+      "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+      "score": 0.4,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:18.381189+00:00",
+      "extra": {
+        "hn_id": 50890124,
+        "points": 29,
+        "comments": 7,
+        "by": "lawn",
+        "time": 1797257008,
+        "hn_url": "https://news.ycombinator.com/item?id=50890124"
       }
     },
     {
@@ -64,35 +154,53 @@
       "source": "hackernews",
       "title": "Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "score": 0.45,
+      "score": 4.17,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:24.764217+00:00",
+      "timestamp": "2026-12-17T04:32:18.435823+00:00",
       "extra": {
         "hn_id": 50925298,
-        "points": 42,
-        "comments": 2,
+        "points": 262,
+        "comments": 103,
         "by": "acossta",
         "time": 1797451645,
         "hn_url": "https://news.ycombinator.com/item?id=50925298"
       }
     },
     {
-      "id": "4f2f8dbafbc5",
+      "id": "c8907387446d",
       "source": "hackernews",
-      "title": "Own Your Phone Initiative",
-      "url": "https://www.ownyourphone.org/",
-      "score": 0.55,
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "score": 2.52,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:24.798104+00:00",
+      "timestamp": "2026-12-17T04:32:18.557181+00:00",
       "extra": {
-        "hn_id": 50925154,
-        "points": 49,
-        "comments": 4,
-        "by": "todsacerdoti",
-        "time": 1797451105,
-        "hn_url": "https://news.ycombinator.com/item?id=50925154"
+        "hn_id": 50927560,
+        "points": 185,
+        "comments": 45,
+        "by": "pmandelstein",
+        "time": 1797462145,
+        "hn_url": "https://news.ycombinator.com/item?id=50927560"
+      }
+    },
+    {
+      "id": "dcb5e0d0c283",
+      "source": "hackernews",
+      "title": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "score": 1.9,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:18.644238+00:00",
+      "extra": {
+        "hn_id": 50926931,
+        "points": 161,
+        "comments": 19,
+        "by": "sdko",
+        "time": 1797458748,
+        "hn_url": "https://news.ycombinator.com/item?id=50926931"
       }
     },
     {
@@ -100,53 +208,35 @@
       "source": "hackernews",
       "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
       "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-      "score": 1.22,
+      "score": 4.25,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:24.831588+00:00",
+      "timestamp": "2026-12-17T04:32:18.730492+00:00",
       "extra": {
         "hn_id": 50923985,
-        "points": 90,
-        "comments": 21,
+        "points": 306,
+        "comments": 79,
         "by": "wondersky",
         "time": 1797446747,
         "hn_url": "https://news.ycombinator.com/item?id=50923985"
       }
     },
     {
-      "id": "d8ab46ea38de",
+      "id": "e1519ae95dce",
       "source": "hackernews",
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "score": 0.75,
+      "title": "Upcoming Critical PHP Security Release",
+      "url": "https://www.php.net/archive/2026.php",
+      "score": 3.41,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:24.864650+00:00",
+      "timestamp": "2026-12-17T04:32:18.768162+00:00",
       "extra": {
-        "hn_id": 50924467,
-        "points": 54,
-        "comments": 14,
-        "by": "throwway262515",
-        "time": 1797448505,
-        "hn_url": "https://news.ycombinator.com/item?id=50924467"
-      }
-    },
-    {
-      "id": "35b4412ee207",
-      "source": "hackernews",
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "score": 5.42,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:24.898186+00:00",
-      "extra": {
-        "hn_id": 50920167,
-        "points": 339,
-        "comments": 135,
-        "by": "frizlab",
-        "time": 1797431354,
-        "hn_url": "https://news.ycombinator.com/item?id=50920167"
+        "hn_id": 50925121,
+        "points": 176,
+        "comments": 110,
+        "by": "xd",
+        "time": 1797450961,
+        "hn_url": "https://news.ycombinator.com/item?id=50925121"
       }
     },
     {
@@ -154,17 +244,53 @@
       "source": "hackernews",
       "title": "AI undermines decades of research on effective problem solving",
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "score": 3.53,
+      "score": 6.98,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:24.931386+00:00",
+      "timestamp": "2026-12-17T04:32:18.833921+00:00",
       "extra": {
         "hn_id": 50921804,
-        "points": 215,
-        "comments": 92,
+        "points": 416,
+        "comments": 188,
         "by": "eigenBasis",
         "time": 1797438197,
         "hn_url": "https://news.ycombinator.com/item?id=50921804"
+      }
+    },
+    {
+      "id": "7076c2c509d2",
+      "source": "hackernews",
+      "title": "One of the Largest Crab Aggregations Ever Recorded [video]",
+      "url": "https://www.youtube.com/watch?v=LrsSWNXLFyc",
+      "score": 0.4,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:18.877541+00:00",
+      "extra": {
+        "hn_id": 50867238,
+        "points": 32,
+        "comments": 5,
+        "by": "neom",
+        "time": 1797095278,
+        "hn_url": "https://news.ycombinator.com/item?id=50867238"
+      }
+    },
+    {
+      "id": "35b4412ee207",
+      "source": "hackernews",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "score": 7.63,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:18.964056+00:00",
+      "extra": {
+        "hn_id": 50920167,
+        "points": 451,
+        "comments": 208,
+        "by": "frizlab",
+        "time": 1797431354,
+        "hn_url": "https://news.ycombinator.com/item?id=50920167"
       }
     },
     {
@@ -172,35 +298,71 @@
       "source": "hackernews",
       "title": "Opensky – Open-source alternative to OpenAI Skydive",
       "url": "https://github.com/saadkamal/opensky",
-      "score": 4.38,
+      "score": 6.44,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:24.964981+00:00",
+      "timestamp": "2026-12-17T04:32:18.992196+00:00",
       "extra": {
         "hn_id": 50920909,
-        "points": 308,
-        "comments": 87,
+        "points": 464,
+        "comments": 120,
         "by": "alfanick",
         "time": 1797434346,
         "hn_url": "https://news.ycombinator.com/item?id=50920909"
       }
     },
     {
-      "id": "a2059f3b8ca2",
+      "id": "4e12e602ae92",
       "source": "hackernews",
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "score": 9.12,
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
+      "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "score": 0.26,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:24.998659+00:00",
+      "timestamp": "2026-12-17T04:32:19.059991+00:00",
       "extra": {
-        "hn_id": 50921547,
-        "points": 541,
-        "comments": 247,
-        "by": "acossta",
-        "time": 1797437008,
-        "hn_url": "https://news.ycombinator.com/item?id=50921547"
+        "hn_id": 50929378,
+        "points": 21,
+        "comments": 3,
+        "by": "zeristor",
+        "time": 1797472178,
+        "hn_url": "https://news.ycombinator.com/item?id=50929378"
+      }
+    },
+    {
+      "id": "bee72af77d3b",
+      "source": "hackernews",
+      "title": "Muse Ember 1.1",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "score": 2.5,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:19.088687+00:00",
+      "extra": {
+        "hn_id": 50925648,
+        "points": 151,
+        "comments": 66,
+        "by": "nthypes",
+        "time": 1797453113,
+        "hn_url": "https://news.ycombinator.com/item?id=50925648"
+      }
+    },
+    {
+      "id": "c6738d6a0d1b",
+      "source": "hackernews",
+      "title": "CU scientists discover first new land mammal from the US in 8 decades",
+      "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+      "score": 0.66,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:19.127269+00:00",
+      "extra": {
+        "hn_id": 50927987,
+        "points": 58,
+        "comments": 5,
+        "by": "caminanteblanco",
+        "time": 1797464736,
+        "hn_url": "https://news.ycombinator.com/item?id=50927987"
       }
     },
     {
@@ -208,14 +370,14 @@
       "source": "hackernews",
       "title": "Xorg-Server 26.1.0",
       "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-      "score": 0.21,
+      "score": 2.54,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.031974+00:00",
+      "timestamp": "2026-12-17T04:32:19.237958+00:00",
       "extra": {
         "hn_id": 50925118,
-        "points": 20,
-        "comments": 1,
+        "points": 149,
+        "comments": 70,
         "by": "marmight",
         "time": 1797450958,
         "hn_url": "https://news.ycombinator.com/item?id=50925118"
@@ -226,17 +388,89 @@
       "source": "hackernews",
       "title": "Allstate has been attacked almost continuously by AI tools",
       "url": "https://www.allstate.com/serviceupdate",
-      "score": 6.88,
+      "score": 9.73,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.065730+00:00",
+      "timestamp": "2026-12-17T04:32:19.318353+00:00",
       "extra": {
         "hn_id": 50921788,
-        "points": 320,
-        "comments": 245,
+        "points": 456,
+        "comments": 345,
         "by": "deroe",
         "time": 1797438123,
         "hn_url": "https://news.ycombinator.com/item?id=50921788"
+      }
+    },
+    {
+      "id": "d8ab46ea38de",
+      "source": "hackernews",
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "score": 2.92,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:19.364950+00:00",
+      "extra": {
+        "hn_id": 50924467,
+        "points": 142,
+        "comments": 100,
+        "by": "throwway262515",
+        "time": 1797448505,
+        "hn_url": "https://news.ycombinator.com/item?id=50924467"
+      }
+    },
+    {
+      "id": "e16e88fff9ad",
+      "source": "hackernews",
+      "title": "Rilke in Spain and the Spirit World",
+      "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/",
+      "score": 0.2,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:19.431570+00:00",
+      "extra": {
+        "hn_id": 50885457,
+        "points": 20,
+        "comments": 0,
+        "by": "Letterui",
+        "time": 1797224359,
+        "hn_url": "https://news.ycombinator.com/item?id=50885457"
+      }
+    },
+    {
+      "id": "7cfbff6cf3a3",
+      "source": "hackernews",
+      "title": "What's using all my System Data on iOS?",
+      "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+      "score": 2.23,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:19.526248+00:00",
+      "extra": {
+        "hn_id": 50921498,
+        "points": 145,
+        "comments": 52,
+        "by": "skimberk1",
+        "time": 1797436810,
+        "hn_url": "https://news.ycombinator.com/item?id=50921498"
+      }
+    },
+    {
+      "id": "a2059f3b8ca2",
+      "source": "hackernews",
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "score": 11.27,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:19.564152+00:00",
+      "extra": {
+        "hn_id": 50921547,
+        "points": 665,
+        "comments": 308,
+        "by": "acossta",
+        "time": 1797437008,
+        "hn_url": "https://news.ycombinator.com/item?id=50921547"
       }
     },
     {
@@ -244,17 +478,53 @@
       "source": "hackernews",
       "title": "SDR32 – A Modern RTL-SDR Alternative",
       "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
-      "score": 0.81,
+      "score": 2.08,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.132544+00:00",
+      "timestamp": "2026-12-17T04:32:19.620604+00:00",
       "extra": {
         "hn_id": 50923155,
-        "points": 55,
-        "comments": 17,
+        "points": 148,
+        "comments": 40,
         "by": "zdw",
         "time": 1797443652,
         "hn_url": "https://news.ycombinator.com/item?id=50923155"
+      }
+    },
+    {
+      "id": "daa2d791da3b",
+      "source": "hackernews",
+      "title": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "score": 20.1,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:19.656253+00:00",
+      "extra": {
+        "hn_id": 50927814,
+        "points": 1197,
+        "comments": 542,
+        "by": "pupppet",
+        "time": 1797463720,
+        "hn_url": "https://news.ycombinator.com/item?id=50927814"
+      }
+    },
+    {
+      "id": "0721da4c2081",
+      "source": "hackernews",
+      "title": "What Is Entropy? A Measure of Just How Little We Know",
+      "url": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/",
+      "score": 0.81,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:19.701854+00:00",
+      "extra": {
+        "hn_id": 50873899,
+        "points": 61,
+        "comments": 13,
+        "by": "yeetosaurusrex",
+        "time": 1797149801,
+        "hn_url": "https://news.ycombinator.com/item?id=50873899"
       }
     },
     {
@@ -262,125 +532,17 @@
       "source": "hackernews",
       "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
       "url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
-      "score": 0.63,
+      "score": 2.16,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.168885+00:00",
+      "timestamp": "2026-12-17T04:32:19.787106+00:00",
       "extra": {
         "hn_id": 50897442,
-        "points": 48,
-        "comments": 10,
+        "points": 156,
+        "comments": 40,
         "by": "xavdid",
         "time": 1797283895,
         "hn_url": "https://news.ycombinator.com/item?id=50897442"
-      }
-    },
-    {
-      "id": "1d5f3f0106f2",
-      "source": "hackernews",
-      "title": "LoomNano: Three tiny transformers you can train from scratch",
-      "url": "https://github.com/kaicianflone/LoomNano",
-      "score": 0.58,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.202171+00:00",
-      "extra": {
-        "hn_id": 50922922,
-        "points": 51,
-        "comments": 5,
-        "by": "kfrancesco1",
-        "time": 1797442807,
-        "hn_url": "https://news.ycombinator.com/item?id=50922922"
-      }
-    },
-    {
-      "id": "bd8597b5cd3e",
-      "source": "hackernews",
-      "title": "Decoupling the Unix Dynamic Linker from the C Library",
-      "url": "https://arxiv.org/abs/2612.23815",
-      "score": 2.82,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.236715+00:00",
-      "extra": {
-        "hn_id": 50919789,
-        "points": 186,
-        "comments": 64,
-        "by": "mfrw",
-        "time": 1797429707,
-        "hn_url": "https://news.ycombinator.com/item?id=50919789"
-      }
-    },
-    {
-      "id": "1136745ce5b4",
-      "source": "hackernews",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "score": 7.16,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.272133+00:00",
-      "extra": {
-        "hn_id": 50921426,
-        "points": 446,
-        "comments": 180,
-        "by": "malshe",
-        "time": 1797436499,
-        "hn_url": "https://news.ycombinator.com/item?id=50921426"
-      }
-    },
-    {
-      "id": "601cac108208",
-      "source": "hackernews",
-      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-      "url": "https://blog.ui.com/article/introducing-unifi-remote",
-      "score": 4.03,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.305352+00:00",
-      "extra": {
-        "hn_id": 50918356,
-        "points": 248,
-        "comments": 103,
-        "by": "reimertz",
-        "time": 1797422550,
-        "hn_url": "https://news.ycombinator.com/item?id=50918356"
-      }
-    },
-    {
-      "id": "4b24895cbe6a",
-      "source": "hackernews",
-      "title": "Anthropic Economic Index report: Undercurrents",
-      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
-      "score": 0.94,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.339539+00:00",
-      "extra": {
-        "hn_id": 50923471,
-        "points": 39,
-        "comments": 37,
-        "by": "gmays",
-        "time": 1797444815,
-        "hn_url": "https://news.ycombinator.com/item?id=50923471"
-      }
-    },
-    {
-      "id": "a3c9c1635c43",
-      "source": "hackernews",
-      "title": "How Redis Stays Fast with a Single-Threaded Event Loop",
-      "url": "https://sushantdhiman.dev/blog/redis-decode-2/",
-      "score": 0.12,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.372904+00:00",
-      "extra": {
-        "hn_id": 50869337,
-        "points": 10,
-        "comments": 1,
-        "by": "thunderbong",
-        "time": 1797107894,
-        "hn_url": "https://news.ycombinator.com/item?id=50869337"
       }
     },
     {
@@ -388,107 +550,197 @@
       "source": "hackernews",
       "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
       "url": "https://cloud-lab-lovis.vercel.app",
-      "score": 5.29,
+      "score": 5.8,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.406884+00:00",
+      "timestamp": "2026-12-17T04:32:19.822528+00:00",
       "extra": {
         "hn_id": 50917360,
-        "points": 409,
-        "comments": 80,
+        "points": 451,
+        "comments": 86,
         "by": "Ericuka",
         "time": 1797416061,
         "hn_url": "https://news.ycombinator.com/item?id=50917360"
       }
     },
     {
-      "id": "b05fde897a55",
+      "id": "601cac108208",
       "source": "hackernews",
-      "title": "Show HN: A relief map you can pour water on",
-      "url": "https://tactile.earth/cloudburst/",
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "score": 4.76,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:19.853868+00:00",
+      "extra": {
+        "hn_id": 50918356,
+        "points": 287,
+        "comments": 126,
+        "by": "reimertz",
+        "time": 1797422550,
+        "hn_url": "https://news.ycombinator.com/item?id=50918356"
+      }
+    },
+    {
+      "id": "bd8597b5cd3e",
+      "source": "hackernews",
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "url": "https://arxiv.org/abs/2612.23815",
+      "score": 3.45,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:19.894147+00:00",
+      "extra": {
+        "hn_id": 50919789,
+        "points": 222,
+        "comments": 82,
+        "by": "mfrw",
+        "time": 1797429707,
+        "hn_url": "https://news.ycombinator.com/item?id=50919789"
+      }
+    },
+    {
+      "id": "809d298e1350",
+      "source": "hackernews",
+      "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+      "url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
+      "score": 0.78,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:19.924048+00:00",
+      "extra": {
+        "hn_id": 50924795,
+        "points": 45,
+        "comments": 22,
+        "by": "tosh",
+        "time": 1797449677,
+        "hn_url": "https://news.ycombinator.com/item?id=50924795"
+      }
+    },
+    {
+      "id": "ad1f7605fcdc",
+      "source": "hackernews",
+      "title": "Finding Shakespeare in a Haystack",
+      "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
       "score": 0.39,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.442241+00:00",
+      "timestamp": "2026-12-17T04:32:19.984162+00:00",
       "extra": {
-        "hn_id": 50924255,
-        "points": 28,
-        "comments": 7,
-        "by": "andyszy",
-        "time": 1797447669,
-        "hn_url": "https://news.ycombinator.com/item?id=50924255"
+        "hn_id": 50919927,
+        "points": 37,
+        "comments": 1,
+        "by": "benbreen",
+        "time": 1797430307,
+        "hn_url": "https://news.ycombinator.com/item?id=50919927"
       }
     },
     {
-      "id": "eea91a44e8c0",
+      "id": "1136745ce5b4",
       "source": "hackernews",
-      "title": "Missouri governor declares state of emergency over escalating cyber threats",
-      "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
-      "score": 1.27,
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "score": 9.14,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.476656+00:00",
+      "timestamp": "2026-12-17T04:32:20.019826+00:00",
       "extra": {
-        "hn_id": 50924605,
-        "points": 78,
-        "comments": 33,
-        "by": "pgrote",
-        "time": 1797448962,
-        "hn_url": "https://news.ycombinator.com/item?id=50924605"
+        "hn_id": 50921426,
+        "points": 575,
+        "comments": 226,
+        "by": "malshe",
+        "time": 1797436499,
+        "hn_url": "https://news.ycombinator.com/item?id=50921426"
       }
     },
     {
-      "id": "bee72af77d3b",
+      "id": "7ad55f0487ce",
       "source": "hackernews",
-      "title": "Muse Ember 1.1",
-      "url": "https://dev.meta.ai/models/muse-ember",
-      "score": 0.04,
+      "title": "A quant with their own book: a story of a trading team",
+      "url": "https://bhft.com/blog/quant-with-their-own-book",
+      "score": 0.29,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.510397+00:00",
+      "timestamp": "2026-12-17T04:32:20.049730+00:00",
       "extra": {
-        "hn_id": 50925648,
-        "points": 4,
-        "comments": 0,
-        "by": "nthypes",
-        "time": 1797453113,
-        "hn_url": "https://news.ycombinator.com/item?id=50925648"
+        "hn_id": 50890523,
+        "points": 23,
+        "comments": 4,
+        "by": "BHFT",
+        "time": 1797258789,
+        "hn_url": "https://news.ycombinator.com/item?id=50890523"
       }
     },
     {
-      "id": "804db7c2d378",
+      "id": "2443bed54ca6",
       "source": "hackernews",
-      "title": "The visual culture of eating spaghetti",
-      "url": "https://www.europeana.eu/en/stories/the-visual-culture-of-eating-spaghetti",
-      "score": 0.54,
+      "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "score": 0.34,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.543429+00:00",
+      "timestamp": "2026-12-17T04:32:20.080074+00:00",
       "extra": {
-        "hn_id": 50890854,
-        "points": 40,
-        "comments": 9,
-        "by": "robtherobber",
-        "time": 1797260284,
-        "hn_url": "https://news.ycombinator.com/item?id=50890854"
+        "hn_id": 50929977,
+        "points": 18,
+        "comments": 11,
+        "by": "jpatten",
+        "time": 1797476378,
+        "hn_url": "https://news.ycombinator.com/item?id=50929977"
       }
     },
     {
-      "id": "efbb4de68754",
+      "id": "1d5f3f0106f2",
       "source": "hackernews",
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "score": 2.56,
+      "title": "LoomNano: Three tiny transformers you can train from scratch",
+      "url": "https://github.com/kaicianflone/LoomNano",
+      "score": 1.05,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.578590+00:00",
+      "timestamp": "2026-12-17T04:32:20.114177+00:00",
       "extra": {
-        "hn_id": 50922254,
-        "points": 169,
-        "comments": 58,
-        "by": "danvdb",
-        "time": 1797440035,
-        "hn_url": "https://news.ycombinator.com/item?id=50922254"
+        "hn_id": 50922922,
+        "points": 90,
+        "comments": 10,
+        "by": "kfrancesco1",
+        "time": 1797442807,
+        "hn_url": "https://news.ycombinator.com/item?id=50922922"
+      }
+    },
+    {
+      "id": "a3c9c1635c43",
+      "source": "hackernews",
+      "title": "How Redis Stays Fast with a Single-Threaded Event Loop",
+      "url": "https://sushantdhiman.dev/blog/redis-decode-2/",
+      "score": 0.83,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:20.157133+00:00",
+      "extra": {
+        "hn_id": 50869337,
+        "points": 49,
+        "comments": 23,
+        "by": "thunderbong",
+        "time": 1797107894,
+        "hn_url": "https://news.ycombinator.com/item?id=50869337"
+      }
+    },
+    {
+      "id": "b13e4872a8ac",
+      "source": "hackernews",
+      "title": "Superconductivity in High-Pressure Hydrides confirmed near the ice point",
+      "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+      "score": 0.2,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:20.188142+00:00",
+      "extra": {
+        "hn_id": 50927911,
+        "points": 12,
+        "comments": 5,
+        "by": "develatio",
+        "time": 1797464205,
+        "hn_url": "https://news.ycombinator.com/item?id=50927911"
       }
     },
     {
@@ -496,233 +748,107 @@
       "source": "hackernews",
       "title": "Some final thoughts for the students in my grad programming languages class",
       "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
-      "score": 0.69,
+      "score": 1.59,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.612778+00:00",
+      "timestamp": "2026-12-17T04:32:20.226163+00:00",
       "extra": {
         "hn_id": 50921576,
-        "points": 41,
-        "comments": 19,
+        "points": 89,
+        "comments": 47,
         "by": "eatonphil",
         "time": 1797437136,
         "hn_url": "https://news.ycombinator.com/item?id=50921576"
       }
     },
     {
-      "id": "58c5bb13d94f",
+      "id": "ff403e3c452e",
       "source": "hackernews",
-      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "score": 3.9,
+      "title": "Hebrew Wikipedia's Erasure of Palestinians",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869",
+      "score": 3.67,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.646572+00:00",
+      "timestamp": "2026-12-17T04:32:20.255079+00:00",
       "extra": {
-        "hn_id": 50921838,
-        "points": 158,
-        "comments": 155,
-        "by": "speckx",
-        "time": 1797438290,
-        "hn_url": "https://news.ycombinator.com/item?id=50921838"
+        "hn_id": 50923220,
+        "points": 268,
+        "comments": 66,
+        "by": "slowin",
+        "time": 1797443840,
+        "hn_url": "https://news.ycombinator.com/item?id=50923220"
       }
     },
     {
-      "id": "960c24e564bc",
+      "id": "0aecfb1a2575",
       "source": "hackernews",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "score": 8.93,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.680738+00:00",
-      "extra": {
-        "hn_id": 50914441,
-        "points": 480,
-        "comments": 275,
-        "by": "notfried",
-        "time": 1797391599,
-        "hn_url": "https://news.ycombinator.com/item?id=50914441"
-      }
-    },
-    {
-      "id": "0fbaba087b6b",
-      "source": "hackernews",
-      "title": "Wiki-numbers: Every number in English Wikipedia",
-      "url": "https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative",
-      "score": 0.83,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.714139+00:00",
-      "extra": {
-        "hn_id": 50890734,
-        "points": 68,
-        "comments": 10,
-        "by": "helsinkiandrew",
-        "time": 1797259748,
-        "hn_url": "https://news.ycombinator.com/item?id=50890734"
-      }
-    },
-    {
-      "id": "65c834895dd7",
-      "source": "hackernews",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
-      "score": 1.76,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.747260+00:00",
-      "extra": {
-        "hn_id": 50919046,
-        "points": 97,
-        "comments": 53,
-        "by": "notfried",
-        "time": 1797426307,
-        "hn_url": "https://news.ycombinator.com/item?id=50919046"
-      }
-    },
-    {
-      "id": "09d7edb47fc1",
-      "source": "hackernews",
-      "title": "Toronto approves one-year data centre moratorium",
-      "url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
-      "score": 1.98,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.781115+00:00",
-      "extra": {
-        "hn_id": 50923141,
-        "points": 81,
-        "comments": 78,
-        "by": "hubraumhugo",
-        "time": 1797443603,
-        "hn_url": "https://news.ycombinator.com/item?id=50923141"
-      }
-    },
-    {
-      "id": "3bb28b6e0248",
-      "source": "hackernews",
-      "title": "Napier's bones: The logarithmic genius who revolutionised calculations",
-      "url": "https://www.nms.ac.uk/discover-catalogue/napiers-bones-the-logarithmic-genius-who-revolutionised-calculations",
-      "score": 0.31,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.815373+00:00",
-      "extra": {
-        "hn_id": 50892248,
-        "points": 22,
-        "comments": 6,
-        "by": "bryanrasmussen",
-        "time": 1797265349,
-        "hn_url": "https://news.ycombinator.com/item?id=50892248"
-      }
-    },
-    {
-      "id": "ecf10dff93cc",
-      "source": "hackernews",
-      "title": "Real-time dreamy Cloudscapes with Volumetric Raymarching",
-      "url": "https://blog.maximeheckel.com/posts/real-time-cloudscapes-with-volumetric-raymarching/",
+      "title": "NBC's \"Peacock\" Streaming Service Still Doesn't Support Linux (6 Years Later)",
+      "url": "https://news.ycombinator.com/item?id=50930350",
       "score": 0.07,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.849133+00:00",
+      "timestamp": "2026-12-17T04:32:20.298588+00:00",
       "extra": {
-        "hn_id": 50924956,
-        "points": 7,
-        "comments": 0,
-        "by": "skadamat",
-        "time": 1797450353,
-        "hn_url": "https://news.ycombinator.com/item?id=50924956"
+        "hn_id": 50930350,
+        "points": 4,
+        "comments": 2,
+        "by": "erelong",
+        "time": 1797478949,
+        "hn_url": "https://news.ycombinator.com/item?id=50930350"
       }
     },
     {
-      "id": "d45f61547caa",
+      "id": "50391984f21d",
       "source": "hackernews",
-      "title": "Ladybird 2026.51.0 (alpha) released with browser extension support",
-      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.51.0",
-      "score": 0.34,
+      "title": "PGPony: Real PGP encryption, in your pocket",
+      "url": "https://pgpony.app/",
+      "score": 0.51,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.884693+00:00",
+      "timestamp": "2026-12-17T04:32:20.328822+00:00",
       "extra": {
-        "hn_id": 50922999,
-        "points": 34,
-        "comments": 0,
-        "by": "long____cat",
-        "time": 1797443093,
-        "hn_url": "https://news.ycombinator.com/item?id=50922999"
+        "hn_id": 50872453,
+        "points": 36,
+        "comments": 10,
+        "by": "jonbaer",
+        "time": 1797131202,
+        "hn_url": "https://news.ycombinator.com/item?id=50872453"
       }
     },
     {
-      "id": "0be6bb71bf2b",
+      "id": "4f8b0c131c04",
       "source": "hackernews",
-      "title": "Myths of Maths: The Golden Ratio",
-      "url": "https://plus.maths.org/myths-maths-golden-ratio",
-      "score": 3.12,
+      "title": "Evaluating AI agents on open-ended computer architecture design",
+      "url": "https://arxiv.org/abs/2612.21142",
+      "score": 0.17,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.918983+00:00",
+      "timestamp": "2026-12-17T04:32:20.364516+00:00",
       "extra": {
-        "hn_id": 50873515,
-        "points": 210,
-        "comments": 68,
-        "by": "vismit2000",
-        "time": 1797145483,
-        "hn_url": "https://news.ycombinator.com/item?id=50873515"
+        "hn_id": 50925475,
+        "points": 16,
+        "comments": 1,
+        "by": "wangbr145",
+        "time": 1797452359,
+        "hn_url": "https://news.ycombinator.com/item?id=50925475"
       }
     },
     {
-      "id": "b116a4a9a16a",
+      "id": "b05fde897a55",
       "source": "hackernews",
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "score": 8.62,
+      "title": "Show HN: A relief map you can pour water on",
+      "url": "https://tactile.earth/cloudburst/",
+      "score": 0.93,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.952703+00:00",
+      "timestamp": "2026-12-17T04:32:20.393023+00:00",
       "extra": {
-        "hn_id": 50911482,
-        "points": 600,
-        "comments": 175,
-        "by": "ravenical",
-        "time": 1797372440,
-        "hn_url": "https://news.ycombinator.com/item?id=50911482"
-      }
-    },
-    {
-      "id": "e768dfded73f",
-      "source": "hackernews",
-      "title": "WD TrackFlex switches between conventional and shingled capacity levels",
-      "url": "https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256",
-      "score": 0.67,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:25.989597+00:00",
-      "extra": {
-        "hn_id": 50887950,
-        "points": 38,
-        "comments": 19,
-        "by": "rbanffy",
-        "time": 1797243772,
-        "hn_url": "https://news.ycombinator.com/item?id=50887950"
-      }
-    },
-    {
-      "id": "a39567c8c3d7",
-      "source": "hackernews",
-      "title": "Pwned Rewind: Your Data Breach History in Review",
-      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-      "score": 1.45,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.026560+00:00",
-      "extra": {
-        "hn_id": 50917420,
-        "points": 107,
-        "comments": 25,
-        "by": "meysamazad",
-        "time": 1797416391,
-        "hn_url": "https://news.ycombinator.com/item?id=50917420"
+        "hn_id": 50924255,
+        "points": 75,
+        "comments": 12,
+        "by": "andyszy",
+        "time": 1797447669,
+        "hn_url": "https://news.ycombinator.com/item?id=50924255"
       }
     },
     {
@@ -730,341 +856,53 @@
       "source": "hackernews",
       "title": "Researcher releases iOS zero-day after no response from Apple",
       "url": "https://github.com/lostfnm/hotd0g",
-      "score": 43.17,
+      "score": 43.72,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.061745+00:00",
+      "timestamp": "2026-12-17T04:32:20.422442+00:00",
       "extra": {
         "hn_id": 50906571,
-        "points": 2463,
-        "comments": 1236,
+        "points": 2489,
+        "comments": 1255,
         "by": "edent",
         "time": 1797350612,
         "hn_url": "https://news.ycombinator.com/item?id=50906571"
       }
     },
     {
-      "id": "4480061058d6",
+      "id": "4cbda49e9f9a",
       "source": "hackernews",
-      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-      "score": 4.2,
+      "title": "OpenCode – Degraded Performance",
+      "url": "https://opencode.ai/status/",
+      "score": 0.42,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.094760+00:00",
+      "timestamp": "2026-12-17T04:32:20.451094+00:00",
       "extra": {
-        "hn_id": 50914594,
-        "points": 252,
-        "comments": 112,
-        "by": "vedanshbhartia",
-        "time": 1797392904,
-        "hn_url": "https://news.ycombinator.com/item?id=50914594"
-      }
-    },
-    {
-      "id": "67d6e4d819c1",
-      "source": "hackernews",
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "score": 14.46,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.137124+00:00",
-      "extra": {
-        "hn_id": 50912948,
-        "points": 979,
-        "comments": 311,
-        "by": "zdw",
-        "time": 1797380819,
-        "hn_url": "https://news.ycombinator.com/item?id=50912948"
-      }
-    },
-    {
-      "id": "51753905654f",
-      "source": "hackernews",
-      "title": "New Number Theory Results",
-      "url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
-      "score": 2.03,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.171353+00:00",
-      "extra": {
-        "hn_id": 50880194,
-        "points": 134,
-        "comments": 46,
-        "by": "mathgenius",
-        "time": 1797190626,
-        "hn_url": "https://news.ycombinator.com/item?id=50880194"
-      }
-    },
-    {
-      "id": "9687d08bb8dd",
-      "source": "hackernews",
-      "title": "Mapping my living room with a toy drone",
-      "url": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html",
-      "score": 1.09,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.208589+00:00",
-      "extra": {
-        "hn_id": 50874877,
-        "points": 90,
-        "comments": 13,
-        "by": "Marlinski",
-        "time": 1797158896,
-        "hn_url": "https://news.ycombinator.com/item?id=50874877"
-      }
-    },
-    {
-      "id": "9c006d3804a1",
-      "source": "hackernews",
-      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-      "score": 3.98,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.246735+00:00",
-      "extra": {
-        "hn_id": 50912733,
-        "points": 209,
-        "comments": 126,
-        "by": "brandonb",
-        "time": 1797379423,
-        "hn_url": "https://news.ycombinator.com/item?id=50912733"
-      }
-    },
-    {
-      "id": "ceac7c4d789f",
-      "source": "hackernews",
-      "title": "openpilot 1.0",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "score": 17.06,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.279932+00:00",
-      "extra": {
-        "hn_id": 50909348,
-        "points": 1085,
-        "comments": 414,
-        "by": "aghuang",
-        "time": 1797362076,
-        "hn_url": "https://news.ycombinator.com/item?id=50909348"
-      }
-    },
-    {
-      "id": "1502e00594b2",
-      "source": "hackernews",
-      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
-      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
-      "score": 6.25,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.313416+00:00",
-      "extra": {
-        "hn_id": 50916849,
-        "points": 310,
-        "comments": 210,
-        "by": "nephihaha",
-        "time": 1797412188,
-        "hn_url": "https://news.ycombinator.com/item?id=50916849"
-      }
-    },
-    {
-      "id": "998ff673c7ad",
-      "source": "hackernews",
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "score": 17.16,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.347884+00:00",
-      "extra": {
-        "hn_id": 50913048,
-        "points": 1138,
-        "comments": 385,
-        "by": "blueSky1989",
-        "time": 1797381417,
-        "hn_url": "https://news.ycombinator.com/item?id=50913048"
-      }
-    },
-    {
-      "id": "3ba53fcf97b9",
-      "source": "hackernews",
-      "title": "I figured out how to handle cell phones in my classroom",
-      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-      "score": 13.26,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.382576+00:00",
-      "extra": {
-        "hn_id": 50915069,
-        "points": 607,
-        "comments": 479,
-        "by": "SLHamlet",
-        "time": 1797396840,
-        "hn_url": "https://news.ycombinator.com/item?id=50915069"
-      }
-    },
-    {
-      "id": "e88810841a4d",
-      "source": "hackernews",
-      "title": "Advancing the Model Hardware Standard with Arm",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "score": 0.12,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.416651+00:00",
-      "extra": {
-        "hn_id": 50921499,
-        "points": 9,
-        "comments": 2,
-        "by": "surprisetalk",
-        "time": 1797436813,
-        "hn_url": "https://news.ycombinator.com/item?id=50921499"
-      }
-    },
-    {
-      "id": "95e9625f66a8",
-      "source": "hackernews",
-      "title": "Computing an inverse modulo a power of two",
-      "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
-      "score": 0.38,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.450332+00:00",
-      "extra": {
-        "hn_id": 50910889,
+        "hn_id": 50926021,
         "points": 27,
-        "comments": 7,
-        "by": "g0xA52A2A",
-        "time": 1797369618,
-        "hn_url": "https://news.ycombinator.com/item?id=50910889"
+        "comments": 10,
+        "by": "skram",
+        "time": 1797454710,
+        "hn_url": "https://news.ycombinator.com/item?id=50926021"
       }
     },
     {
-      "id": "5f45311435e4",
+      "id": "d45f61547caa",
       "source": "hackernews",
-      "title": "Dirty Wrap: any user becomes root through kTLS",
-      "url": "https://agus.red/DirtyWrap",
-      "score": 0.05,
+      "title": "Ladybird 2026.51.0 (alpha) released with browser extension support",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.51.0",
+      "score": 1.3,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.487060+00:00",
+      "timestamp": "2026-12-17T04:32:20.479185+00:00",
       "extra": {
-        "hn_id": 50923391,
-        "points": 5,
-        "comments": 0,
-        "by": "acossta",
-        "time": 1797444498,
-        "hn_url": "https://news.ycombinator.com/item?id=50923391"
-      }
-    },
-    {
-      "id": "51adee420e23",
-      "source": "hackernews",
-      "title": "Way faster lossless compression with LLMs",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "score": 3.35,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.520807+00:00",
-      "extra": {
-        "hn_id": 50913660,
-        "points": 187,
-        "comments": 99,
-        "by": "fzliu",
-        "time": 1797385332,
-        "hn_url": "https://news.ycombinator.com/item?id=50913660"
-      }
-    },
-    {
-      "id": "b25823a48d7e",
-      "source": "hackernews",
-      "title": "Blocking every tunnel blocks the wrong people",
-      "url": "https://ngrok.com/blog/suspend-the-abuser",
-      "score": 0.04,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.565087+00:00",
-      "extra": {
-        "hn_id": 50923266,
-        "points": 3,
-        "comments": 1,
-        "by": "notfried",
-        "time": 1797443992,
-        "hn_url": "https://news.ycombinator.com/item?id=50923266"
-      }
-    },
-    {
-      "id": "cbdddc74dff9",
-      "source": "hackernews",
-      "title": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
-      "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/",
-      "score": 1.87,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.609159+00:00",
-      "extra": {
-        "hn_id": 50869955,
-        "points": 145,
-        "comments": 28,
-        "by": "canucker2016",
-        "time": 1797111497,
-        "hn_url": "https://news.ycombinator.com/item?id=50869955"
-      }
-    },
-    {
-      "id": "99d0e65b4761",
-      "source": "hackernews",
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "score": 10.04,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.642375+00:00",
-      "extra": {
-        "hn_id": 50911359,
-        "points": 370,
-        "comments": 423,
-        "by": "syntheticheart",
-        "time": 1797371854,
-        "hn_url": "https://news.ycombinator.com/item?id=50911359"
-      }
-    },
-    {
-      "id": "0c72b5ce2a06",
-      "source": "hackernews",
-      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
-      "url": "https://sparkyniner.github.io/undertone/",
-      "score": 1.6,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.676876+00:00",
-      "extra": {
-        "hn_id": 50914988,
-        "points": 118,
-        "comments": 28,
-        "by": "1sairajbalaji",
-        "time": 1797396223,
-        "hn_url": "https://news.ycombinator.com/item?id=50914988"
-      }
-    },
-    {
-      "id": "c3ed95bd85fa",
-      "source": "hackernews",
-      "title": "Ask HN: What happened to Anthropic's C compiler?",
-      "url": "https://news.ycombinator.com/item?id=50924910",
-      "score": 0.07,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.711083+00:00",
-      "extra": {
-        "hn_id": 50924910,
-        "points": 5,
-        "comments": 1,
-        "by": "matrixhead",
-        "time": 1797450141,
-        "hn_url": "https://news.ycombinator.com/item?id=50924910"
+        "hn_id": 50922999,
+        "points": 114,
+        "comments": 11,
+        "by": "long____cat",
+        "time": 1797443093,
+        "hn_url": "https://news.ycombinator.com/item?id=50922999"
       }
     },
     {
@@ -1072,539 +910,719 @@
       "source": "hackernews",
       "title": "Internet Friends",
       "url": "https://xkcd.com/3338/",
-      "score": 0.74,
+      "score": 5.32,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.746449+00:00",
+      "timestamp": "2026-12-17T04:32:20.507101+00:00",
       "extra": {
         "hn_id": 50924121,
-        "points": 55,
-        "comments": 13,
+        "points": 406,
+        "comments": 84,
         "by": "bergie",
         "time": 1797447227,
         "hn_url": "https://news.ycombinator.com/item?id=50924121"
       }
     },
     {
-      "id": "531c02039f94",
+      "id": "0be6bb71bf2b",
       "source": "hackernews",
-      "title": "0RWX Framework for Writing with an LLM",
-      "url": "https://www.youtube.com/watch?v=ezlowqRTUGo",
+      "title": "Myths of Maths: The Golden Ratio",
+      "url": "https://plus.maths.org/myths-maths-golden-ratio",
+      "score": 3.35,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:20.535525+00:00",
+      "extra": {
+        "hn_id": 50873515,
+        "points": 226,
+        "comments": 73,
+        "by": "vismit2000",
+        "time": 1797145483,
+        "hn_url": "https://news.ycombinator.com/item?id=50873515"
+      }
+    },
+    {
+      "id": "804db7c2d378",
+      "source": "hackernews",
+      "title": "The visual culture of eating spaghetti",
+      "url": "https://www.europeana.eu/en/stories/the-visual-culture-of-eating-spaghetti",
+      "score": 0.72,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:20.563839+00:00",
+      "extra": {
+        "hn_id": 50890854,
+        "points": 56,
+        "comments": 11,
+        "by": "robtherobber",
+        "time": 1797260284,
+        "hn_url": "https://news.ycombinator.com/item?id=50890854"
+      }
+    },
+    {
+      "id": "67d6e4d819c1",
+      "source": "hackernews",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "score": 14.82,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:20.592369+00:00",
+      "extra": {
+        "hn_id": 50912948,
+        "points": 1002,
+        "comments": 320,
+        "by": "zdw",
+        "time": 1797380819,
+        "hn_url": "https://news.ycombinator.com/item?id=50912948"
+      }
+    },
+    {
+      "id": "4480061058d6",
+      "source": "hackernews",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "score": 4.59,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:20.621506+00:00",
+      "extra": {
+        "hn_id": 50914594,
+        "points": 267,
+        "comments": 128,
+        "by": "vedanshbhartia",
+        "time": 1797392904,
+        "hn_url": "https://news.ycombinator.com/item?id=50914594"
+      }
+    },
+    {
+      "id": "0fbaba087b6b",
+      "source": "hackernews",
+      "title": "Wiki-numbers: Every number in English Wikipedia",
+      "url": "https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative",
+      "score": 1.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:20.650460+00:00",
+      "extra": {
+        "hn_id": 50890734,
+        "points": 82,
+        "comments": 13,
+        "by": "helsinkiandrew",
+        "time": 1797259748,
+        "hn_url": "https://news.ycombinator.com/item?id=50890734"
+      }
+    },
+    {
+      "id": "c963db713284",
+      "source": "hackernews",
+      "title": "Zap Maintaining stable context size through forgetting",
+      "url": "https://timkellogg.me/blog/2026/12/10/zap",
+      "score": 0.33,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:20.678387+00:00",
+      "extra": {
+        "hn_id": 50875801,
+        "points": 24,
+        "comments": 6,
+        "by": "hasheddan",
+        "time": 1797166064,
+        "hn_url": "https://news.ycombinator.com/item?id=50875801"
+      }
+    },
+    {
+      "id": "65c834895dd7",
+      "source": "hackernews",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "score": 1.86,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:20.706242+00:00",
+      "extra": {
+        "hn_id": 50919046,
+        "points": 101,
+        "comments": 57,
+        "by": "notfried",
+        "time": 1797426307,
+        "hn_url": "https://news.ycombinator.com/item?id=50919046"
+      }
+    },
+    {
+      "id": "efbb4de68754",
+      "source": "hackernews",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "score": 3.48,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:20.735267+00:00",
+      "extra": {
+        "hn_id": 50922254,
+        "points": 214,
+        "comments": 89,
+        "by": "danvdb",
+        "time": 1797440035,
+        "hn_url": "https://news.ycombinator.com/item?id=50922254"
+      }
+    },
+    {
+      "id": "58c5bb13d94f",
+      "source": "hackernews",
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "score": 4.91,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:20.765199+00:00",
+      "extra": {
+        "hn_id": 50921838,
+        "points": 201,
+        "comments": 193,
+        "by": "speckx",
+        "time": 1797438290,
+        "hn_url": "https://news.ycombinator.com/item?id=50921838"
+      }
+    },
+    {
+      "id": "e4476be92f91",
+      "source": "hackernews",
+      "title": "WallCanvas, see a wallpaper on a photo of your own wall",
+      "url": "https://wallcanvas.io/room-visualizer-for-wallpaper/",
       "score": 0.01,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.820832+00:00",
+      "timestamp": "2026-12-17T04:32:20.821420+00:00",
       "extra": {
-        "hn_id": 50925805,
+        "hn_id": 50930746,
         "points": 1,
         "comments": 0,
-        "by": "taurusnoises",
-        "time": 1797453806,
-        "hn_url": "https://news.ycombinator.com/item?id=50925805"
+        "by": "altronite",
+        "time": 1797481936,
+        "hn_url": "https://news.ycombinator.com/item?id=50930746"
       }
     },
     {
-      "id": "a251ba2e5a12",
+      "id": "c9638eececb2",
       "source": "hackernews",
-      "title": "Phone Use Benchmark",
-      "url": "https://airtap.com/research",
-      "score": 0.01,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.855447+00:00",
-      "extra": {
-        "hn_id": 50925801,
-        "points": 1,
-        "comments": 0,
-        "by": "jacobgc",
-        "time": 1797453789,
-        "hn_url": "https://news.ycombinator.com/item?id=50925801"
-      }
-    },
-    {
-      "id": "911c4719ef75",
-      "source": "hackernews",
-      "title": "Sshpod – Podman development workspaces, locally or over SSH",
-      "url": "https://github.com/sshpod/sshpod",
-      "score": 0.01,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.890044+00:00",
-      "extra": {
-        "hn_id": 50925792,
-        "points": 1,
-        "comments": 0,
-        "by": "nbari",
-        "time": 1797453737,
-        "hn_url": "https://news.ycombinator.com/item?id=50925792"
-      }
-    },
-    {
-      "id": "bea88d2359c3",
-      "source": "hackernews",
-      "title": "Tiered Classification with Decision Models",
-      "url": "https://www.jbed.net/blog/2026-12-16-tiered-decision-models/",
-      "score": 0.02,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.923763+00:00",
-      "extra": {
-        "hn_id": 50925783,
-        "points": 2,
-        "comments": 0,
-        "by": "jbed",
-        "time": 1797453699,
-        "hn_url": "https://news.ycombinator.com/item?id=50925783"
-      }
-    },
-    {
-      "id": "5ee362d9a31c",
-      "source": "hackernews",
-      "title": "An AI Agent Earned a College Degree. The University Missed the Point",
-      "url": "https://forta.com/blog/an-ai-agent-earned-a-college-degree-the-university-missed-the-point",
-      "score": 0.01,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.960328+00:00",
-      "extra": {
-        "hn_id": 50925747,
-        "points": 1,
-        "comments": 0,
-        "by": "rmason",
-        "time": 1797453515,
-        "hn_url": "https://news.ycombinator.com/item?id=50925747"
-      }
-    },
-    {
-      "id": "22fdb3e660d1",
-      "source": "hackernews",
-      "title": "Show HN: Who's Hiring Devs – dev jobs posted by founders and engineers on X",
-      "url": "https://www.whoshiringdevs.com/",
-      "score": 0.01,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:26.997827+00:00",
-      "extra": {
-        "hn_id": 50925741,
-        "points": 1,
-        "comments": 0,
-        "by": "wsieroci",
-        "time": 1797453497,
-        "hn_url": "https://news.ycombinator.com/item?id=50925741"
-      }
-    },
-    {
-      "id": "8cd471075fa2",
-      "source": "hackernews",
-      "title": "Facebook Bans Account of Pulitzer Prize Winner Documenting Russian War Crimes",
-      "url": "https://twitter.com/CrimeanVoyager/status/2133259331273662615/photo/2",
-      "score": 0.02,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.032425+00:00",
-      "extra": {
-        "hn_id": 50925727,
-        "points": 2,
-        "comments": 0,
-        "by": "rmason",
-        "time": 1797453411,
-        "hn_url": "https://news.ycombinator.com/item?id=50925727"
-      }
-    },
-    {
-      "id": "ae75dd178dc8",
-      "source": "hackernews",
-      "title": "Kentucky Attorney General joins multi-state lawsuit against major AI companies",
-      "url": "https://www.wkyufm.org/news/2026-12-16/kentucky-attorney-general-joins-multi-state-lawsuit-against-major-ai-companies-seeking-industry-regulations",
-      "score": 0.01,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.068457+00:00",
-      "extra": {
-        "hn_id": 50925708,
-        "points": 1,
-        "comments": 0,
-        "by": "wslh",
-        "time": 1797453319,
-        "hn_url": "https://news.ycombinator.com/item?id=50925708"
-      }
-    },
-    {
-      "id": "7ebcc0030ae0",
-      "source": "hackernews",
-      "title": "Show HN: I made a CLI to programmatically invoke Skydive",
-      "url": "https://github.com/PallavAg/skydive-mac-cli",
-      "score": 0.01,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.102624+00:00",
-      "extra": {
-        "hn_id": 50925690,
-        "points": 1,
-        "comments": 0,
-        "by": "Applemoi",
-        "time": 1797453255,
-        "hn_url": "https://news.ycombinator.com/item?id=50925690"
-      }
-    },
-    {
-      "id": "28aa4352033a",
-      "source": "hackernews",
-      "title": "DBOS Durable Objects",
-      "url": "https://www.dbos.dev/blog/intro-durable-objects",
-      "score": 0.02,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.136685+00:00",
-      "extra": {
-        "hn_id": 50925688,
-        "points": 2,
-        "comments": 0,
-        "by": "qianli_cs",
-        "time": 1797453252,
-        "hn_url": "https://news.ycombinator.com/item?id=50925688"
-      }
-    },
-    {
-      "id": "5cd16da3e498",
-      "source": "hackernews",
-      "title": "Anthropic and Arm Co-Developed Model Hardware Standard for AI Agents",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices",
-      "score": 0.02,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.171749+00:00",
-      "extra": {
-        "hn_id": 50925687,
-        "points": 2,
-        "comments": 0,
-        "by": "diogofonseca",
-        "time": 1797453244,
-        "hn_url": "https://news.ycombinator.com/item?id=50925687"
-      }
-    },
-    {
-      "id": "0dd094b1cfee",
-      "source": "hackernews",
-      "title": "Show HN: Check a name's domains, trademark risk and pronunciation",
-      "url": "https://nodramadomains.com/",
-      "score": 0.01,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.205577+00:00",
-      "extra": {
-        "hn_id": 50925685,
-        "points": 1,
-        "comments": 0,
-        "by": "anderzabalza",
-        "time": 1797453241,
-        "hn_url": "https://news.ycombinator.com/item?id=50925685"
-      }
-    },
-    {
-      "id": "ce3c12146a87",
-      "source": "hackernews",
-      "title": "Historic Ship's future at risk amid harbor issues",
-      "url": "https://www.bbc.com/news/articles/cjdx13zkv7yzo",
+      "title": "States Sue AI Developers over 'Increasingly Dangerous' Models",
+      "url": "https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3",
       "score": 0.03,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.239676+00:00",
+      "timestamp": "2026-12-17T04:32:20.850656+00:00",
       "extra": {
-        "hn_id": 50925654,
+        "hn_id": 50930729,
         "points": 1,
         "comments": 1,
-        "by": "linuxkernal",
-        "time": 1797453140,
-        "hn_url": "https://news.ycombinator.com/item?id=50925654"
+        "by": "fortran77",
+        "time": 1797481775,
+        "hn_url": "https://news.ycombinator.com/item?id=50930729"
       }
     },
     {
-      "id": "02008cb4c64a",
+      "id": "b012d9425495",
       "source": "hackernews",
-      "title": "How to Disable \"Write with Siri\" Floating Button on macOS 27 Golden Gate",
-      "url": "https://osxdaily.com/2026/10/05/how-to-disable-write-with-siri-floating-button-on-macos-27-golden-gate/",
+      "title": "Edit Image Text AI: replace text in existing photos, screenshots, and posters",
+      "url": "https://editimagetextai.com/",
       "score": 0.01,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.306881+00:00",
+      "timestamp": "2026-12-17T04:32:20.880428+00:00",
       "extra": {
-        "hn_id": 50925634,
+        "hn_id": 50930723,
         "points": 1,
         "comments": 0,
-        "by": "droidjj",
-        "time": 1797453051,
-        "hn_url": "https://news.ycombinator.com/item?id=50925634"
+        "by": "lanchong883",
+        "time": 1797481729,
+        "hn_url": "https://news.ycombinator.com/item?id=50930723"
       }
     },
     {
-      "id": "ba04c239df8f",
+      "id": "b231fa3b76dd",
       "source": "hackernews",
-      "title": "You have to be disagreeable to use AI well",
-      "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
-      "score": 0.03,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.341336+00:00",
-      "extra": {
-        "hn_id": 50925606,
-        "points": 3,
-        "comments": 0,
-        "by": "johnny313",
-        "time": 1797452937,
-        "hn_url": "https://news.ycombinator.com/item?id=50925606"
-      }
-    },
-    {
-      "id": "9da4bffbe8ad",
-      "source": "hackernews",
-      "title": "Show HN: Pittari – open-source and transparent data brokering service",
-      "url": "https://github.com/pittari-hq/pittari",
-      "score": 0.03,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.375099+00:00",
-      "extra": {
-        "hn_id": 50925598,
-        "points": 3,
-        "comments": 0,
-        "by": "jasonwcfan",
-        "time": 1797452913,
-        "hn_url": "https://news.ycombinator.com/item?id=50925598"
-      }
-    },
-    {
-      "id": "ad0a245f5a2d",
-      "source": "hackernews",
-      "title": "Machine-checked subexponential algorithm for elliptic curve discrete logarithms",
-      "url": "https://github.com/kzoacn/math/releases/tag/ec-dlog-lean-v1",
-      "score": 0.02,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.408602+00:00",
-      "extra": {
-        "hn_id": 50925583,
-        "points": 2,
-        "comments": 0,
-        "by": "craigmart",
-        "time": 1797452856,
-        "hn_url": "https://news.ycombinator.com/item?id=50925583"
-      }
-    },
-    {
-      "id": "93d51f8f87e1",
-      "source": "hackernews",
-      "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
-      "url": "https://sakana.ai/sakana-code-release/",
+      "title": "PayTree – All your payment links, AI invoicing, and budget in one place",
+      "url": "https://paytree.to",
       "score": 0.01,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.443110+00:00",
+      "timestamp": "2026-12-17T04:32:20.911423+00:00",
       "extra": {
-        "hn_id": 50925565,
+        "hn_id": 50930710,
         "points": 1,
         "comments": 0,
-        "by": "gmays",
-        "time": 1797452769,
-        "hn_url": "https://news.ycombinator.com/item?id=50925565"
+        "by": "sararisa",
+        "time": 1797481597,
+        "hn_url": "https://news.ycombinator.com/item?id=50930710"
       }
     },
     {
-      "id": "c818224d3b52",
+      "id": "cb2e47ea82ff",
       "source": "hackernews",
-      "title": "I don't allow my Claude agents to do TDD. Or not directly",
-      "url": "https://oroml.substack.com/p/i-dont-allow-my-claude-agents-to",
+      "title": "Bringing Chat and Work Together in ChatGPT",
+      "url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt",
       "score": 0.01,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.476740+00:00",
+      "timestamp": "2026-12-17T04:32:20.940039+00:00",
       "extra": {
-        "hn_id": 50925532,
+        "hn_id": 50930698,
         "points": 1,
         "comments": 0,
-        "by": "oroml",
-        "time": 1797452620,
-        "hn_url": "https://news.ycombinator.com/item?id=50925532"
+        "by": "tuanlda",
+        "time": 1797481470,
+        "hn_url": "https://news.ycombinator.com/item?id=50930698"
       }
     },
     {
-      "id": "d456fc7ad44c",
+      "id": "261e088e6cb4",
       "source": "hackernews",
-      "title": "Upcoming Critical PHP Security Release",
-      "url": "https://twitter.com/spareroomhacker/status/2133296755076730911",
-      "score": 0.02,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.511517+00:00",
-      "extra": {
-        "hn_id": 50925525,
-        "points": 2,
-        "comments": 0,
-        "by": "xd",
-        "time": 1797452594,
-        "hn_url": "https://news.ycombinator.com/item?id=50925525"
-      }
-    },
-    {
-      "id": "29787a2925ca",
-      "source": "hackernews",
-      "title": "The era of internet anonymity is over",
-      "url": "https://www.economist.com/business/2026/12/14/the-era-of-internet-anonymity-is-over",
-      "score": 0.03,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.544964+00:00",
-      "extra": {
-        "hn_id": 50925491,
-        "points": 1,
-        "comments": 1,
-        "by": "thm",
-        "time": 1797452412,
-        "hn_url": "https://news.ycombinator.com/item?id=50925491"
-      }
-    },
-    {
-      "id": "11e720251ad5",
-      "source": "hackernews",
-      "title": "An Exodus to Decentralized Alternatives",
-      "url": "https://neuralbitbrain.com/an-exodus-to-decentralized-alternatives/",
+      "title": "What if we hadn't found each other?",
+      "url": "https://ariadne.space/2026/12/16/what-if-we-hadnt-found.html",
       "score": 0.01,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.578426+00:00",
+      "timestamp": "2026-12-17T04:32:20.969042+00:00",
       "extra": {
-        "hn_id": 50925479,
+        "hn_id": 50930677,
         "points": 1,
         "comments": 0,
-        "by": "adriandavid",
-        "time": 1797452364,
-        "hn_url": "https://news.ycombinator.com/item?id=50925479"
+        "by": "Tomte",
+        "time": 1797481271,
+        "hn_url": "https://news.ycombinator.com/item?id=50930677"
       }
     },
     {
-      "id": "f7f77fb10553",
+      "id": "6a3008d7a50d",
       "source": "hackernews",
-      "title": "Show HN: A portable compiler system with 80% of Clang/GCC performance",
-      "url": "https://github.com/Equationist/pirc",
-      "score": 0.02,
-      "velocity": 0.0,
-      "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.612117+00:00",
-      "extra": {
-        "hn_id": 50925472,
-        "points": 2,
-        "comments": 0,
-        "by": "ummonk",
-        "time": 1797452354,
-        "hn_url": "https://news.ycombinator.com/item?id=50925472"
-      }
-    },
-    {
-      "id": "fc12dfd7caee",
-      "source": "hackernews",
-      "title": "Congress Passes Bill to End Ban on Supersonic Flight",
-      "url": "https://www.ainonline.com/aviation-news/air-transport/2026-12-16/congress-passes-bill-end-ban-supersonic-flight",
+      "title": "Ask HN: Is all AI work \"slop\"? Is solving mathematics conjectures \"slop\"?",
+      "url": "https://news.ycombinator.com/item?id=50930676",
       "score": 0.04,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.645967+00:00",
+      "timestamp": "2026-12-17T04:32:20.997559+00:00",
       "extra": {
-        "hn_id": 50925450,
-        "points": 2,
-        "comments": 1,
-        "by": "ghastmaster",
-        "time": 1797452276,
-        "hn_url": "https://news.ycombinator.com/item?id=50925450"
+        "hn_id": 50930676,
+        "points": 1,
+        "comments": 2,
+        "by": "wewewedxfgdf",
+        "time": 1797481266,
+        "hn_url": "https://news.ycombinator.com/item?id=50930676"
       }
     },
     {
-      "id": "04dbb9ac30d0",
+      "id": "c9bf9366d427",
       "source": "hackernews",
-      "title": "Show HN: Buy your AI some fun this Christmas",
-      "url": "https://gradientgarden.com",
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "score": 0.02,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:21.025962+00:00",
+      "extra": {
+        "hn_id": 50930674,
+        "points": 2,
+        "comments": 0,
+        "by": "sega_sai",
+        "time": 1797481249,
+        "hn_url": "https://news.ycombinator.com/item?id=50930674"
+      }
+    },
+    {
+      "id": "1a392d8dc052",
+      "source": "hackernews",
+      "title": "Films of 2026",
+      "url": "https://www.economist.com/culture/2026/12/10/the-best-films-of-2026-as-picked-by-the-economist",
       "score": 0.01,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.680191+00:00",
+      "timestamp": "2026-12-17T04:32:21.054465+00:00",
       "extra": {
-        "hn_id": 50925412,
+        "hn_id": 50930660,
         "points": 1,
         "comments": 0,
-        "by": "rstureborg",
-        "time": 1797452128,
-        "hn_url": "https://news.ycombinator.com/item?id=50925412"
+        "by": "andsoitis",
+        "time": 1797481182,
+        "hn_url": "https://news.ycombinator.com/item?id=50930660"
       }
     },
     {
-      "id": "2d01930ecdef",
+      "id": "814b23f70b2b",
       "source": "hackernews",
-      "title": "The first data pipeline, that's the easy part",
-      "url": "https://blog.matterbeam.com/the-first-data-pipeline-thats-the-easy-part/",
+      "title": "US Senate passes Chinese car ban through at least 2042",
+      "url": "https://www.reuters.com/world/us-senate-passes-chinese-car-ban-through-least-2042-2026-12-16/",
+      "score": 0.04,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:21.083181+00:00",
+      "extra": {
+        "hn_id": 50930659,
+        "points": 3,
+        "comments": 1,
+        "by": "geox",
+        "time": 1797481179,
+        "hn_url": "https://news.ycombinator.com/item?id=50930659"
+      }
+    },
+    {
+      "id": "0b6d17c80fa8",
+      "source": "hackernews",
+      "title": "Muse is starting to roll out to Meta's smart glasses",
+      "url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:21.111039+00:00",
+      "extra": {
+        "hn_id": 50930655,
+        "points": 1,
+        "comments": 0,
+        "by": "olivierlandry",
+        "time": 1797481139,
+        "hn_url": "https://news.ycombinator.com/item?id=50930655"
+      }
+    },
+    {
+      "id": "f4491bffd13b",
+      "source": "hackernews",
+      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "url": "https://www.bbc.com/news/articles/ck86824g8351o",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:21.140217+00:00",
+      "extra": {
+        "hn_id": 50930630,
+        "points": 1,
+        "comments": 0,
+        "by": "onemoresoop",
+        "time": 1797480970,
+        "hn_url": "https://news.ycombinator.com/item?id=50930630"
+      }
+    },
+    {
+      "id": "d615f5890a9b",
+      "source": "hackernews",
+      "title": "Show HN: Kram Relay – open-source AI agent harness in the browser tab",
+      "url": "https://github.com/Kram-Org/relay",
       "score": 0.03,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.713822+00:00",
+      "timestamp": "2026-12-17T04:32:21.168718+00:00",
       "extra": {
-        "hn_id": 50925396,
+        "hn_id": 50930618,
         "points": 1,
         "comments": 1,
-        "by": "mikepk",
-        "time": 1797452069,
-        "hn_url": "https://news.ycombinator.com/item?id=50925396"
+        "by": "diouus",
+        "time": 1797480896,
+        "hn_url": "https://news.ycombinator.com/item?id=50930618"
       }
     },
     {
-      "id": "1d34d59c0368",
+      "id": "0aa90dbc9650",
       "source": "hackernews",
-      "title": "Sucree – A free platform for actionable help, not just advice",
-      "url": "https://sucree.app/",
+      "title": "Do the simplest thing that could possibly work",
+      "url": "https://www.seangoedecke.com/the-simplest-thing-that-could-possibly-work/",
       "score": 0.01,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.748403+00:00",
+      "timestamp": "2026-12-17T04:32:21.197530+00:00",
       "extra": {
-        "hn_id": 50925382,
+        "hn_id": 50930606,
         "points": 1,
         "comments": 0,
-        "by": "I-dont-know",
-        "time": 1797451984,
-        "hn_url": "https://news.ycombinator.com/item?id=50925382"
+        "by": "dboon",
+        "time": 1797480787,
+        "hn_url": "https://news.ycombinator.com/item?id=50930606"
       }
     },
     {
-      "id": "de2efb6dcff4",
+      "id": "4848f1eee01c",
       "source": "hackernews",
-      "title": "New AI signs created for British Sign Language, including Deepfake, AI slop",
-      "url": "https://royalsociety.org/news/2026/12/ai-british-sign-language/",
+      "title": "Show HN: I abliterated a 35B model in 69 minutes for $7.38, Here's the Story",
+      "url": "https://huggingface.co/Oathbreaker-AI/oathbreaker-qwen4-35b-a3b-abliterated-GGUF",
       "score": 0.01,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.781781+00:00",
+      "timestamp": "2026-12-17T04:32:21.225488+00:00",
       "extra": {
-        "hn_id": 50925375,
+        "hn_id": 50930600,
         "points": 1,
         "comments": 0,
-        "by": "yenniejun111",
-        "time": 1797451944,
-        "hn_url": "https://news.ycombinator.com/item?id=50925375"
+        "by": "jirwincline",
+        "time": 1797480750,
+        "hn_url": "https://news.ycombinator.com/item?id=50930600"
       }
     },
     {
-      "id": "2cc40f85ff94",
+      "id": "c950423d07dc",
       "source": "hackernews",
-      "title": "Let users sign up and connect to your plugin with their Claude account",
-      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "title": "Ask HN: How are you automating CRM updates today?",
+      "url": "https://news.ycombinator.com/item?id=50930585",
       "score": 0.01,
       "velocity": 0.0,
       "category": "tech",
-      "timestamp": "2026-12-16T20:45:27.815622+00:00",
+      "timestamp": "2026-12-17T04:32:21.253389+00:00",
       "extra": {
-        "hn_id": 50925356,
+        "hn_id": 50930585,
         "points": 1,
         "comments": 0,
-        "by": "thm",
-        "time": 1797451880,
-        "hn_url": "https://news.ycombinator.com/item?id=50925356"
+        "by": "Pranay94",
+        "time": 1797480633,
+        "hn_url": "https://news.ycombinator.com/item?id=50930585"
+      }
+    },
+    {
+      "id": "f8a929dfde41",
+      "source": "hackernews",
+      "title": "'I panic at parties': How to cope with social anxiety at Christmas",
+      "url": "https://www.bbc.com/news/articles/c6d71p8139wwo",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:21.281953+00:00",
+      "extra": {
+        "hn_id": 50930584,
+        "points": 1,
+        "comments": 0,
+        "by": "tartoran",
+        "time": 1797480616,
+        "hn_url": "https://news.ycombinator.com/item?id=50930584"
+      }
+    },
+    {
+      "id": "2761bd88bb10",
+      "source": "hackernews",
+      "title": "So when AI generates 1M Oscar-worthy movies a day, what then?",
+      "url": "https://ivanca.github.io/ai/2026/12/16/when-ai-generates-1-million-oscar-worthy-movies-a-day-what-then/",
+      "score": 0.09,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:21.310827+00:00",
+      "extra": {
+        "hn_id": 50930541,
+        "points": 3,
+        "comments": 4,
+        "by": "AmbroseBierce",
+        "time": 1797480283,
+        "hn_url": "https://news.ycombinator.com/item?id=50930541"
+      }
+    },
+    {
+      "id": "b018cdecb5a0",
+      "source": "hackernews",
+      "title": "New AI orchestrator:Peer-bridge. and I would appreciate your feedback and help",
+      "url": "https://github.com/hwanyong/peer-bridge",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:21.339440+00:00",
+      "extra": {
+        "hn_id": 50930519,
+        "points": 1,
+        "comments": 0,
+        "by": "uhd_kr",
+        "time": 1797480118,
+        "hn_url": "https://news.ycombinator.com/item?id=50930519"
+      }
+    },
+    {
+      "id": "85c07b46c331",
+      "source": "hackernews",
+      "title": "Focus on the Workflow. Pay for the Actions",
+      "url": "https://temporal.io/blog/focus-on-the-workflow-pay-for-the-actions",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:21.367422+00:00",
+      "extra": {
+        "hn_id": 50930502,
+        "points": 1,
+        "comments": 0,
+        "by": "AnhTho_FR",
+        "time": 1797480024,
+        "hn_url": "https://news.ycombinator.com/item?id=50930502"
+      }
+    },
+    {
+      "id": "cddbd9ef7151",
+      "source": "hackernews",
+      "title": "Cloudflare signs $8.6B AI deal, raises revenue forecasts",
+      "url": "https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/",
+      "score": 0.04,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:21.396154+00:00",
+      "extra": {
+        "hn_id": 50930501,
+        "points": 2,
+        "comments": 1,
+        "by": "gmays",
+        "time": 1797480023,
+        "hn_url": "https://news.ycombinator.com/item?id=50930501"
+      }
+    },
+    {
+      "id": "b329b6fe79cf",
+      "source": "hackernews",
+      "title": "How the Big Apple Came to Loathe Big Tech",
+      "url": "https://www.economist.com/united-states/2026/12/16/how-the-big-apple-came-to-loathe-big-tech",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:21.423437+00:00",
+      "extra": {
+        "hn_id": 50930482,
+        "points": 1,
+        "comments": 0,
+        "by": "andsoitis",
+        "time": 1797479875,
+        "hn_url": "https://news.ycombinator.com/item?id=50930482"
+      }
+    },
+    {
+      "id": "2b2a56edec8a",
+      "source": "hackernews",
+      "title": "PSL Face – face-proportion test that runs in the browser",
+      "url": "https://pslface.com/",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:21.451867+00:00",
+      "extra": {
+        "hn_id": 50930458,
+        "points": 1,
+        "comments": 0,
+        "by": "geraldwolff",
+        "time": 1797479735,
+        "hn_url": "https://news.ycombinator.com/item?id=50930458"
+      }
+    },
+    {
+      "id": "390558a42d0e",
+      "source": "hackernews",
+      "title": "Meta Brain Perception Decoder",
+      "url": "https://aidemos.atmeta.com/brain-perception-decoder/",
+      "score": 0.04,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:21.481063+00:00",
+      "extra": {
+        "hn_id": 50930447,
+        "points": 2,
+        "comments": 1,
+        "by": "davidklemke",
+        "time": 1797479637,
+        "hn_url": "https://news.ycombinator.com/item?id=50930447"
+      }
+    },
+    {
+      "id": "ba3003aef494",
+      "source": "hackernews",
+      "title": "Show HN: Rebrab – A free, open-source menu bar manager for Mac",
+      "url": "https://rebrab.app/",
+      "score": 0.04,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:21.509440+00:00",
+      "extra": {
+        "hn_id": 50930436,
+        "points": 1,
+        "comments": 2,
+        "by": "amanthanvi",
+        "time": 1797479584,
+        "hn_url": "https://news.ycombinator.com/item?id=50930436"
+      }
+    },
+    {
+      "id": "4f09d81e79dd",
+      "source": "hackernews",
+      "title": "Show HN: Mist – faster than Basalt, smarter than Jev (strings attached)",
+      "url": "https://github.com/intentee/mist",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:21.537502+00:00",
+      "extra": {
+        "hn_id": 50930430,
+        "points": 1,
+        "comments": 0,
+        "by": "mcharytoniuk",
+        "time": 1797479539,
+        "hn_url": "https://news.ycombinator.com/item?id=50930430"
+      }
+    },
+    {
+      "id": "2c7254990b6d",
+      "source": "hackernews",
+      "title": "Anna's Archive shuts down following suspected enforcement action",
+      "url": "https://cyberinsider.com/annas-archive-shuts-down-following-suspected-enforcement-action/",
+      "score": 0.04,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:21.565682+00:00",
+      "extra": {
+        "hn_id": 50930427,
+        "points": 2,
+        "comments": 1,
+        "by": "selami1983",
+        "time": 1797479505,
+        "hn_url": "https://news.ycombinator.com/item?id=50930427"
+      }
+    },
+    {
+      "id": "a993ab44837b",
+      "source": "hackernews",
+      "title": "Project Maya – Run Larger LLMs on Smaller GPUs",
+      "url": "https://github.com/mw00/project-maya",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:21.594792+00:00",
+      "extra": {
+        "hn_id": 50930412,
+        "points": 1,
+        "comments": 0,
+        "by": "peter_d_sherman",
+        "time": 1797479410,
+        "hn_url": "https://news.ycombinator.com/item?id=50930412"
+      }
+    },
+    {
+      "id": "9a6f8c1ce993",
+      "source": "hackernews",
+      "title": "Show HN: Vitals – a budget that works per paycheck and gives you one number",
+      "url": "https://myfinancevitals.app",
+      "score": 0.01,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:21.622352+00:00",
+      "extra": {
+        "hn_id": 50930408,
+        "points": 1,
+        "comments": 0,
+        "by": "pavanhebli",
+        "time": 1797479379,
+        "hn_url": "https://news.ycombinator.com/item?id=50930408"
+      }
+    },
+    {
+      "id": "7ddcbfc727e6",
+      "source": "hackernews",
+      "title": "Xkcd #3338 – Internet Friends",
+      "url": "https://xkcd.com/3338/#",
+      "score": 0.09,
+      "velocity": 0.0,
+      "category": "tech",
+      "timestamp": "2026-12-17T04:32:21.650285+00:00",
+      "extra": {
+        "hn_id": 50930401,
+        "points": 6,
+        "comments": 2,
+        "by": "jofzar",
+        "time": 1797479345,
+        "hn_url": "https://news.ycombinator.com/item?id=50930401"
       }
     }
   ]
