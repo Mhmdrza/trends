@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-18T11:57:17.596658+00:00",
-  "scrape_timestamp": "2026-12-18T11:55:41.187014+00:00",
-  "total_items_analyzed": 88,
+  "timestamp": "2026-12-18T17:22:05.977387+00:00",
+  "scrape_timestamp": "2026-12-18T17:20:36.189025+00:00",
+  "total_items_analyzed": 89,
   "sources_summary": {
     "youtube": {
       "count": 0,
@@ -16,7 +16,7 @@
       "status": "ok"
     },
     "hackernews": {
-      "count": 88,
+      "count": 89,
       "status": "ok"
     },
     "twitter": {
@@ -27,98 +27,138 @@
   "cross_platform_gaps": [],
   "velocity_leaders": [
     {
-      "title": "Π1: Expanding the Horizon of Physical Autonomy",
-      "url": "https://www.pi.website/blog/pi1",
+      "title": "Formally Verified TypeScript",
+      "url": "https://www.tla-ts.com/blog",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 1.93,
+      "base_score": 0.01,
+      "velocity": 25.6,
+      "velocity_label": "exploding",
+      "combined_score": 0.64
+    },
+    {
+      "title": "TLA-ts: Formal verification for TypeScript",
+      "url": "https://www.tla-ts.com/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.02,
+      "velocity": 21.562,
+      "velocity_label": "exploding",
+      "combined_score": 1.08
+    },
+    {
+      "title": "How We Post-trained Apex 3",
+      "url": "https://fin.ai/research/how-we-post-trained-apex-3",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.01,
+      "velocity": 19.056,
+      "velocity_label": "exploding",
+      "combined_score": 0.48
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 5.43,
       "velocity": 18.0,
       "velocity_label": "exploding",
-      "combined_score": 86.85
+      "combined_score": 244.35
     },
     {
-      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "url": "https://lukstei.com/dsh-plugins/",
+      "title": "Show HN: Formal Verification for TypeScript",
+      "url": "https://news.ycombinator.com/item?id=50954111",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 0.86,
-      "velocity": 12.498,
+      "base_score": 0.02,
+      "velocity": 17.035,
       "velocity_label": "exploding",
-      "combined_score": 26.87
+      "combined_score": 0.85
     },
     {
-      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-      "url": "https://github.com/FedNazar/KittenRed",
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "url": "https://www.gr.inc/releases/relic",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 1.04,
-      "velocity": 11.464,
+      "base_score": 1.97,
+      "velocity": 14.27,
       "velocity_label": "exploding",
-      "combined_score": 29.81
+      "combined_score": 70.28
     },
     {
-      "title": "GCC, Clang and Rust string sorting is quadratically slow",
-      "url": "https://github.com/tczajka/slow-sort",
+      "title": "IP address retention by ISPs approved in Germany",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 1.3,
-      "velocity": 11.214,
+      "base_score": 7.89,
+      "velocity": 14.2,
       "velocity_label": "exploding",
-      "combined_score": 36.45
+      "combined_score": 280.1
     },
     {
-      "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
-      "url": "https://arxiv.org/abs/2611.29513",
+      "title": "Pre-training Data for Apex 3",
+      "url": "https://fin.ai/research/pre-training-data-for-apex-3",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 0.25,
-      "velocity": 9.794,
+      "base_score": 0.01,
+      "velocity": 12.402,
       "velocity_label": "exploding",
-      "combined_score": 6.12
+      "combined_score": 0.31
     },
     {
-      "title": "Pangram Bounty Claimed",
-      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+      "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
+      "url": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 5.13,
-      "velocity": 9.556,
+      "base_score": 0.52,
+      "velocity": 10.423,
       "velocity_label": "exploding",
-      "combined_score": 122.55
+      "combined_score": 13.55
     },
     {
-      "title": "You Don't Need HTML",
-      "url": "https://web.archive.org/web/20230719135333if_/http://no-ht.ml/",
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "url": "https://github.com/jonathanmuller/NoModem",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 0.07,
-      "velocity": 9.059,
+      "base_score": 7.27,
+      "velocity": 10.33,
       "velocity_label": "exploding",
-      "combined_score": 1.59
+      "combined_score": 187.75
     },
     {
-      "title": "Ask HN: How should I securely shred documents now?",
-      "url": "https://news.ycombinator.com/item?id=50939678",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 2.27,
-      "velocity": 9.019,
+      "base_score": 0.22,
+      "velocity": 9.718,
       "velocity_label": "exploding",
-      "combined_score": 51.18
+      "combined_score": 5.34
     },
     {
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "title": "Interaction Playground by Thinking Machines",
+      "url": "https://playground.thinkingmachines.ai/",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 5.59,
-      "velocity": 8.764,
+      "base_score": 0.01,
+      "velocity": 9.688,
       "velocity_label": "exploding",
-      "combined_score": 122.48
+      "combined_score": 0.24
     },
     {
-      "title": "Mojo v1.3.0",
-      "url": "https://mojolang.org/releases/v1.3.0/",
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "url": "https://news.ycombinator.com/item?id=50950472",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 3.32,
+      "velocity": 8.888,
+      "velocity_label": "exploding",
+      "combined_score": 73.77
+    },
+    {
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "url": "https://www.pi.website/blog/pi1",
       "source": "hackernews",
       "category": "tech",
       "base_score": 2.38,
@@ -127,388 +167,318 @@
       "combined_score": 50.57
     },
     {
-      "title": "IP address retention by ISPs approved in Germany",
-      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.74,
-      "velocity": 8.4,
-      "velocity_label": "exploding",
-      "combined_score": 15.54
-    },
-    {
-      "title": "Cross-Site WebSocket Hijacking in the RongYuan Unified Keyboard Driver",
-      "url": "https://github.com/Rickidevs/rongyuan-driver-cswsh",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.01,
-      "velocity": 8.113,
-      "velocity_label": "exploding",
-      "combined_score": 0.2
-    },
-    {
-      "title": "Pgvector in Production: What Nobody Tells You",
-      "url": "https://xahidex.com/blog/pgvector-in-production",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.34,
-      "velocity": 8.063,
-      "velocity_label": "exploding",
-      "combined_score": 6.85
-    },
-    {
-      "title": "Unshredding the Epstein Files",
-      "url": "https://thijs.net/posts/epstein-files-unshredded",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 11.11,
-      "velocity": 7.867,
-      "velocity_label": "exploding",
-      "combined_score": 218.5
-    },
-    {
-      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 10.71,
-      "velocity": 7.809,
-      "velocity_label": "exploding",
-      "combined_score": 209.08
-    },
-    {
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 5.7,
-      "velocity": 7.399,
-      "velocity_label": "exploding",
-      "combined_score": 105.44
-    },
-    {
-      "title": "The bots are quite persistent",
-      "url": "https://briandouglas.ie/the-bots-are-quite-persistent/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.02,
-      "velocity": 7.333,
-      "velocity_label": "exploding",
-      "combined_score": 0.37
-    },
-    {
-      "title": "The Hacker News community in your city",
-      "url": "https://meet.hn",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 7.15,
-      "velocity": 7.313,
-      "velocity_label": "exploding",
-      "combined_score": 130.71
-    },
-    {
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 8.57,
-      "velocity": 7.293,
-      "velocity_label": "exploding",
-      "combined_score": 156.25
-    },
-    {
-      "title": "Bill C-22's passage is a generational mistake",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 21.62,
-      "velocity": 7.181,
-      "velocity_label": "exploding",
-      "combined_score": 388.11
-    },
-    {
-      "title": "Why is YouTube buffering on my 2 Gbps fiber?",
-      "url": "https://cabrinha.engineering/writing/why-is-youtube-buffering/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 1.76,
-      "velocity": 7.075,
-      "velocity_label": "exploding",
-      "combined_score": 31.13
-    },
-    {
-      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-      "url": "https://openii.gs/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.86,
-      "velocity": 6.985,
-      "velocity_label": "exploding",
-      "combined_score": 15.02
-    },
-    {
-      "title": "Mathocalypse Tracker",
-      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 3.66,
-      "velocity": 6.917,
-      "velocity_label": "exploding",
-      "combined_score": 63.29
-    },
-    {
-      "title": "WebKit Features for Safari 27.3",
-      "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 1.89,
-      "velocity": 6.917,
-      "velocity_label": "exploding",
-      "combined_score": 32.68
-    },
-    {
-      "title": "Christianity as an alignment technology",
-      "url": "https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 5.12,
-      "velocity": 6.917,
-      "velocity_label": "exploding",
-      "combined_score": 88.53
-    },
-    {
-      "title": "Hackers Frustrated Newest PHP Exploit Only Works on Versions Released After 2022",
-      "url": "https://bloatberg.com/2026/12/17/hackers-frustrated-newest-php-exploit-only-works-on-versions-released-after-2022",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.02,
-      "velocity": 6.608,
-      "velocity_label": "exploding",
-      "combined_score": 0.33
-    },
-    {
-      "title": "Show HN: Zipsite, free 100mb static site hosting in the EU for personal projects",
-      "url": "https://zipsite.eu/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.01,
-      "velocity": 6.512,
-      "velocity_label": "exploding",
-      "combined_score": 0.16
-    },
-    {
-      "title": "BX3D Engine for NES",
-      "url": "https://www.bxfoundry.com/bx3d/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 2.52,
-      "velocity": 6.485,
-      "velocity_label": "exploding",
-      "combined_score": 40.85
-    },
-    {
-      "title": "Former VirtualBox developers looking at creating a fork so it won't \"perish\"",
-      "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.89,
-      "velocity": 6.402,
-      "velocity_label": "exploding",
-      "combined_score": 14.24
-    },
-    {
-      "title": "Cross-compile portable Rust binaries without Docker, GCC",
-      "url": "https://github.com/messense/cargo-portable",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.01,
-      "velocity": 6.135,
-      "velocity_label": "exploding",
-      "combined_score": 0.15
-    },
-    {
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.04,
-      "velocity": 6.111,
-      "velocity_label": "exploding",
-      "combined_score": 0.61
-    },
-    {
       "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
       "url": "https://www.fredrin.com",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 0.46,
-      "velocity": 5.619,
+      "base_score": 0.89,
+      "velocity": 8.307,
       "velocity_label": "exploding",
-      "combined_score": 6.46
+      "combined_score": 18.48
     },
     {
-      "title": "Bumbition – An alternative route to success in life",
-      "url": "https://www.noahpinion.blog/p/bumbition",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 2.65,
-      "velocity": 5.588,
-      "velocity_label": "exploding",
-      "combined_score": 37.02
-    },
-    {
-      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 4.29,
-      "velocity": 5.533,
-      "velocity_label": "exploding",
-      "combined_score": 59.34
-    },
-    {
-      "title": "Ask HN: Microsoft VEO Situation",
-      "url": "https://news.ycombinator.com/item?id=50950164",
+      "title": "Fundamentals of Topological Deep Learning: Domains, Operators, and Architectures",
+      "url": "https://arxiv.org/abs/2612.26624",
       "source": "hackernews",
       "category": "tech",
       "base_score": 0.01,
-      "velocity": 5.404,
+      "velocity": 8.271,
       "velocity_label": "exploding",
-      "combined_score": 0.14
+      "combined_score": 0.21
     },
     {
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "url": "https://opencode.ai/changelog/v2.6.0",
+      "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence",
+      "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 17.84,
-      "velocity": 5.323,
+      "base_score": 0.01,
+      "velocity": 8.056,
       "velocity_label": "exploding",
-      "combined_score": 237.42
+      "combined_score": 0.2
     },
     {
-      "title": "My new job is figuring out my new job",
-      "url": "https://josephsmarr.com/2026/12/17/my-new-job-is-figuring-out-my-new-job/",
+      "title": "Hugging Face CDN",
+      "url": "https://huggingface.co/cdn",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 0.02,
-      "velocity": 5.25,
+      "base_score": 0.01,
+      "velocity": 7.333,
       "velocity_label": "exploding",
-      "combined_score": 0.26
+      "combined_score": 0.18
     },
     {
-      "title": "macOS securityd hands the System keychain master key to any process",
-      "url": "https://seriot.ch/security/macos_securityd_system.html",
+      "title": "Pomona College, a once-great academic institution, taken over by zombies",
+      "url": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 1.1,
-      "velocity": 5.194,
+      "base_score": 0.1,
+      "velocity": 7.048,
       "velocity_label": "exploding",
-      "combined_score": 14.28
+      "combined_score": 1.76
+    },
+    {
+      "title": "How an LLM Works: Interactive Next-Word Prediction Visualization – Dentro.de/AI",
+      "url": "https://dentro.de/ai/visualizations/next-word-prediction/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.01,
+      "velocity": 6.648,
+      "velocity_label": "exploding",
+      "combined_score": 0.17
     },
     {
       "title": "Formally Verifying Signal's Security at the Machine-Code Level",
       "url": "https://arxiv.org/abs/2612.26424",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 1.58,
-      "velocity": 5.021,
+      "base_score": 2.54,
+      "velocity": 6.497,
       "velocity_label": "exploding",
-      "combined_score": 19.83
+      "combined_score": 41.26
     },
     {
-      "title": "USB Lidar",
-      "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+      "title": "Pangram Bounty Claimed",
+      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 3.02,
-      "velocity": 4.938,
+      "base_score": 6.47,
+      "velocity": 6.389,
       "velocity_label": "exploding",
-      "combined_score": 37.28
+      "combined_score": 103.34
     },
     {
-      "title": "My first hardware project in Shenzhen",
-      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "title": "Mathocalypse Tracker",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 1.84,
-      "velocity": 4.916,
+      "base_score": 4.14,
+      "velocity": 6.125,
       "velocity_label": "exploding",
-      "combined_score": 22.61
+      "combined_score": 63.39
     },
     {
-      "title": "Reflections on xkcd's “Internet Friends”",
-      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "title": "An app store where users pay for shared infrastructure, not apps",
+      "url": "https://skape.run/blog/pay-for-infrastructure",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 10.95,
-      "velocity": 4.79,
+      "base_score": 0.03,
+      "velocity": 6.085,
       "velocity_label": "exploding",
-      "combined_score": 131.14
+      "combined_score": 0.46
     },
     {
-      "title": "Quantum superposition of Santa Claus [video]",
-      "url": "https://www.youtube.com/watch?v=wgltHn-3MCQ",
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "url": "https://github.com/FedNazar/KittenRed",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 0.01,
-      "velocity": 4.788,
+      "base_score": 1.15,
+      "velocity": 6.056,
       "velocity_label": "exploding",
-      "combined_score": 0.12
+      "combined_score": 17.41
     },
     {
-      "title": "Show HN: Call Lock, an app that scores crypto calls against hourly prices",
-      "url": "https://github.com/Merradou-Abderrahmane/call-lock",
+      "title": "Surprise find of pristine galaxy promises insights into first star formation",
+      "url": "https://www.mpia.de/news/science/2026-12-pristine-galaxy",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 0.01,
-      "velocity": 4.749,
+      "base_score": 0.35,
+      "velocity": 5.785,
       "velocity_label": "exploding",
-      "combined_score": 0.12
+      "combined_score": 5.06
     },
     {
-      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 4.09,
-      "velocity": 4.744,
-      "velocity_label": "exploding",
-      "combined_score": 48.51
-    },
-    {
-      "title": "Evolving a Coding Font for Astigmatism",
-      "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 3.5,
-      "velocity": 4.436,
-      "velocity_label": "exploding",
-      "combined_score": 38.82
-    },
-    {
-      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-      "url": "https://whiteboard.build/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.83,
-      "velocity": 4.422,
-      "velocity_label": "exploding",
-      "combined_score": 9.18
-    },
-    {
-      "title": "Why AI agents stall on real websites: five rounds of field testing",
-      "url": "https://ethos-browser.com/blog/five-rounds-of-agent-field-testing",
+      "title": "Deloitte data breach exposed info of nearly 390k employees",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
       "source": "hackernews",
       "category": "tech",
       "base_score": 0.01,
-      "velocity": 4.348,
+      "velocity": 5.717,
+      "velocity_label": "exploding",
+      "combined_score": 0.14
+    },
+    {
+      "title": "GCC, Clang and Rust string sorting is quadratically slow",
+      "url": "https://github.com/tczajka/slow-sort",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 1.73,
+      "velocity": 5.379,
+      "velocity_label": "exploding",
+      "combined_score": 23.26
+    },
+    {
+      "title": "Mojo v1.3.0",
+      "url": "https://mojolang.org/releases/v1.3.0/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 2.53,
+      "velocity": 5.333,
+      "velocity_label": "exploding",
+      "combined_score": 33.73
+    },
+    {
+      "title": "Show HN: Kanso – A native Mac cleaner built on taking things out, not gimmicks",
+      "url": "https://www.trykansoapp.com/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.01,
+      "velocity": 5.193,
+      "velocity_label": "exploding",
+      "combined_score": 0.13
+    },
+    {
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 6.98,
+      "velocity": 5.175,
+      "velocity_label": "exploding",
+      "combined_score": 90.3
+    },
+    {
+      "title": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out",
+      "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.5,
+      "velocity": 5.148,
+      "velocity_label": "exploding",
+      "combined_score": 6.43
+    },
+    {
+      "title": "Unshredding the Epstein Files",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 13.45,
+      "velocity": 5.032,
+      "velocity_label": "exploding",
+      "combined_score": 169.19
+    },
+    {
+      "title": "Toyota Taught the World Manufacturing and Is Now Taking Lessons in China",
+      "url": "https://www.bloomberg.com/news/features/2026-12-17/toyota-turns-to-byd-china-at-new-lexus-plant",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.04,
+      "velocity": 4.791,
+      "velocity_label": "exploding",
+      "combined_score": 0.48
+    },
+    {
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 3.61,
+      "velocity": 4.4,
+      "velocity_label": "exploding",
+      "combined_score": 39.71
+    },
+    {
+      "title": "Gemini Helium",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.33,
+      "velocity": 4.4,
+      "velocity_label": "exploding",
+      "combined_score": 3.63
+    },
+    {
+      "title": "Gemini Helium",
+      "url": "https://aistudio.google.com/docs/whats-new-gemini-helium",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.28,
+      "velocity": 4.4,
+      "velocity_label": "exploding",
+      "combined_score": 3.08
+    },
+    {
+      "title": "Show HN: MsgDrop.xyz – An encrypted public dead drop",
+      "url": "https://msgdrop.xyz/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.01,
+      "velocity": 4.379,
       "velocity_label": "exploding",
       "combined_score": 0.11
     },
     {
-      "title": "Great Stalacpipe Organ",
-      "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 6.53,
+      "velocity": 4.378,
+      "velocity_label": "exploding",
+      "combined_score": 71.48
+    },
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 9.41,
+      "velocity": 4.353,
+      "velocity_label": "exploding",
+      "combined_score": 102.41
+    },
+    {
+      "title": "Show HN: Kelvin – PCB design in Rust, opens and saves KiCad 10 files",
+      "url": "https://github.com/hridaya423/kelvin",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.02,
+      "velocity": 4.314,
+      "velocity_label": "exploding",
+      "combined_score": 0.22
+    },
+    {
+      "title": "Bidirectional streaming Protobuf RPC is now in the browser",
+      "url": "https://buf.build/blog/streaming-protobuf-in-the-browser",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.01,
+      "velocity": 4.249,
+      "velocity_label": "exploding",
+      "combined_score": 0.11
+    },
+    {
+      "title": "The Hacker News community in your city",
+      "url": "https://meet.hn",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 10.55,
+      "velocity": 4.225,
+      "velocity_label": "exploding",
+      "combined_score": 111.43
+    },
+    {
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 22.78,
+      "velocity": 4.182,
+      "velocity_label": "exploding",
+      "combined_score": 238.15
+    },
+    {
+      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 12.16,
+      "velocity": 4.174,
+      "velocity_label": "exploding",
+      "combined_score": 126.88
+    },
+    {
+      "title": "The Austerity Economy Is Coming",
+      "url": "https://www.theatlantic.com/ideas/2026/12/shopping-inflation-consumers-retailers/689563/",
       "source": "hackernews",
       "category": "tech",
       "base_score": 0.01,
@@ -517,14 +487,44 @@
       "combined_score": 0.1
     },
     {
-      "title": "Ocudu is a permissively-licensed, open-source 5G (and beyond)",
-      "url": "https://gitlab.com/ocudu/ocudu",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 0.01,
-      "velocity": 4.131,
+      "base_score": 18.82,
+      "velocity": 4.15,
       "velocity_label": "exploding",
-      "combined_score": 0.1
+      "combined_score": 195.25
+    },
+    {
+      "title": "Everything Is Shit Now",
+      "url": "https://enshittification.peng.ly/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 13.84,
+      "velocity": 4.105,
+      "velocity_label": "exploding",
+      "combined_score": 142.03
+    },
+    {
+      "title": "Long Live Anna's Archive",
+      "url": "https://murugappan.com/long-live-annas-archive/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 9.43,
+      "velocity": 4.064,
+      "velocity_label": "exploding",
+      "combined_score": 95.81
+    },
+    {
+      "title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "url": "https://chalmovsky.com/posts/contabo",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 2.58,
+      "velocity": 4.025,
+      "velocity_label": "exploding",
+      "combined_score": 25.96
     }
   ],
   "niche_opportunities": [],
@@ -536,7 +536,7 @@
       "url": "https://github.com/web-casa/divemakeup",
       "source": "hackernews",
       "category": "tech",
-      "score": 2.5,
+      "score": 3.83,
       "relevance": 0.111,
       "matching_tags": [
         "open",
@@ -548,7 +548,7 @@
       "url": "https://arxiv.org/abs/2612.26424",
       "source": "hackernews",
       "category": "tech",
-      "score": 1.58,
+      "score": 2.54,
       "relevance": 0.111,
       "matching_tags": [
         "code",
@@ -556,62 +556,36 @@
       ]
     },
     {
-      "title": "What Should Students of Machine Learning Still Learn?",
-      "url": "https://arxiv.org/abs/2612.28743",
-      "source": "hackernews",
-      "category": "tech",
-      "score": 1.23,
-      "relevance": 0.111,
-      "matching_tags": [
-        "learning",
-        "machine"
-      ]
-    },
-    {
-      "title": "Open source SDR 4G software suite",
-      "url": "https://github.com/srsran/srsRAN_4G",
-      "source": "hackernews",
-      "category": "tech",
-      "score": 0.04,
-      "relevance": 0.111,
-      "matching_tags": [
-        "open",
-        "source"
-      ]
-    },
-    {
-      "title": "Ocudu is a permissively-licensed, open-source 5G (and beyond)",
-      "url": "https://gitlab.com/ocudu/ocudu",
-      "source": "hackernews",
-      "category": "tech",
-      "score": 0.01,
-      "relevance": 0.111,
-      "matching_tags": [
-        "open",
-        "source"
-      ]
-    },
-    {
-      "title": "Akse 0.3 – Open-source 3D modeller for kids",
-      "url": "https://akse3d-en.skaperiet.no/#changelog",
-      "source": "hackernews",
-      "category": "tech",
-      "score": 0.01,
-      "relevance": 0.111,
-      "matching_tags": [
-        "open",
-        "source"
-      ]
-    },
-    {
       "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
       "url": "https://whiteboard.build/",
       "source": "hackernews",
       "category": "tech",
-      "score": 0.83,
+      "score": 0.92,
       "relevance": 0.056,
       "matching_tags": [
         "code"
+      ]
+    },
+    {
+      "title": "Creativity, Code and AI by Robert Henke",
+      "url": "https://www.roberthenke.com/interviews/creativity.html",
+      "source": "hackernews",
+      "category": "tech",
+      "score": 0.03,
+      "relevance": 0.056,
+      "matching_tags": [
+        "code"
+      ]
+    },
+    {
+      "title": "Fundamentals of Topological Deep Learning: Domains, Operators, and Architectures",
+      "url": "https://arxiv.org/abs/2612.26624",
+      "source": "hackernews",
+      "category": "tech",
+      "score": 0.01,
+      "relevance": 0.056,
+      "matching_tags": [
+        "learning"
       ]
     }
   ]
