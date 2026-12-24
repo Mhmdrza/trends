@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-24T13:10:55.717403+00:00",
-  "scrape_timestamp": "2026-12-24T13:09:27.094539+00:00",
-  "total_items_analyzed": 87,
+  "timestamp": "2026-12-24T22:28:30.332378+00:00",
+  "scrape_timestamp": "2026-12-24T22:26:57.099427+00:00",
+  "total_items_analyzed": 88,
   "sources_summary": {
     "youtube": {
       "count": 0,
@@ -16,7 +16,7 @@
       "status": "ok"
     },
     "hackernews": {
-      "count": 87,
+      "count": 88,
       "status": "ok"
     },
     "twitter": {
@@ -27,674 +27,576 @@
   "cross_platform_gaps": [],
   "velocity_leaders": [
     {
-      "title": "Phantom of Heilbronn",
-      "url": "https://en.wikipedia.org/wiki/Phantom_of_Heilbronn",
+      "title": "Roc is sans-io",
+      "url": "https://arjunbajaj.com/roc-is-sans-io/",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 0.47,
+      "base_score": 0.67,
+      "velocity": 29.0,
+      "velocity_label": "exploding",
+      "combined_score": 48.58
+    },
+    {
+      "title": "What Child Is This",
+      "url": "https://www.astralcodexten.com/p/what-child-is-this",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.06,
       "velocity": 18.0,
       "velocity_label": "exploding",
-      "combined_score": 21.15
+      "combined_score": 2.7
     },
     {
-      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
-      "url": "https://nissestyrelsen.dk/en/index.html",
+      "title": "Community Sans: an average of crowdsourced handwriting",
+      "url": "https://communitysans.com/",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 0.64,
-      "velocity": 15.829,
+      "base_score": 1.16,
+      "velocity": 14.26,
       "velocity_label": "exploding",
-      "combined_score": 25.33
-    },
-    {
-      "title": "DOSember 2026: Super VGA and the Edge of Yesterday",
-      "url": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.45,
-      "velocity": 12.775,
-      "velocity_label": "exploding",
-      "combined_score": 14.37
-    },
-    {
-      "title": "New Inkling Interaction Model",
-      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 1.45,
-      "velocity": 12.68,
-      "velocity_label": "exploding",
-      "combined_score": 45.97
-    },
-    {
-      "title": "Ono-Sendai Model 7",
-      "url": "https://runbeyondreality.com/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 1.14,
-      "velocity": 12.68,
-      "velocity_label": "exploding",
-      "combined_score": 36.14
-    },
-    {
-      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 1.25,
-      "velocity": 12.421,
-      "velocity_label": "exploding",
-      "combined_score": 38.81
-    },
-    {
-      "title": "DotMatrix: A coding font struck dot by dot",
-      "url": "https://gissio.github.io/font_DotMatrix/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.02,
-      "velocity": 11.917,
-      "velocity_label": "exploding",
-      "combined_score": 0.6
-    },
-    {
-      "title": "OpenAI has banned composing music in Codex",
-      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.05,
-      "velocity": 11.5,
-      "velocity_label": "exploding",
-      "combined_score": 1.44
-    },
-    {
-      "title": "Did OpenAI just ban Codex from composing music through code?",
-      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 2.1,
-      "velocity": 11.498,
-      "velocity_label": "exploding",
-      "combined_score": 60.36
-    },
-    {
-      "title": "Ugly (But Fast) Dot Product",
-      "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 1.04,
-      "velocity": 10.594,
-      "velocity_label": "exploding",
-      "combined_score": 27.54
-    },
-    {
-      "title": "The PalmPilot was a software wonderland–no app store required",
-      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 3.98,
-      "velocity": 9.931,
-      "velocity_label": "exploding",
-      "combined_score": 98.81
-    },
-    {
-      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-      "url": "https://news.ycombinator.com/item?id=51031812",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 3.18,
-      "velocity": 9.747,
-      "velocity_label": "exploding",
-      "combined_score": 77.49
-    },
-    {
-      "title": "Sale of Meta glasses banned in the Netherlands",
-      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.3,
-      "velocity": 9.7,
-      "velocity_label": "exploding",
-      "combined_score": 7.27
-    },
-    {
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 9.22,
-      "velocity": 9.64,
-      "velocity_label": "exploding",
-      "combined_score": 222.2
-    },
-    {
-      "title": "Hy4.1-Flash",
-      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.03,
-      "velocity": 9.618,
-      "velocity_label": "exploding",
-      "combined_score": 0.72
-    },
-    {
-      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 3.9,
-      "velocity": 9.214,
-      "velocity_label": "exploding",
-      "combined_score": 89.84
-    },
-    {
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 14.2,
-      "velocity": 8.5,
-      "velocity_label": "exploding",
-      "combined_score": 301.75
-    },
-    {
-      "title": "C Appreciation: Curl",
-      "url": "https://aartaka.me/curl.html",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 2.58,
-      "velocity": 8.5,
-      "velocity_label": "exploding",
-      "combined_score": 54.83
-    },
-    {
-      "title": "Unflattening a singleton array to one with (2^63-1)^2 elements",
-      "url": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.3,
-      "velocity": 8.5,
-      "velocity_label": "exploding",
-      "combined_score": 6.38
-    },
-    {
-      "title": "Deterministic GPU training and inference with integers instead of floats",
-      "url": "https://github.com/dj-haley/nocklayer",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.77,
-      "velocity": 8.164,
-      "velocity_label": "exploding",
-      "combined_score": 15.72
-    },
-    {
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 4.21,
-      "velocity": 7.867,
-      "velocity_label": "exploding",
-      "combined_score": 82.8
-    },
-    {
-      "title": "Meta Glasses Banned in the Netherlands",
-      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 2.35,
-      "velocity": 7.625,
-      "velocity_label": "exploding",
-      "combined_score": 44.8
-    },
-    {
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 2.19,
-      "velocity": 7.611,
-      "velocity_label": "exploding",
-      "combined_score": 41.67
-    },
-    {
-      "title": "Projecting on Blankness about Death",
-      "url": "https://www.oaklandreviewofbooks.org/projecting-on-blankness-about-death/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.07,
-      "velocity": 7.333,
-      "velocity_label": "exploding",
-      "combined_score": 1.28
-    },
-    {
-      "title": "Is technological stagnation behind construction's poor productivity?",
-      "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 3.45,
-      "velocity": 7.253,
-      "velocity_label": "exploding",
-      "combined_score": 62.55
-    },
-    {
-      "title": "Why Tonga Is Betting on Underwater Volcano Power",
-      "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 1.42,
-      "velocity": 7.075,
-      "velocity_label": "exploding",
-      "combined_score": 25.12
+      "combined_score": 41.35
     },
     {
       "title": "New technology can diagnose four deadly diseases in an hour with little blood",
       "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 1.08,
-      "velocity": 6.913,
+      "base_score": 3.4,
+      "velocity": 13.25,
       "velocity_label": "exploding",
-      "combined_score": 18.66
+      "combined_score": 112.63
     },
     {
-      "title": "Show HN: SkiFree (CSS-Only)",
-      "url": "https://codepen.io/editor/alowpoly/pen/01a2a34c-539d-7e33-b9ba-d99d8db874d2",
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "url": "https://mackgrenfell.com/berlin-wall",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 0.01,
-      "velocity": 6.865,
+      "base_score": 3.05,
+      "velocity": 12.981,
       "velocity_label": "exploding",
-      "combined_score": 0.17
+      "combined_score": 98.98
     },
     {
       "title": "ChromaType: Syntax Highlighting Baked into the Font",
       "url": "https://paulirish.github.io/chromatype/",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 0.93,
-      "velocity": 6.5,
+      "base_score": 1.31,
+      "velocity": 12.933,
       "velocity_label": "exploding",
-      "combined_score": 15.11
+      "combined_score": 42.36
     },
     {
-      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
-      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+      "title": "Show HN: Say Sans – see how English sounds",
+      "url": "https://adam.am/saysans/",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 2.24,
-      "velocity": 6.452,
+      "base_score": 2.25,
+      "velocity": 12.161,
       "velocity_label": "exploding",
-      "combined_score": 36.13
-    },
-    {
-      "title": "Paged Out Issue #10 [pdf]",
-      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 3.12,
-      "velocity": 6.389,
-      "velocity_label": "exploding",
-      "combined_score": 49.83
-    },
-    {
-      "title": "A (Long) Peek into Reinforcement Learning (2018)",
-      "url": "https://lilianweng.github.io/posts/2018-02-19-rl-overview/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.04,
-      "velocity": 6.322,
-      "velocity_label": "exploding",
-      "combined_score": 0.63
-    },
-    {
-      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-      "url": "https://hexagonmath.org/2612.06298v1",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 1.61,
-      "velocity": 6.231,
-      "velocity_label": "exploding",
-      "combined_score": 25.08
-    },
-    {
-      "title": "Building a watch from scratch: Part 1",
-      "url": "https://www.youtube.com/watch?v=Bn7hc8YuCUI",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.01,
-      "velocity": 6.125,
-      "velocity_label": "exploding",
-      "combined_score": 0.15
+      "combined_score": 68.41
     },
     {
       "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
       "url": "https://www.fermionresearch.com/research/neutrino-2/",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 7.76,
-      "velocity": 6.042,
+      "base_score": 11.8,
+      "velocity": 11.327,
       "velocity_label": "exploding",
-      "combined_score": 117.21
+      "combined_score": 334.16
     },
     {
-      "title": "What happened to SkyMall's IP addresses?",
-      "url": "https://quin.fyi/posts/skymall.html",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 20.3,
+      "velocity": 10.963,
+      "velocity_label": "exploding",
+      "combined_score": 556.37
+    },
+    {
+      "title": "Ugly (but fast) dot product",
+      "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 1.79,
+      "velocity": 10.611,
+      "velocity_label": "exploding",
+      "combined_score": 47.48
+    },
+    {
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 4.05,
+      "velocity": 10.565,
+      "velocity_label": "exploding",
+      "combined_score": 106.97
+    },
+    {
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 3.81,
+      "velocity": 10.292,
+      "velocity_label": "exploding",
+      "combined_score": 98.03
+    },
+    {
+      "title": "US ambassador to Belgium threatens country",
+      "url": "https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 1.0,
+      "velocity": 10.0,
+      "velocity_label": "exploding",
+      "combined_score": 25.0
+    },
+    {
+      "title": "Gorilla Arm Syndrome (2022)",
+      "url": "https://tiller.fyi/gorilla-arms/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.79,
+      "velocity": 9.688,
+      "velocity_label": "exploding",
+      "combined_score": 19.13
+    },
+    {
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 1.21,
+      "velocity": 9.676,
+      "velocity_label": "exploding",
+      "combined_score": 29.27
+    },
+    {
+      "title": "Show HN: Typst Visual Editor",
+      "url": "https://explosion-scratch.github.io/typst-wysiwyg/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.01,
+      "velocity": 9.638,
+      "velocity_label": "exploding",
+      "combined_score": 0.24
+    },
+    {
+      "title": "New Inkling Interaction Model",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
       "source": "hackernews",
       "category": "tech",
       "base_score": 2.73,
-      "velocity": 5.967,
+      "velocity": 9.179,
       "velocity_label": "exploding",
-      "combined_score": 40.72
+      "combined_score": 62.64
     },
     {
-      "title": "Perplexity for Engineering",
-      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "title": "Oracle's cloud division faces 100-hour weeks,pay complaints and departures",
+      "url": "https://www.businessinsider.com/leaked-memo-shows-oracles-flagship-cloud-units-new-priorities-2021-7",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 1.43,
-      "velocity": 5.861,
+      "base_score": 0.58,
+      "velocity": 7.896,
       "velocity_label": "exploding",
-      "combined_score": 20.95
+      "combined_score": 11.45
     },
     {
-      "title": "Show HN: Local zero-cloud control and Home Assistant bridge for EZVIZ RS2",
-      "url": "https://github.com/Rinascimento-Digitale/ezviz-rs2-local",
+      "title": "Ask HN: Anyone here run A/B tests in physical stores?",
+      "url": "https://news.ycombinator.com/item?id=51018893",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 0.01,
-      "velocity": 5.855,
+      "base_score": 0.78,
+      "velocity": 7.657,
       "velocity_label": "exploding",
-      "combined_score": 0.15
+      "combined_score": 14.93
     },
     {
-      "title": "DNSProxy – A cross-platform DNS-over-HTTPS forwarder in C",
-      "url": "https://github.com/fantuz/DNSProxy",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.01,
-      "velocity": 5.778,
-      "velocity_label": "exploding",
-      "combined_score": 0.14
-    },
-    {
-      "title": "To Understand A.I.'S Leap Forward in 2026, Watch It Play These Games",
-      "url": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html",
+      "title": "PaperCut NG/MF hit by AI-generated zero-day chains; fix not until Dec 28",
+      "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
       "source": "hackernews",
       "category": "tech",
       "base_score": 0.01,
-      "velocity": 5.624,
+      "velocity": 7.529,
       "velocity_label": "exploding",
-      "combined_score": 0.14
+      "combined_score": 0.19
     },
     {
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "title": "How A Solar Storm Early Warning System Will Alert Earth",
+      "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 5.97,
-      "velocity": 5.492,
+      "base_score": 0.26,
+      "velocity": 7.459,
       "velocity_label": "exploding",
-      "combined_score": 81.96
+      "combined_score": 4.85
     },
     {
-      "title": "Ledger: Customer data leaked on security incident at Yotpo",
-      "url": "https://app.news.ledger.com/e/es?s=1909208&e=3758160&elq=b09e4563b05c42e5ab5bd8893e7d324a",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.03,
-      "velocity": 5.409,
-      "velocity_label": "exploding",
-      "combined_score": 0.41
-    },
-    {
-      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "url": "https://devin.ai/blog/neon-vs-opus",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 6.12,
-      "velocity": 5.349,
-      "velocity_label": "exploding",
-      "combined_score": 81.85
-    },
-    {
-      "title": "The Tragedy of WebRTC",
-      "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 2.25,
-      "velocity": 5.333,
-      "velocity_label": "exploding",
-      "combined_score": 30.0
-    },
-    {
-      "title": "Derek Lowe: A Clinical Trial Nightmare",
-      "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.9,
-      "velocity": 5.2,
-      "velocity_label": "exploding",
-      "combined_score": 11.7
-    },
-    {
-      "title": "Show HN: ISA-Check – Catch x86 AVX2/BMI2 Sigill Leaks in CI (Rust)",
-      "url": "https://github.com/master4824/isa-check",
+      "title": "Facade: Framework Agnostic Client Application Display Engine",
+      "url": "https://github.com/BillyLyrical/Facade",
       "source": "hackernews",
       "category": "tech",
       "base_score": 0.01,
-      "velocity": 4.997,
+      "velocity": 7.459,
       "velocity_label": "exploding",
-      "combined_score": 0.12
+      "combined_score": 0.19
     },
     {
-      "title": "Finding Shakespeare in a Haystack",
-      "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+      "title": "An Ode to Header Files",
+      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 0.85,
-      "velocity": 4.806,
+      "base_score": 1.62,
+      "velocity": 7.333,
       "velocity_label": "exploding",
-      "combined_score": 10.21
+      "combined_score": 29.7
     },
     {
-      "title": "The Technobenedictine Way",
-      "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
+      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+      "url": "https://wikimile.com/",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 1.75,
-      "velocity": 4.806,
+      "base_score": 0.63,
+      "velocity": 7.263,
       "velocity_label": "exploding",
-      "combined_score": 21.02
+      "combined_score": 11.44
     },
     {
-      "title": "Show HN: SoftRyva PDF Studio – Free browser-based PDF tools",
-      "url": "https://softryva.com/tools/pdf-studio/",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 2.37,
+      "velocity": 7.183,
+      "velocity_label": "exploding",
+      "combined_score": 42.56
+    },
+    {
+      "title": "Snake running on 10,750 simulated NAND gates you can zoom into",
+      "url": "https://programtalk.com/snake-all-the-way-down/",
       "source": "hackernews",
       "category": "tech",
       "base_score": 0.01,
-      "velocity": 4.759,
+      "velocity": 6.664,
       "velocity_label": "exploding",
-      "combined_score": 0.12
+      "combined_score": 0.17
     },
     {
-      "title": "AI threatens security online, but these Cold War broadcasts remain uncrackable",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+      "title": "I built a live commentator for my kids' table hockey game",
+      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.8,
+      "velocity": 6.473,
+      "velocity_label": "exploding",
+      "combined_score": 12.95
+    },
+    {
+      "title": "Reading back pixelated and blurred card numbers: 149 of 150",
+      "url": "https://snapapp.im/blog/read-back-a-pixelated-card-number",
       "source": "hackernews",
       "category": "tech",
       "base_score": 0.02,
-      "velocity": 4.692,
+      "velocity": 6.439,
       "velocity_label": "exploding",
-      "combined_score": 0.23
+      "combined_score": 0.32
+    },
+    {
+      "title": "A surgery could help prosthetics feel like a natural extension of the body",
+      "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.39,
+      "velocity": 6.417,
+      "velocity_label": "exploding",
+      "combined_score": 6.26
+    },
+    {
+      "title": "Can 2 unused office MacBooks replace $100k a year in cloud compute?",
+      "url": "https://orchard.boldvoice.com/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.02,
+      "velocity": 6.254,
+      "velocity_label": "exploding",
+      "combined_score": 0.31
+    },
+    {
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 6.16,
+      "velocity": 6.055,
+      "velocity_label": "exploding",
+      "combined_score": 93.24
+    },
+    {
+      "title": "Cutting files is a broken abstraction",
+      "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.36,
+      "velocity": 6.042,
+      "velocity_label": "exploding",
+      "combined_score": 5.44
+    },
+    {
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 4.99,
+      "velocity": 6.037,
+      "velocity_label": "exploding",
+      "combined_score": 75.31
+    },
+    {
+      "title": "He's the Voice of 'Dungeon Crawler Carl.' All 200 of Them",
+      "url": "https://www.nytimes.com/2026/12/23/books/review/dungeon-crawler-carl-audiobook-jeff-hays.html",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.46,
+      "velocity": 5.867,
+      "velocity_label": "exploding",
+      "combined_score": 6.75
+    },
+    {
+      "title": "The Langlands Lab",
+      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 3.14,
+      "velocity": 5.65,
+      "velocity_label": "exploding",
+      "combined_score": 44.35
+    },
+    {
+      "title": "Hybrid Air Vehicles goes into administration",
+      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.06,
+      "velocity": 5.55,
+      "velocity_label": "exploding",
+      "combined_score": 0.83
+    },
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 19.48,
+      "velocity": 5.352,
+      "velocity_label": "exploding",
+      "combined_score": 260.65
+    },
+    {
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 15.63,
+      "velocity": 5.333,
+      "velocity_label": "exploding",
+      "combined_score": 208.4
+    },
+    {
+      "title": "The Threat from AI to the Infrastructure of Daily Life",
+      "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.02,
+      "velocity": 5.179,
+      "velocity_label": "exploding",
+      "combined_score": 0.26
+    },
+    {
+      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.74,
+      "velocity": 5.15,
+      "velocity_label": "exploding",
+      "combined_score": 9.53
+    },
+    {
+      "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
+      "url": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.14,
+      "velocity": 4.667,
+      "velocity_label": "exploding",
+      "combined_score": 1.63
+    },
+    {
+      "title": "Ask HN: Do new languages matter in this age of LLMs?",
+      "url": "https://news.ycombinator.com/item?id=51043195",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.05,
+      "velocity": 4.642,
+      "velocity_label": "exploding",
+      "combined_score": 0.58
+    },
+    {
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 10.56,
+      "velocity": 4.611,
+      "velocity_label": "exploding",
+      "combined_score": 121.72
+    },
+    {
+      "title": "Can LLMs and Digital Twins Replace Market Research? Evidence from the B4P Bench",
+      "url": "https://flovv.github.io/digital-twins-and-b4p-bench/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.01,
+      "velocity": 4.497,
+      "velocity_label": "exploding",
+      "combined_score": 0.11
+    },
+    {
+      "title": "Show HN: Talk to a sweater that listens, reacts and knits itself",
+      "url": "https://artspark.ai/knit/studio",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.01,
+      "velocity": 4.329,
+      "velocity_label": "exploding",
+      "combined_score": 0.11
+    },
+    {
+      "title": "TLA Mono: Formally verification for fonts",
+      "url": "https://tla-ts-git-aiden-tla-mono-font-5ee1-aiden-bais-projects.vercel.app/font",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.03,
+      "velocity": 4.317,
+      "velocity_label": "exploding",
+      "combined_score": 0.32
+    },
+    {
+      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.55,
+      "velocity": 4.283,
+      "velocity_label": "exploding",
+      "combined_score": 5.89
+    },
+    {
+      "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
+      "url": "https://www.elarisbrowser.com/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.26,
+      "velocity": 4.094,
+      "velocity_label": "exploding",
+      "combined_score": 2.66
+    },
+    {
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.05,
+      "velocity": 4.011,
+      "velocity_label": "exploding",
+      "combined_score": 0.5
+    },
+    {
+      "title": "White-tailed deer glow under UV light, generating photoluminescence",
+      "url": "https://news.uga.edu/glowing-deer/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.71,
+      "velocity": 3.857,
+      "velocity_label": "exploding",
+      "combined_score": 6.85
     }
   ],
   "niche_opportunities": [],
   "bridge_topics": [],
-  "linguistic_voids": [
-    {
-      "concept_cluster": [
-        "banned",
-        "glasses",
-        "meta",
-        "netherlands"
-      ],
-      "concept_hint": "banned + glasses + meta + netherlands",
-      "cluster_size": 4,
-      "discussion_count": 4,
-      "void_score": 32.0,
-      "examples": [
-        {
-          "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-          "source": "hackernews",
-          "matching_keywords": [
-            "glasses",
-            "meta",
-            "netherlands"
-          ]
-        },
-        {
-          "title": "Meta Glasses Banned in the Netherlands",
-          "source": "hackernews",
-          "matching_keywords": [
-            "banned",
-            "glasses",
-            "meta",
-            "netherlands"
-          ]
-        },
-        {
-          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-          "source": "hackernews",
-          "matching_keywords": [
-            "glasses",
-            "meta",
-            "netherlands"
-          ]
-        },
-        {
-          "title": "Sale of Meta glasses banned in the Netherlands",
-          "source": "hackernews",
-          "matching_keywords": [
-            "banned",
-            "glasses",
-            "meta",
-            "netherlands"
-          ]
-        }
-      ]
-    },
-    {
-      "concept_cluster": [
-        "based",
-        "browser",
-        "show"
-      ],
-      "concept_hint": "based + browser + show",
-      "cluster_size": 3,
-      "discussion_count": 4,
-      "void_score": 24.0,
-      "examples": [
-        {
-          "title": "Show HN: SharedKeys – Multiplayer Piano in the Browser",
-          "source": "hackernews",
-          "matching_keywords": [
-            "browser",
-            "show"
-          ]
-        },
-        {
-          "title": "Show HN: SoftRyva PDF Studio – Free browser-based PDF tools",
-          "source": "hackernews",
-          "matching_keywords": [
-            "based",
-            "browser",
-            "show"
-          ]
-        },
-        {
-          "title": "Show HN: My son and I built a browser flight game and you can fly Santa's sleigh",
-          "source": "hackernews",
-          "matching_keywords": [
-            "browser",
-            "show"
-          ]
-        },
-        {
-          "title": "Show HN: Ironpulse: Orbital Survivor – A browser-based sci-fi action roguelite",
-          "source": "hackernews",
-          "matching_keywords": [
-            "based",
-            "browser",
-            "show"
-          ]
-        }
-      ]
-    }
-  ],
+  "linguistic_voids": [],
   "personal_relevance": [
     {
-      "title": "A sonnet for another machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "hackernews",
       "category": "tech",
-      "score": 10.06,
-      "relevance": 0.056,
+      "score": 10.94,
+      "relevance": 0.111,
       "matching_tags": [
-        "machine"
+        "open",
+        "source"
       ]
     },
     {
-      "title": "Is technological stagnation behind construction's poor productivity?",
-      "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+      "title": "Open Source, by Invitation",
+      "url": "https://lemire.me/blog/2026/12/24/open-source-by-invitation/",
       "source": "hackernews",
       "category": "tech",
-      "score": 3.45,
-      "relevance": 0.056,
+      "score": 0.01,
+      "relevance": 0.111,
       "matching_tags": [
-        "productivity"
+        "open",
+        "source"
       ]
     },
     {
-      "title": "Did OpenAI just ban Codex from composing music through code?",
-      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
       "source": "hackernews",
       "category": "tech",
-      "score": 2.1,
+      "score": 5.12,
       "relevance": 0.056,
       "matching_tags": [
         "code"
       ]
     },
     {
-      "title": "You Should Try Open Models",
-      "url": "https://philuvarov.io/open-models/",
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
       "source": "hackernews",
       "category": "tech",
-      "score": 0.06,
+      "score": 4.75,
       "relevance": 0.056,
       "matching_tags": [
         "open"
       ]
     },
     {
-      "title": "A (Long) Peek into Reinforcement Learning (2018)",
-      "url": "https://lilianweng.github.io/posts/2018-02-19-rl-overview/",
+      "title": "Show HN: Windows as a Time Machine Server",
+      "url": "https://apps.microsoft.com/detail/9n57sjns06nz?hl=en-US&gl=US",
       "source": "hackernews",
       "category": "tech",
-      "score": 0.04,
+      "score": 0.02,
       "relevance": 0.056,
       "matching_tags": [
-        "learning"
+        "machine"
       ]
     },
     {
-      "title": "Show HN: SoftRyva PDF Studio – Free browser-based PDF tools",
-      "url": "https://softryva.com/tools/pdf-studio/",
+      "title": "Show HN: Callix – a polyglot code graph built in Rust",
+      "url": "https://github.com/Callix-Tools/callix",
       "source": "hackernews",
       "category": "tech",
       "score": 0.01,
       "relevance": 0.056,
       "matching_tags": [
-        "tools"
+        "code"
       ]
     }
   ]
