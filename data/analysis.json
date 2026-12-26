@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-25T22:27:10.663220+00:00",
-  "scrape_timestamp": "2026-12-25T22:25:45.909697+00:00",
-  "total_items_analyzed": 88,
+  "timestamp": "2026-12-26T04:27:10.866039+00:00",
+  "scrape_timestamp": "2026-12-26T04:25:39.012652+00:00",
+  "total_items_analyzed": 89,
   "sources_summary": {
     "youtube": {
       "count": 0,
@@ -16,7 +16,7 @@
       "status": "ok"
     },
     "hackernews": {
-      "count": 88,
+      "count": 89,
       "status": "ok"
     },
     "twitter": {
@@ -27,18 +27,38 @@
   "cross_platform_gaps": [],
   "velocity_leaders": [
     {
-      "title": "The Teletext Museum",
-      "url": "https://teletext.mb21.co.uk/",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 0.41,
+      "base_score": 12.8,
       "velocity": 18.0,
       "velocity_label": "exploding",
-      "combined_score": 18.45
+      "combined_score": 576.0
     },
     {
-      "title": "Infrastructure Factory",
-      "url": "https://www.nimzo.com",
+      "title": "Jev 1.16",
+      "url": "https://typesafe.ai/blog/jev-1-16",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 2.8,
+      "velocity": 18.0,
+      "velocity_label": "exploding",
+      "combined_score": 126.0
+    },
+    {
+      "title": "One Left",
+      "url": "https://cole-godfrey.github.io/one-left/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.01,
+      "velocity": 18.0,
+      "velocity_label": "exploding",
+      "combined_score": 0.45
+    },
+    {
+      "title": "Wanted: Intelligence",
+      "url": "https://hollisrobbinsanecdotal.substack.com/p/wanted-intelligence",
       "source": "hackernews",
       "category": "tech",
       "base_score": 0.04,
@@ -47,496 +67,532 @@
       "combined_score": 1.8
     },
     {
-      "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
-      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 1.31,
-      "velocity": 16.813,
-      "velocity_label": "exploding",
-      "combined_score": 55.06
-    },
-    {
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
-      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 13.24,
-      "velocity": 11.436,
-      "velocity_label": "exploding",
-      "combined_score": 378.52
-    },
-    {
-      "title": "Pope sounds alarm about AI in Christmas sermon",
-      "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.01,
-      "velocity": 11.24,
-      "velocity_label": "exploding",
-      "combined_score": 0.28
-    },
-    {
-      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-      "url": "https://microsprite.com/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.59,
-      "velocity": 10.275,
-      "velocity_label": "exploding",
-      "combined_score": 15.16
-    },
-    {
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.65,
-      "velocity": 9.695,
-      "velocity_label": "exploding",
-      "combined_score": 15.75
-    },
-    {
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 20.61,
-      "velocity": 9.559,
-      "velocity_label": "exploding",
-      "combined_score": 492.54
-    },
-    {
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "url": "https://regolith-desktop.com/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 1.63,
-      "velocity": 9.04,
-      "velocity_label": "exploding",
-      "combined_score": 36.84
-    },
-    {
-      "title": "JVM Internals Every Senior Java Developer Should Understand",
-      "url": "https://javarevisited.substack.com/p/jvm-internals-every-senior-java-developer",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.02,
-      "velocity": 9.032,
-      "velocity_label": "exploding",
-      "combined_score": 0.45
-    },
-    {
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "url": "https://pixelart.studio/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 1.45,
-      "velocity": 8.849,
-      "velocity_label": "exploding",
-      "combined_score": 32.08
-    },
-    {
-      "title": "Ask HN: Christmas HN Edition?",
-      "url": "https://news.ycombinator.com/item?id=51050983",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 1.99,
-      "velocity": 8.796,
-      "velocity_label": "exploding",
-      "combined_score": 43.76
-    },
-    {
-      "title": "Anacron was backdoored, what now",
-      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 4.83,
-      "velocity": 8.686,
-      "velocity_label": "exploding",
-      "combined_score": 104.89
-    },
-    {
-      "title": "My smoke alarm expired like a carton of milk–your holiday gadgets don't have to",
-      "url": "https://theconversation.com/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to-297581",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.02,
-      "velocity": 8.633,
-      "velocity_label": "exploding",
-      "combined_score": 0.43
-    },
-    {
-      "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
-      "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.55,
-      "velocity": 7.945,
-      "velocity_label": "exploding",
-      "combined_score": 10.92
-    },
-    {
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 1.97,
-      "velocity": 7.512,
-      "velocity_label": "exploding",
-      "combined_score": 36.99
-    },
-    {
-      "title": "What's New in Ruby 4.1",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 4.74,
-      "velocity": 7.143,
-      "velocity_label": "exploding",
-      "combined_score": 84.64
-    },
-    {
-      "title": "Evenlab, a new color space",
-      "url": "https://meetevenlab.vercel.app/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 1.78,
-      "velocity": 7.128,
-      "velocity_label": "exploding",
-      "combined_score": 31.72
-    },
-    {
-      "title": "The Grug Brained Developer (2022)",
-      "url": "https://grugbrain.dev/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 8.05,
-      "velocity": 7.042,
-      "velocity_label": "exploding",
-      "combined_score": 141.71
-    },
-    {
-      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 1.6,
-      "velocity": 6.994,
-      "velocity_label": "exploding",
-      "combined_score": 27.98
-    },
-    {
-      "title": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker",
-      "url": "https://progklub.si/news/programmable-christmas-tree/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.33,
-      "velocity": 6.854,
-      "velocity_label": "exploding",
-      "combined_score": 5.65
-    },
-    {
-      "title": "Post-Millennium Problem 1",
-      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.65,
-      "velocity": 6.725,
-      "velocity_label": "exploding",
-      "combined_score": 10.93
-    },
-    {
-      "title": "How Perplexity made sessions faster",
-      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.73,
-      "velocity": 6.679,
-      "velocity_label": "exploding",
-      "combined_score": 12.19
-    },
-    {
-      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.3,
-      "velocity": 6.326,
-      "velocity_label": "exploding",
-      "combined_score": 4.74
-    },
-    {
-      "title": "Show HN: Zr – Ruby compiler written in Ruby",
-      "url": "https://github.com/ryanseys/zr",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.04,
-      "velocity": 6.172,
-      "velocity_label": "exploding",
-      "combined_score": 0.62
-    },
-    {
-      "title": "Recreation of the EIM-1 wedding alignment incident",
-      "url": "https://heartofthelake.art/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.28,
-      "velocity": 6.12,
-      "velocity_label": "exploding",
-      "combined_score": 4.28
-    },
-    {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 11.2,
-      "velocity": 6.019,
-      "velocity_label": "exploding",
-      "combined_score": 168.54
-    },
-    {
       "title": "C-Portify: USB-B to USB-C conversion kit",
       "url": "https://github.com/1c3d1v3r/C-Portify",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 1.0,
-      "velocity": 6.0,
+      "base_score": 2.22,
+      "velocity": 15.625,
       "velocity_label": "exploding",
-      "combined_score": 15.0
-    },
-    {
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "url": "https://japan.kfc.co.jp/news_release/8208",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 4.56,
-      "velocity": 5.876,
-      "velocity_label": "exploding",
-      "combined_score": 66.99
-    },
-    {
-      "title": "Building an on-demand storage app from scratch",
-      "url": "https://toots.github.io/tsync/articles/part-1-backend/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.01,
-      "velocity": 5.775,
-      "velocity_label": "exploding",
-      "combined_score": 0.14
-    },
-    {
-      "title": "January 2027 Updates to our Terms of Service",
-      "url": "https://blog.x.com/en/company/jan-2027-terms-updates",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.03,
-      "velocity": 5.583,
-      "velocity_label": "exploding",
-      "combined_score": 0.42
-    },
-    {
-      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
-      "url": "https://news.ycombinator.com/item?id=51050386",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 2.0,
-      "velocity": 5.559,
-      "velocity_label": "exploding",
-      "combined_score": 27.79
-    },
-    {
-      "title": "I Built a Ruby Compiler",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 1.13,
-      "velocity": 5.368,
-      "velocity_label": "exploding",
-      "combined_score": 15.16
-    },
-    {
-      "title": "Why macOS 27.3 has a scary new warning for Logitech mouse and keyboard users",
-      "url": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.02,
-      "velocity": 5.353,
-      "velocity_label": "exploding",
-      "combined_score": 0.27
-    },
-    {
-      "title": "Cyberattacks on government agencies&businesses globally linked to AItool Artex",
-      "url": "https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.04,
-      "velocity": 5.229,
-      "velocity_label": "exploding",
-      "combined_score": 0.52
-    },
-    {
-      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.83,
-      "velocity": 5.208,
-      "velocity_label": "exploding",
-      "combined_score": 10.81
-    },
-    {
-      "title": "The internet depends on unpaid work and it's a gift to hackers",
-      "url": "https://theconversation.com/the-internet-depends-on-unpaid-work-and-its-a-gift-to-hackers-how-to-solve-the-problem-298536",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.07,
-      "velocity": 5.199,
-      "velocity_label": "exploding",
-      "combined_score": 0.91
-    },
-    {
-      "title": "The Mushroom Science Behind Flying Christmas Reindeer [video]",
-      "url": "https://www.youtube.com/watch?v=836W4AiZBg0",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.01,
-      "velocity": 5.191,
-      "velocity_label": "exploding",
-      "combined_score": 0.13
-    },
-    {
-      "title": "Found a backdoor on my NixOS laptop",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 10.12,
-      "velocity": 5.094,
-      "velocity_label": "exploding",
-      "combined_score": 128.87
-    },
-    {
-      "title": "/visualize (open-source skill to visualize anything)",
-      "url": "https://aaryan1524.github.io/Visualize/",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.48,
-      "velocity": 5.057,
-      "velocity_label": "exploding",
-      "combined_score": 6.07
-    },
-    {
-      "title": "Hy4.1 Flash",
-      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.89,
-      "velocity": 5.017,
-      "velocity_label": "exploding",
-      "combined_score": 11.16
+      "combined_score": 86.72
     },
     {
       "title": "France suspends online fine payments after ANSSI confirms compromise",
       "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 2.19,
-      "velocity": 4.913,
+      "base_score": 2.35,
+      "velocity": 13.883,
       "velocity_label": "exploding",
-      "combined_score": 26.9
+      "combined_score": 81.56
     },
     {
-      "title": "Ask HN: How to use left over tokens of LLM subscriptions",
-      "url": "https://news.ycombinator.com/item?id=51053043",
+      "title": "Leonard Bernstein – What is a Melody? [video]",
+      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 0.2,
-      "velocity": 4.824,
+      "base_score": 0.96,
+      "velocity": 13.363,
       "velocity_label": "exploding",
-      "combined_score": 2.41
+      "combined_score": 32.07
     },
     {
-      "title": "WebRTC-based DHT in a browser tab",
-      "url": "https://rings.rs/#node",
+      "title": "A V.92 software modem that connects to real modems, plus the BBS",
+      "url": "https://github.com/D-Modem",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 0.01,
-      "velocity": 4.71,
+      "base_score": 0.77,
+      "velocity": 13.019,
       "velocity_label": "exploding",
-      "combined_score": 0.12
+      "combined_score": 25.06
     },
     {
-      "title": "Safe Superintelligence is laying the groundwork for a commercial launch",
-      "url": "https://www.calcalistech.com/ctechnews/article/j6x196lwk",
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "url": "https://rejigged.app/",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 0.01,
-      "velocity": 4.667,
+      "base_score": 1.09,
+      "velocity": 12.654,
       "velocity_label": "exploding",
-      "combined_score": 0.12
-    },
-    {
-      "title": "Lawrence Livermore Keeps Its Options Wide Open for \"El Capitan\" Successor",
-      "url": "https://www.nextplatform.com/hpc/2026/12/23/lawrence-livermore-keeps-its-options-wide-open-for-el-capitan-successor/5318348",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.02,
-      "velocity": 4.664,
-      "velocity_label": "exploding",
-      "combined_score": 0.23
-    },
-    {
-      "title": "Rustc-brr: 50% to 800% faster Rust builds",
-      "url": "https://github.com/eisbaw/rustc-brr",
-      "source": "hackernews",
-      "category": "tech",
-      "base_score": 0.01,
-      "velocity": 4.564,
-      "velocity_label": "exploding",
-      "combined_score": 0.11
+      "combined_score": 34.48
     },
     {
       "title": "Coinbase Hack – $80M+ Stolen",
       "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 3.81,
-      "velocity": 4.458,
+      "base_score": 4.45,
+      "velocity": 12.458,
       "velocity_label": "exploding",
-      "combined_score": 42.47
+      "combined_score": 138.6
     },
     {
-      "title": "Zerotier Data Security Incident",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
       "source": "hackernews",
       "category": "tech",
-      "base_score": 2.96,
-      "velocity": 4.385,
+      "base_score": 1.6,
+      "velocity": 11.708,
       "velocity_label": "exploding",
-      "combined_score": 32.45
+      "combined_score": 46.83
     },
     {
-      "title": "Computer Chronicles Christmas Buyers Guides",
-      "url": "https://computerchronicles.tv/collection/buyers",
+      "title": "A proposal for a new KDE design system",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 2.42,
+      "velocity": 11.307,
+      "velocity_label": "exploding",
+      "combined_score": 68.41
+    },
+    {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 2.52,
+      "velocity": 10.543,
+      "velocity_label": "exploding",
+      "combined_score": 66.42
+    },
+    {
+      "title": "Google Confirms: Far Fewer People Click Through to See the Source",
+      "url": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.04,
+      "velocity": 10.447,
+      "velocity_label": "exploding",
+      "combined_score": 1.04
+    },
+    {
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 2.29,
+      "velocity": 10.165,
+      "velocity_label": "exploding",
+      "combined_score": 58.19
+    },
+    {
+      "title": "LiveWhere: What is it like to live there?",
+      "url": "https://livewhere.ilias.in/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.49,
+      "velocity": 9.962,
+      "velocity_label": "exploding",
+      "combined_score": 12.2
+    },
+    {
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 2.48,
+      "velocity": 9.929,
+      "velocity_label": "exploding",
+      "combined_score": 61.56
+    },
+    {
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 4.82,
+      "velocity": 9.857,
+      "velocity_label": "exploding",
+      "combined_score": 118.78
+    },
+    {
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 2.72,
+      "velocity": 9.843,
+      "velocity_label": "exploding",
+      "combined_score": 66.94
+    },
+    {
+      "title": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker",
+      "url": "https://progklub.si/news/programmable-christmas-tree/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.53,
+      "velocity": 9.746,
+      "velocity_label": "exploding",
+      "combined_score": 12.91
+    },
+    {
+      "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
+      "url": "https://github.com/cr0sh/leo-public",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.44,
+      "velocity": 9.489,
+      "velocity_label": "exploding",
+      "combined_score": 10.44
+    },
+    {
+      "title": "World's largest telescope dome perform its first half-turn",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 1.55,
+      "velocity": 8.935,
+      "velocity_label": "exploding",
+      "combined_score": 34.62
+    },
+    {
+      "title": "The Teletext Museum",
+      "url": "https://teletext.mb21.co.uk/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.79,
+      "velocity": 8.5,
+      "velocity_label": "exploding",
+      "combined_score": 16.79
+    },
+    {
+      "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 1.58,
+      "velocity": 8.5,
+      "velocity_label": "exploding",
+      "combined_score": 33.58
+    },
+    {
+      "title": "Iran vows to destroy US AI infrastructure if war resumes",
+      "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.35,
+      "velocity": 8.417,
+      "velocity_label": "exploding",
+      "combined_score": 7.36
+    },
+    {
+      "title": "Google admits AI search is making 'far fewer people' visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
       "source": "hackernews",
       "category": "tech",
       "base_score": 0.01,
-      "velocity": 4.348,
+      "velocity": 8.105,
+      "velocity_label": "exploding",
+      "combined_score": 0.2
+    },
+    {
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 2.08,
+      "velocity": 7.416,
+      "velocity_label": "exploding",
+      "combined_score": 38.56
+    },
+    {
+      "title": "Found a backdoor on my NixOS laptop",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 11.88,
+      "velocity": 7.365,
+      "velocity_label": "exploding",
+      "combined_score": 218.75
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 4.91,
+      "velocity": 7.189,
+      "velocity_label": "exploding",
+      "combined_score": 88.24
+    },
+    {
+      "title": "People Who Are Serious About AI Should Make Their Own Hardware",
+      "url": "https://sahin.io/blog/people-who-are-really-serious-about-ai-should-make-their-own-hardware",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.02,
+      "velocity": 7.172,
+      "velocity_label": "exploding",
+      "combined_score": 0.36
+    },
+    {
+      "title": "AI-written economics papers are citing papers differently",
+      "url": "https://paulgp.substack.com/p/ai-written-economics-papers-are-citing",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.05,
+      "velocity": 6.933,
+      "velocity_label": "exploding",
+      "combined_score": 0.87
+    },
+    {
+      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
+      "url": "https://news.ycombinator.com/item?id=51050386",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 2.38,
+      "velocity": 6.78,
+      "velocity_label": "exploding",
+      "combined_score": 40.34
+    },
+    {
+      "title": "/visualize (open-source skill to visualize anything)",
+      "url": "https://aaryan1524.github.io/Visualize/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.95,
+      "velocity": 6.591,
+      "velocity_label": "exploding",
+      "combined_score": 15.65
+    },
+    {
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 14.12,
+      "velocity": 6.223,
+      "velocity_label": "exploding",
+      "combined_score": 219.67
+    },
+    {
+      "title": "Show HN: Vemlora – Temporary email with multiple inboxes and QR code access",
+      "url": "https://vemlora.io/en",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.04,
+      "velocity": 6.095,
+      "velocity_label": "exploding",
+      "combined_score": 0.61
+    },
+    {
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.6,
+      "velocity": 6.07,
+      "velocity_label": "exploding",
+      "combined_score": 9.1
+    },
+    {
+      "title": "The growing prospect of a united Ireland",
+      "url": "https://www.ft.com/content/832413b2-a53e-473d-9bb4-7c2a3516e61a",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.06,
+      "velocity": 6.0,
+      "velocity_label": "exploding",
+      "combined_score": 0.9
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 5.5,
+      "velocity": 5.932,
+      "velocity_label": "exploding",
+      "combined_score": 81.56
+    },
+    {
+      "title": "I asked if LLMs are a reasoning core wrapped in trivia. I think I got it wrong",
+      "url": "https://twitter.com/shonuudle/status/2136609707129196853",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.01,
+      "velocity": 5.689,
+      "velocity_label": "exploding",
+      "combined_score": 0.14
+    },
+    {
+      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "url": "https://regolith-desktop.com/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 1.78,
+      "velocity": 5.417,
+      "velocity_label": "exploding",
+      "combined_score": 24.11
+    },
+    {
+      "title": "Dario Amodei, Effective Altruism, and Who Decides for Humanity",
+      "url": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2F1401527553%2FRxHjdB1Xp&domain=weibo.com&ua=Drakma%2F2.0.10%20%28SBCL%202.6.1%3B%20FreeBSD%3B%2015.0-RELEASE-p10%3B%20http%3A%2F%2Fweitz.de%2Fdrakma%2F%29&_rand=1798258836752&sudaref=",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.03,
+      "velocity": 5.222,
+      "velocity_label": "exploding",
+      "combined_score": 0.39
+    },
+    {
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 8.97,
+      "velocity": 5.22,
+      "velocity_label": "exploding",
+      "combined_score": 117.06
+    },
+    {
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 21.27,
+      "velocity": 5.161,
+      "velocity_label": "exploding",
+      "combined_score": 274.45
+    },
+    {
+      "title": "Ask HN: Where does your tech stack fall short in LLM-driven development?",
+      "url": "https://news.ycombinator.com/item?id=51056995",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.01,
+      "velocity": 5.148,
+      "velocity_label": "exploding",
+      "combined_score": 0.13
+    },
+    {
+      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+      "url": "https://mindstalk.net/vinge/vinge-sing.html",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.06,
+      "velocity": 5.118,
+      "velocity_label": "exploding",
+      "combined_score": 0.77
+    },
+    {
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 9.12,
+      "velocity": 4.982,
+      "velocity_label": "exploding",
+      "combined_score": 113.6
+    },
+    {
+      "title": "Show HN: Describe your year in 12 words, get a matching movie",
+      "url": "https://yearflix.vercel.app/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.01,
+      "velocity": 4.576,
       "velocity_label": "exploding",
       "combined_score": 0.11
+    },
+    {
+      "title": "Anacron was backdoored, what now",
+      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 5.18,
+      "velocity": 4.476,
+      "velocity_label": "exploding",
+      "combined_score": 57.96
+    },
+    {
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.18,
+      "velocity": 4.471,
+      "velocity_label": "exploding",
+      "combined_score": 2.01
+    },
+    {
+      "title": "Archaeologists discover Egyptian burial shaft linked to son of Ramses II",
+      "url": "https://apnews.com/article/egypt-burial-shaft-saqqara-archaeology-5eb9f7b45f487972bac6f72e1721cc8f",
+      "source": "hackernews",
+      "category": "tech",
+      "base_score": 0.04,
+      "velocity": 4.417,
+      "velocity_label": "exploding",
+      "combined_score": 0.44
     }
   ],
   "niche_opportunities": [],
   "bridge_topics": [],
-  "linguistic_voids": [],
+  "linguistic_voids": [
+    {
+      "concept_cluster": [
+        "open",
+        "show",
+        "source"
+      ],
+      "concept_hint": "open + show + source",
+      "cluster_size": 3,
+      "discussion_count": 7,
+      "void_score": 52.5,
+      "examples": [
+        {
+          "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+          "source": "hackernews",
+          "matching_keywords": [
+            "open",
+            "show"
+          ]
+        },
+        {
+          "title": "Open-source AI backers are organizing for a Washington fight",
+          "source": "hackernews",
+          "matching_keywords": [
+            "open",
+            "source"
+          ]
+        },
+        {
+          "title": "Show HN: Open-source Pixel Art games harness",
+          "source": "hackernews",
+          "matching_keywords": [
+            "open",
+            "show",
+            "source"
+          ]
+        },
+        {
+          "title": "/visualize (open-source skill to visualize anything)",
+          "source": "hackernews",
+          "matching_keywords": [
+            "open",
+            "source"
+          ]
+        },
+        {
+          "title": "Show HN: RetroHub – an open-source libretro front end for macOS and Windows",
+          "source": "hackernews",
+          "matching_keywords": [
+            "open",
+            "show",
+            "source"
+          ]
+        }
+      ]
+    }
+  ],
   "personal_relevance": [
     {
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "hackernews",
       "category": "tech",
-      "score": 28.96,
+      "score": 29.34,
       "relevance": 0.111,
       "matching_tags": [
         "open",
@@ -548,7 +604,7 @@
       "url": "https://pixelart.studio/",
       "source": "hackernews",
       "category": "tech",
-      "score": 1.45,
+      "score": 1.58,
       "relevance": 0.111,
       "matching_tags": [
         "open",
@@ -560,7 +616,31 @@
       "url": "https://aaryan1524.github.io/Visualize/",
       "source": "hackernews",
       "category": "tech",
-      "score": 0.48,
+      "score": 0.95,
+      "relevance": 0.111,
+      "matching_tags": [
+        "open",
+        "source"
+      ]
+    },
+    {
+      "title": "Show HN: RetroHub – an open-source libretro front end for macOS and Windows",
+      "url": "https://github.com/Dipendra-creator/retrohub",
+      "source": "hackernews",
+      "category": "tech",
+      "score": 0.01,
+      "relevance": 0.111,
+      "matching_tags": [
+        "open",
+        "source"
+      ]
+    },
+    {
+      "title": "Open3DBuilds – Open-source browser CAD with MuJoCo physics (MIT)",
+      "url": "https://github.com/open3dbuilds/open3dbuilds",
+      "source": "hackernews",
+      "category": "tech",
+      "score": 0.01,
       "relevance": 0.111,
       "matching_tags": [
         "open",
@@ -572,7 +652,7 @@
       "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
       "source": "hackernews",
       "category": "tech",
-      "score": 16.51,
+      "score": 16.8,
       "relevance": 0.056,
       "matching_tags": [
         "open"
@@ -583,7 +663,7 @@
       "url": "https://regolith-desktop.com/",
       "source": "hackernews",
       "category": "tech",
-      "score": 1.63,
+      "score": 1.78,
       "relevance": 0.056,
       "matching_tags": [
         "productivity"
@@ -594,15 +674,48 @@
       "url": "https://github.com/italianconcerto/roguelm",
       "source": "hackernews",
       "category": "tech",
-      "score": 0.6,
+      "score": 0.89,
       "relevance": 0.056,
       "matching_tags": [
         "open"
       ]
     },
     {
-      "title": "Lawrence Livermore Keeps Its Options Wide Open for \"El Capitan\" Successor",
-      "url": "https://www.nextplatform.com/hpc/2026/12/23/lawrence-livermore-keeps-its-options-wide-open-for-el-capitan-successor/5318348",
+      "title": "Show HN: Vemlora – Temporary email with multiple inboxes and QR code access",
+      "url": "https://vemlora.io/en",
+      "source": "hackernews",
+      "category": "tech",
+      "score": 0.04,
+      "relevance": 0.056,
+      "matching_tags": [
+        "code"
+      ]
+    },
+    {
+      "title": "Google Confirms: Far Fewer People Click Through to See the Source",
+      "url": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html",
+      "source": "hackernews",
+      "category": "tech",
+      "score": 0.04,
+      "relevance": 0.056,
+      "matching_tags": [
+        "source"
+      ]
+    },
+    {
+      "title": "Show HN: Zero-login 2027 Friends Bingo and Ins/Outs with server-side time-locks",
+      "url": "https://insandouts.app/",
+      "source": "hackernews",
+      "category": "tech",
+      "score": 0.03,
+      "relevance": 0.056,
+      "matching_tags": [
+        "side"
+      ]
+    },
+    {
+      "title": "Show HN: LabWired is an open HW simulator. Design electronics in the browser",
+      "url": "https://github.com/w1ne/labwired-core",
       "source": "hackernews",
       "category": "tech",
       "score": 0.02,
